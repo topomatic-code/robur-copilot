@@ -1,0 +1,1419 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ActConstruction>
+  <ExistingGround ClElevation="0" EgElevation="0" Inclination="0" />
+  <AlignmentCrossing />
+  <Variables />
+  <Properties />
+  <Components>
+    <Node Name="Ось_трассы">
+      <Initializator>
+        <Arg Name="x" Value="X0" />
+        <Arg Name="y" Value="Y0" />
+      </Initializator>
+      <Property Name="Code" Value="257" />
+    </Node>
+    <Node Name="Основание_ось">
+      <Initializator>
+        <Arg Name="node" Value="Ось_трассы" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_ось2">
+      <Initializator>
+        <Arg Name="node" Value="Ось_трассы" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+      <Property Name="Code" Value="254" />
+    </Node>
+    <Node Name="Подстилающий_слой_ось">
+      <Initializator>
+        <Arg Name="node" Value="Ось_трассы" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H3" />
+      </Initializator>
+      <Property Name="Code" Value="255" />
+    </Node>
+    <Node Name="Рабочий_слой_ось">
+      <Initializator>
+        <Arg Name="node" Value="Ось_трассы" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H4" />
+      </Initializator>
+    </Node>
+    <Node Name="Покрытие_лево1">
+      <Initializator>
+        <Arg Name="x" Value="LX2" />
+        <Arg Name="y" Value="LY2" />
+      </Initializator>
+      <Property Name="Code" Value="310" />
+    </Node>
+    <Node Name="Покрытие_лево2">
+      <Initializator>
+        <Arg Name="x" Value="LX3" />
+        <Arg Name="y" Value="LY3" />
+      </Initializator>
+      <Property Name="Code" Value="312" />
+    </Node>
+    <Node Name="Покрытие_лево3">
+      <Initializator>
+        <Arg Name="x" Value="LX4" />
+        <Arg Name="y" Value="LY4" />
+      </Initializator>
+      <Property Name="Code" Value="314" />
+    </Node>
+    <Node Name="Покрытие_лево4">
+      <Initializator>
+        <Arg Name="x" Value="LX5" />
+        <Arg Name="y" Value="LY5" />
+      </Initializator>
+      <Property Name="Code" Value="316" />
+    </Node>
+    <Node Name="Покрытие_лево5">
+      <Initializator>
+        <Arg Name="x" Value="LX6" />
+        <Arg Name="y" Value="LY6" />
+      </Initializator>
+      <Property Name="Code" Value="318" />
+    </Node>
+    <Node Name="Кромка_лево_без_бордюра">
+      <Initializator>
+        <Arg Name="x" Value="LX7" />
+        <Arg Name="y" Value="LY7" />
+      </Initializator>
+      <Property Name="Code" Value="320" />
+    </Node>
+    <Node Name="Конец_кармана_лево">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_лево_без_бордюра" />
+        <Arg Name="x" Value="LEFT_SIDE1_WIDTH" />
+        <Arg Name="y" Value="-LEFT_SIDE1_ELEVATION" />
+      </Initializator>
+    </Node>
+    <Node Name="Начало_кармана_лево">
+      <Initializator>
+        <Arg Name="node" Value="Конец_кармана_лево" />
+        <Arg Name="x" Value="LEFT_BUS_POCKET_WIDTH" />
+        <Arg Name="y" Value="-LEFT_BUS_POCKET_ELEVATION" />
+      </Initializator>
+    </Node>
+    <Node Name="Кромка_лево">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_лево_без_бордюра" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="P2" />
+      </Initializator>
+      <Property Name="Code" Value="260" />
+    </Node>
+    <Node Name="Бровка_лево_без_бордюра">
+      <Initializator>
+        <Arg Name="x" Value="LX8" />
+        <Arg Name="y" Value="LY8" />
+      </Initializator>
+    </Node>
+    <Node Name="Бровка_лево">
+      <Initializator>
+        <Arg Name="node" Value="Бровка_лево_без_бордюра" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="P2 + P7" />
+      </Initializator>
+      <Property Name="Code" Value="258" />
+    </Node>
+    <Node Name="Укрепление_обчины_лево0">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_лево" />
+        <Arg Name="x" Value="-LEFT_SIDE2_WIDTH" />
+        <Arg Name="y" Value="LEFT_SIDE2_ELEVATION" />
+      </Initializator>
+    </Node>
+    <Node Name="Укрепление_обчины_лево1">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_лево" />
+        <Arg Name="x" Value="-LEFT_SIDE2_WIDTH" />
+        <Arg Name="y" Value="LEFT_SIDE2_ELEVATION + P7" />
+      </Initializator>
+      <Property Name="Code" Value="322" />
+    </Node>
+    <Node Name="Укрепление_обчины_лево2">
+      <Initializator>
+        <Arg Name="node" Value="Бровка_лево" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-BANK_LEFT_SIDE_BANK_HEIGHT" />
+      </Initializator>
+    </Node>
+    <Node Name="Укрепление_обчины_лево3">
+      <Initializator>
+        <Arg Name="node" Value="Укрепление_обчины_лево1" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-BANK_LEFT_SIDE_BANK_HEIGHT" />
+      </Initializator>
+    </Node>
+    <Node Name="Укрепление_обчины_лево4">
+      <Initializator>
+        <Arg Name="node" Value="Укрепление_обчины_лево0" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-BANK_LEFT_SIDE_STRONG_BANK_HEIGHT" />
+      </Initializator>
+    </Node>
+    <Node Name="Укрепление_обчины_лево5">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_лево" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-BANK_LEFT_SIDE_STRONG_BANK_HEIGHT" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево1">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_лево1" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево2">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_лево2" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево3">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_лево3" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево4">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_лево4" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево5">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_лево5" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево6">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_лево_без_бордюра" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево7">
+      <Initializator>
+        <Arg Name="node" Value="Основание_лево6" />
+        <Arg Name="x" Value="-P1" />
+        <Arg Name="y" Value="-P1 * LS2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево9">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_лево_без_бордюра" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево10">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_лево5" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево11">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_лево4" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево12">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_лево3" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево13">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_лево2" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево14">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_лево1" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево_карман1">
+      <Initializator>
+        <Arg Name="node" Value="Начало_кармана_лево" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево_карман2">
+      <Initializator>
+        <Arg Name="node" Value="Конец_кармана_лево" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево_карман3">
+      <Initializator>
+        <Arg Name="node" Value="Конец_кармана_лево" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_лево_карман4">
+      <Initializator>
+        <Arg Name="node" Value="Начало_кармана_лево" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Ray Name="Луч_откос_основания_лево">
+      <Initializator>
+        <Arg Name="node" Value="Основание_лево7" />
+        <Arg Name="x" Value="-1.0000000" />
+        <Arg Name="y" Value="-1.0000000" />
+      </Initializator>
+    </Ray>
+    <Ray Name="Луч_низ_основания_лево">
+      <Initializator>
+        <Arg Name="node" Value="Основание_лево9" />
+        <Arg Name="x" Value="-1.0000000" />
+        <Arg Name="y" Value="-LS2" />
+      </Initializator>
+    </Ray>
+    <Node Name="Основание_лево8">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_откос_основания_лево" />
+        <Arg Name="ray2" Value="Луч_низ_основания_лево" />
+      </Initializator>
+    </Node>
+    <Ray Name="Луч_низ_подстилающего_слоя_лево">
+      <Initializator>
+        <Arg Name="node" Value="Подстилающий_слой_ось" />
+        <Arg Name="x" Value="-1.0000000" />
+        <Arg Name="y" Value="-LS3" />
+      </Initializator>
+    </Ray>
+    <Ray Name="Луч_откос_лево">
+      <Initializator>
+        <Arg Name="node" Value="Бровка_лево" />
+        <Arg Name="x" Value="-LEFT_M1" />
+        <Arg Name="y" Value="-1.0000000" />
+      </Initializator>
+    </Ray>
+    <Node Name="Подстилающий_слой_лево2">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_низ_подстилающего_слоя_лево" />
+        <Arg Name="ray2" Value="Луч_откос_лево" />
+      </Initializator>
+      <Property Name="Code" Value="268" />
+    </Node>
+    <Node Name="Подстилающий_слой_лево1">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_низ_основания_лево" />
+        <Arg Name="ray2" Value="Луч_откос_лево" />
+      </Initializator>
+      <Property Name="Code" Value="266" />
+    </Node>
+    <Node Name="Левый_укр_откос">
+      <Initializator>
+        <Arg Name="node" Value="Бровка_лево" />
+        <Arg Name="x" Value="iff(BANK_LEFT_SLOPE_FILL_HEIGHT_TOP &gt; 0, sqrt(BANK_LEFT_SLOPE_FILL_HEIGHT_TOP * BANK_LEFT_SLOPE_FILL_HEIGHT_TOP / (LEFT_M1 * LEFT_M1 + 1)), 0.0000000)" />
+        <Arg Name="y" Value="iff(BANK_LEFT_SLOPE_FILL_HEIGHT_TOP &gt; 0, -LEFT_M1 * sqrt(BANK_LEFT_SLOPE_FILL_HEIGHT_TOP * BANK_LEFT_SLOPE_FILL_HEIGHT_TOP / (LEFT_M1 * LEFT_M1 + 1)), 0.0000000)" />
+      </Initializator>
+    </Node>
+    <Ray Name="Луч_укр_откос_лево">
+      <Initializator>
+        <Arg Name="node" Value="Левый_укр_откос" />
+        <Arg Name="x" Value="-LEFT_M1" />
+        <Arg Name="y" Value="-1.0000000" />
+      </Initializator>
+    </Ray>
+    <Node Name="Подстилающий_слой_лево3">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_укр_откос_лево" />
+        <Arg Name="ray2" Value="Луч_низ_подстилающего_слоя_лево" />
+      </Initializator>
+      <Property Name="Code" Value="272" />
+    </Node>
+    <Node Name="Подстилающий_слой_лево4">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_низ_основания_лево" />
+        <Arg Name="ray2" Value="Луч_укр_откос_лево" />
+      </Initializator>
+      <Property Name="Code" Value="274" />
+    </Node>
+    <Ray Name="Луч_низ_рабочего_слоя_лево">
+      <Initializator>
+        <Arg Name="node" Value="Рабочий_слой_ось" />
+        <Arg Name="x" Value="-1.0000000" />
+        <Arg Name="y" Value="-LS3" />
+      </Initializator>
+    </Ray>
+    <Node Name="Рабочий_слой_лево1">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_низ_рабочего_слоя_лево" />
+        <Arg Name="ray2" Value="Луч_откос_лево" />
+      </Initializator>
+      <Property Name="Code" Value="270" />
+    </Node>
+    <Contour Name="Покрытие_лево">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Ось_трассы</Node>
+        <Node>Покрытие_лево1</Node>
+        <Node>Покрытие_лево2</Node>
+        <Node>Покрытие_лево4</Node>
+        <Node>Покрытие_лево5</Node>
+        <Node>Начало_кармана_лево</Node>
+        <Node>Конец_кармана_лево</Node>
+        <Node>Кромка_лево_без_бордюра</Node>
+        <Node>Основание_лево6</Node>
+        <Node>Основание_лево_карман2</Node>
+        <Node>Основание_лево_карман1</Node>
+        <Node>Основание_лево5</Node>
+        <Node>Основание_лево4</Node>
+        <Node>Основание_лево3</Node>
+        <Node>Основание_лево2</Node>
+        <Node>Основание_лево1</Node>
+        <Node>Основание_ось</Node>
+        <Node>Ось_трассы</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Укрепленная_часть_обочины_лево">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Property Name="Code" Value="2561" />
+      <Nodes>
+        <Node>Кромка_лево</Node>
+        <Node>Укрепление_обчины_лево5</Node>
+        <Node>Укрепление_обчины_лево4</Node>
+        <Node>Укрепление_обчины_лево0</Node>
+        <Node>Кромка_лево</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Неукрепленная_часть_обочины_лево">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Property Name="Code" Value="2562" />
+      <Nodes>
+        <Node>Укрепление_обчины_лево1</Node>
+        <Node>Укрепление_обчины_лево3</Node>
+        <Node>Укрепление_обчины_лево2</Node>
+        <Node>Бровка_лево</Node>
+        <Node>Укрепление_обчины_лево1</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Планировка_откосов_на_неукрепленной_обочине_лево">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Бровка_лево</Node>
+        <Node>Укрепление_обчины_лево1</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Базовый_контур_присыпной_обочины_лево">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Основание_лево8</Node>
+        <Node>Подстилающий_слой_лево1</Node>
+        <Node>Бровка_лево</Node>
+        <Node>Укрепление_обчины_лево2</Node>
+        <Node>Укрепление_обчины_лево3</Node>
+        <Node>Укрепление_обчины_лево4</Node>
+        <Node>Укрепление_обчины_лево5</Node>
+        <Node>Основание_лево6</Node>
+        <Node>Основание_лево7</Node>
+        <Node>Основание_лево8</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Основание_лево">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Основание_ось</Node>
+        <Node>Основание_лево1</Node>
+        <Node>Основание_лево2</Node>
+        <Node>Основание_лево3</Node>
+        <Node>Основание_лево4</Node>
+        <Node>Основание_лево5</Node>
+        <Node>Основание_лево_карман1</Node>
+        <Node>Основание_лево_карман2</Node>
+        <Node>Основание_лево6</Node>
+        <Node>Основание_лево7</Node>
+        <Node>Основание_лево8</Node>
+        <Node>Основание_лево9</Node>
+        <Node>Основание_лево_карман3</Node>
+        <Node>Основание_лево_карман4</Node>
+        <Node>Основание_лево10</Node>
+        <Node>Основание_лево11</Node>
+        <Node>Основание_лево12</Node>
+        <Node>Основание_лево13</Node>
+        <Node>Основание_лево14</Node>
+        <Node>Основание_ось2</Node>
+        <Node>Основание_ось</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Базовый_контур_подстилающего_слоя_лево">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Основание_ось2</Node>
+        <Node>Подстилающий_слой_ось</Node>
+        <Node>Подстилающий_слой_лево2</Node>
+        <Node>Подстилающий_слой_лево1</Node>
+        <Node>Основание_лево8</Node>
+        <Node>Основание_лево9</Node>
+        <Node>Основание_лево_карман3</Node>
+        <Node>Основание_лево_карман4</Node>
+        <Node>Основание_лево10</Node>
+        <Node>Основание_лево12</Node>
+        <Node>Основание_лево13</Node>
+        <Node>Основание_лево14</Node>
+        <Node>Основание_ось2</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Базовый_контур_рабочего_слоя_лево">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Подстилающий_слой_лево2</Node>
+        <Node>Подстилающий_слой_ось</Node>
+        <Node>Рабочий_слой_ось</Node>
+        <Node>Рабочий_слой_лево1</Node>
+        <Node>Подстилающий_слой_лево2</Node>
+      </Nodes>
+    </Contour>
+    <Node Name="Покрытие_право1">
+      <Initializator>
+        <Arg Name="x" Value="RX2" />
+        <Arg Name="y" Value="RY2" />
+      </Initializator>
+      <Property Name="Code" Value="311" />
+    </Node>
+    <Node Name="Покрытие_право2">
+      <Initializator>
+        <Arg Name="x" Value="RX3" />
+        <Arg Name="y" Value="RY3" />
+      </Initializator>
+      <Property Name="Code" Value="313" />
+    </Node>
+    <Node Name="Покрытие_право3">
+      <Initializator>
+        <Arg Name="x" Value="RX4" />
+        <Arg Name="y" Value="RY4" />
+      </Initializator>
+      <Property Name="Code" Value="315" />
+    </Node>
+    <Node Name="Покрытие_право4">
+      <Initializator>
+        <Arg Name="x" Value="RX5" />
+        <Arg Name="y" Value="RY5" />
+      </Initializator>
+      <Property Name="Code" Value="317" />
+    </Node>
+    <Node Name="Покрытие_право5">
+      <Initializator>
+        <Arg Name="x" Value="RX6" />
+        <Arg Name="y" Value="RY6" />
+      </Initializator>
+      <Property Name="Code" Value="319" />
+    </Node>
+    <Node Name="Кромка_право_без_бордюра">
+      <Initializator>
+        <Arg Name="x" Value="RX7" />
+        <Arg Name="y" Value="RY7" />
+      </Initializator>
+      <Property Name="Code" Value="321" />
+    </Node>
+    <Node Name="Конец_кармана_право">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_право_без_бордюра" />
+        <Arg Name="x" Value="-RIGHT_SIDE1_WIDTH" />
+        <Arg Name="y" Value="-RIGHT_SIDE1_ELEVATION" />
+      </Initializator>
+    </Node>
+    <Node Name="Начало_кармана_право">
+      <Initializator>
+        <Arg Name="node" Value="Конец_кармана_право" />
+        <Arg Name="x" Value="-RIGHT_BUS_POCKET_WIDTH" />
+        <Arg Name="y" Value="-RIGHT_BUS_POCKET_ELEVATION" />
+      </Initializator>
+    </Node>
+    <Node Name="Кромка_право">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_право_без_бордюра" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="P3" />
+      </Initializator>
+      <Property Name="Code" Value="261" />
+    </Node>
+    <Node Name="Бровка_право_без_бордюра">
+      <Initializator>
+        <Arg Name="x" Value="RX8" />
+        <Arg Name="y" Value="RY8" />
+      </Initializator>
+    </Node>
+    <Node Name="Бровка_право">
+      <Initializator>
+        <Arg Name="node" Value="Бровка_право_без_бордюра" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="P3 + P8" />
+      </Initializator>
+      <Property Name="Code" Value="259" />
+    </Node>
+    <Node Name="Укрепление_обочины_право0">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_право" />
+        <Arg Name="x" Value="RIGHT_SIDE2_WIDTH" />
+        <Arg Name="y" Value="RIGHT_SIDE2_ELEVATION" />
+      </Initializator>
+    </Node>
+    <Node Name="Укрепление_обочины_право1">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_право" />
+        <Arg Name="x" Value="RIGHT_SIDE2_WIDTH" />
+        <Arg Name="y" Value="RIGHT_SIDE2_ELEVATION + P8" />
+      </Initializator>
+      <Property Name="Code" Value="323" />
+    </Node>
+    <Node Name="Укрепление_обочины_право2">
+      <Initializator>
+        <Arg Name="node" Value="Бровка_право" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-BANK_RIGHT_SIDE_BANK_HEIGHT" />
+      </Initializator>
+    </Node>
+    <Node Name="Укрепление_обочины_право3">
+      <Initializator>
+        <Arg Name="node" Value="Укрепление_обочины_право1" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-BANK_RIGHT_SIDE_BANK_HEIGHT" />
+      </Initializator>
+    </Node>
+    <Node Name="Укрепление_обочины_право4">
+      <Initializator>
+        <Arg Name="node" Value="Укрепление_обочины_право0" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-BANK_RIGHT_SIDE_STRONG_BANK_HEIGHT" />
+      </Initializator>
+    </Node>
+    <Node Name="Укрепление_обочины_право5">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_право" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-BANK_RIGHT_SIDE_STRONG_BANK_HEIGHT" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право1">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_право1" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право2">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_право2" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право3">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_право3" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право4">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_право4" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право5">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_право5" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право6">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_право_без_бордюра" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право7">
+      <Initializator>
+        <Arg Name="node" Value="Основание_право6" />
+        <Arg Name="x" Value="P1" />
+        <Arg Name="y" Value="-RS2 * P1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право14">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_право1" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право13">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_право2" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право12">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_право3" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право11">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_право4" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право10">
+      <Initializator>
+        <Arg Name="node" Value="Покрытие_право5" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право9">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_право_без_бордюра" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право_карман1">
+      <Initializator>
+        <Arg Name="node" Value="Начало_кармана_право" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право_карман2">
+      <Initializator>
+        <Arg Name="node" Value="Конец_кармана_право" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H1" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право_карман3">
+      <Initializator>
+        <Arg Name="node" Value="Начало_кармана_право" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Node Name="Основание_право_карман4">
+      <Initializator>
+        <Arg Name="node" Value="Конец_кармана_право" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-H2" />
+      </Initializator>
+    </Node>
+    <Ray Name="Луч_низ_основания_право">
+      <Initializator>
+        <Arg Name="node" Value="Основание_право9" />
+        <Arg Name="x" Value="1.0000000" />
+        <Arg Name="y" Value="-RS2" />
+      </Initializator>
+    </Ray>
+    <Ray Name="Луч_откос_основания_право">
+      <Initializator>
+        <Arg Name="node" Value="Основание_право7" />
+        <Arg Name="x" Value="1.0000000" />
+        <Arg Name="y" Value="-1.0000000" />
+      </Initializator>
+    </Ray>
+    <Node Name="Основание_право8">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_низ_основания_право" />
+        <Arg Name="ray2" Value="Луч_откос_основания_право" />
+      </Initializator>
+    </Node>
+    <Ray Name="Луч_низ_подстилающего_слоя_право">
+      <Initializator>
+        <Arg Name="node" Value="Подстилающий_слой_ось" />
+        <Arg Name="x" Value="1.0000000" />
+        <Arg Name="y" Value="-RS3" />
+      </Initializator>
+    </Ray>
+    <Ray Name="Луч_откос_право">
+      <Initializator>
+        <Arg Name="node" Value="Бровка_право" />
+        <Arg Name="x" Value="RIGHT_M1" />
+        <Arg Name="y" Value="-1.0000000" />
+      </Initializator>
+    </Ray>
+    <Node Name="Подстилающий_слой_право1">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_откос_право" />
+        <Arg Name="ray2" Value="Луч_низ_основания_право" />
+      </Initializator>
+      <Property Name="Code" Value="267" />
+    </Node>
+    <Node Name="Подстилающий_слой_право2">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_откос_право" />
+        <Arg Name="ray2" Value="Луч_низ_подстилающего_слоя_право" />
+      </Initializator>
+      <Property Name="Code" Value="269" />
+    </Node>
+    <Node Name="Правый_укр_откос">
+      <Initializator>
+        <Arg Name="node" Value="Бровка_право" />
+        <Arg Name="x" Value="iff(BANK_RIGHT_SLOPE_FILL_HEIGHT_TOP &gt; 0, -sqrt(BANK_RIGHT_SLOPE_FILL_HEIGHT_TOP * BANK_RIGHT_SLOPE_FILL_HEIGHT_TOP / (RIGHT_M1 * RIGHT_M1 + 1)), 0.0000000)" />
+        <Arg Name="y" Value="iff(BANK_RIGHT_SLOPE_FILL_HEIGHT_TOP &gt; 0, -RIGHT_M1 * sqrt(BANK_RIGHT_SLOPE_FILL_HEIGHT_TOP * BANK_RIGHT_SLOPE_FILL_HEIGHT_TOP / (RIGHT_M1 * RIGHT_M1 + 1)), 0.0000000)" />
+      </Initializator>
+    </Node>
+    <Ray Name="Луч_укр_откос_право">
+      <Initializator>
+        <Arg Name="node" Value="Правый_укр_откос" />
+        <Arg Name="x" Value="RIGHT_M1" />
+        <Arg Name="y" Value="-1.0000000" />
+      </Initializator>
+    </Ray>
+    <Node Name="Подстилающий_слой_право3">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_укр_откос_право" />
+        <Arg Name="ray2" Value="Луч_низ_подстилающего_слоя_право" />
+      </Initializator>
+      <Property Name="Code" Value="273" />
+    </Node>
+    <Node Name="Подстилающий_слой_право4">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_укр_откос_право" />
+        <Arg Name="ray2" Value="Луч_низ_основания_право" />
+      </Initializator>
+      <Property Name="Code" Value="275" />
+    </Node>
+    <Ray Name="Луч_низ_рабочего_слоя_право">
+      <Initializator>
+        <Arg Name="node" Value="Рабочий_слой_ось" />
+        <Arg Name="x" Value="1.0000000" />
+        <Arg Name="y" Value="-RS3" />
+      </Initializator>
+    </Ray>
+    <Node Name="Рабочий_слой_право1">
+      <Initializator>
+        <Arg Name="ray1" Value="Луч_откос_право" />
+        <Arg Name="ray2" Value="Луч_низ_рабочего_слоя_право" />
+      </Initializator>
+      <Property Name="Code" Value="271" />
+    </Node>
+    <Contour Name="Покрытие_право">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Ось_трассы</Node>
+        <Node>Покрытие_право1</Node>
+        <Node>Покрытие_право2</Node>
+        <Node>Покрытие_право3</Node>
+        <Node>Покрытие_право4</Node>
+        <Node>Покрытие_право5</Node>
+        <Node>Начало_кармана_право</Node>
+        <Node>Конец_кармана_право</Node>
+        <Node>Кромка_право_без_бордюра</Node>
+        <Node>Основание_право6</Node>
+        <Node>Основание_право_карман2</Node>
+        <Node>Основание_право_карман1</Node>
+        <Node>Основание_право5</Node>
+        <Node>Основание_право4</Node>
+        <Node>Основание_право3</Node>
+        <Node>Основание_право2</Node>
+        <Node>Основание_право1</Node>
+        <Node>Основание_ось</Node>
+        <Node>Ось_трассы</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Укрепленная_часть_обочины_право">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Property Name="Code" Value="2561" />
+      <Nodes>
+        <Node>Кромка_право</Node>
+        <Node>Укрепление_обочины_право5</Node>
+        <Node>Укрепление_обочины_право4</Node>
+        <Node>Укрепление_обочины_право0</Node>
+        <Node>Кромка_право</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Неукрепленная_часть_обочины_право">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Property Name="Code" Value="2562" />
+      <Nodes>
+        <Node>Укрепление_обочины_право1</Node>
+        <Node>Укрепление_обочины_право3</Node>
+        <Node>Укрепление_обочины_право2</Node>
+        <Node>Бровка_право</Node>
+        <Node>Укрепление_обочины_право1</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Планировка_откосов_на_неукрепленной_обочине_право">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Бровка_право</Node>
+        <Node>Укрепление_обочины_право1</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Базовый_контур_присыпной_обочины_право">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Укрепление_обочины_право5</Node>
+        <Node>Основание_право6</Node>
+        <Node>Основание_право7</Node>
+        <Node>Основание_право8</Node>
+        <Node>Подстилающий_слой_право1</Node>
+        <Node>Бровка_право</Node>
+        <Node>Укрепление_обочины_право2</Node>
+        <Node>Укрепление_обочины_право3</Node>
+        <Node>Укрепление_обочины_право4</Node>
+        <Node>Укрепление_обочины_право5</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Основание_право">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Основание_ось</Node>
+        <Node>Основание_право1</Node>
+        <Node>Основание_право2</Node>
+        <Node>Основание_право3</Node>
+        <Node>Основание_право4</Node>
+        <Node>Основание_право5</Node>
+        <Node>Основание_право_карман1</Node>
+        <Node>Основание_право_карман2</Node>
+        <Node>Основание_право6</Node>
+        <Node>Основание_право7</Node>
+        <Node>Основание_право8</Node>
+        <Node>Основание_право9</Node>
+        <Node>Основание_право_карман4</Node>
+        <Node>Основание_право_карман3</Node>
+        <Node>Основание_право10</Node>
+        <Node>Основание_право11</Node>
+        <Node>Основание_право12</Node>
+        <Node>Основание_право13</Node>
+        <Node>Основание_право14</Node>
+        <Node>Основание_ось2</Node>
+        <Node>Основание_ось</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Базовый_контур_подстилающего_слоя_право">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Основание_ось2</Node>
+        <Node>Основание_право14</Node>
+        <Node>Основание_право13</Node>
+        <Node>Основание_право12</Node>
+        <Node>Основание_право11</Node>
+        <Node>Основание_право10</Node>
+        <Node>Основание_право_карман3</Node>
+        <Node>Основание_право_карман4</Node>
+        <Node>Основание_право9</Node>
+        <Node>Основание_право8</Node>
+        <Node>Подстилающий_слой_право1</Node>
+        <Node>Подстилающий_слой_право2</Node>
+        <Node>Подстилающий_слой_ось</Node>
+        <Node>Основание_ось2</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Базовый_контур_рабочего_слоя_право">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Nodes>
+        <Node>Подстилающий_слой_право2</Node>
+        <Node>Подстилающий_слой_ось</Node>
+        <Node>Рабочий_слой_ось</Node>
+        <Node>Рабочий_слой_право1</Node>
+        <Node>Подстилающий_слой_право2</Node>
+      </Nodes>
+    </Contour>
+    <Component TypeName="road_left_slope,LeftSlope" Type="Python" Name="Левый_откос">
+      <Property Name="Earth" Value="design_context['Eg']['EgContour']" />
+      <Property Name="Edge" Value="Бровка_лево" />
+    </Component>
+    <Component TypeName="road_right_slope,RightSlope" Type="Python" Name="Правый_откос">
+      <Property Name="Earth" Value="design_context['Eg']['EgContour']" />
+      <Property Name="Edge" Value="Бровка_право" />
+    </Component>
+    <Component TypeName="contour_sect_construction,ContourSectConsturction" Type="Python" Name="Подстилающий_слой_лево">
+      <Property Name="cutting" Value="Левый_откос" />
+      <Property Name="inner" Value="Базовый_контур_подстилающего_слоя_лево" />
+      <Property Name="semanticCode0" Value="2540" />
+      <Property Name="semanticCode1" Value="2660" />
+      <Semantic Index="0" Name="" Handle="3" Value="''" Code="2540" Category="Контур" />
+      <Semantic Index="0" Name="&lt;class&gt;SmdxTemplate&lt;/class&gt;" Handle="7" Value="'SmdxUnderlayingLayerVolume3d'" Code="2540" Category="Контур" />
+      <Semantic Index="0" Name="THEIGHT" Handle="6" Value="0.0000000" Code="2540" Category="Контур" />
+      <Semantic Index="0" Name="WORKING_TYPE" Handle="8" Value="'Подстилающий слой'" Code="2540" Category="Контур" />
+      <Semantic Index="0" Name="MATERIAL" Handle="9" Value="''" Code="2540" Category="Контур" />
+    </Component>
+    <Component TypeName="contour_sect_construction,ContourSectConsturction" Type="Python" Name="Рабочий_слой_лево">
+      <Property Name="cutting" Value="Левый_откос" />
+      <Property Name="inner" Value="Базовый_контур_рабочего_слоя_лево" />
+      <Property Name="buildBottom" Value="False" />
+      <Property Name="cutByEarth" Value="True" />
+      <Property Name="semanticCode0" Value="2550" />
+      <Semantic Index="0" Name="" Handle="3" Value="''" Code="2550" Category="Контур" />
+      <Semantic Index="0" Name="" Handle="4" Value="''" Code="2550" Category="Контур" />
+      <Semantic Index="0" Name="&lt;class&gt;SmdxTemplate&lt;/class&gt;" Handle="6" Value="'SmdxWorkingLayerVolume3d'" Code="2550" Category="Контур" />
+      <Semantic Index="0" Name="WORKING_TYPE" Handle="7" Value="'Рабочий слой'" Code="2550" Category="Контур" />
+      <Semantic Index="0" Name="MATERIAL" Handle="8" Value="''" Code="2550" Category="Контур" />
+    </Component>
+    <Component TypeName="contour_sect_construction,ContourSectConsturction" Type="Python" Name="Подстилающий_слой_право">
+      <Property Name="cutting" Value="Правый_откос" />
+      <Property Name="inner" Value="Базовый_контур_подстилающего_слоя_право" />
+      <Property Name="semanticCode0" Value="2540" />
+      <Property Name="semanticCode1" Value="2660" />
+      <Semantic Index="0" Name="" Handle="3" Value="''" Code="2540" Category="Контур" />
+      <Semantic Index="0" Name="&lt;class&gt;SmdxTemplate&lt;/class&gt;" Handle="7" Value="'SmdxUnderlayingLayerVolume3d'" Code="2540" Category="Контур" />
+      <Semantic Index="0" Name="THEIGHT" Handle="6" Value="0.0000000" Code="2540" Category="Контур" />
+      <Semantic Index="0" Name="WORKING_TYPE" Handle="8" Value="'Подстилающий слой'" Code="2540" Category="Контур" />
+      <Semantic Index="0" Name="MATERIAL" Handle="9" Value="''" Code="2540" Category="Контур" />
+    </Component>
+    <Component TypeName="contour_sect_construction,ContourSectConsturction" Type="Python" Name="Рабочий_слой_право">
+      <Property Name="cutting" Value="Правый_откос" />
+      <Property Name="inner" Value="Базовый_контур_рабочего_слоя_право" />
+      <Property Name="cutByEarth" Value="True" />
+      <Property Name="buildBottom" Value="False" />
+      <Property Name="semanticCode0" Value="2550" />
+      <Semantic Index="0" Name="" Handle="3" Value="''" Code="2550" Category="Контур" />
+      <Semantic Index="0" Name="" Handle="4" Value="''" Code="2550" Category="Контур" />
+      <Semantic Index="0" Name="&lt;class&gt;SmdxTemplate&lt;/class&gt;" Handle="6" Value="'SmdxWorkingLayerVolume3d'" Code="2550" Category="Контур" />
+      <Semantic Index="0" Name="WORKING_TYPE" Handle="7" Value="'Рабочий слой'" Code="2550" Category="Контур" />
+      <Semantic Index="0" Name="MATERIAL" Handle="8" Value="''" Code="2550" Category="Контур" />
+    </Component>
+    <Component TypeName="contour_sect_construction,ContourSectConsturction" Type="Python" Name="Присыпная_обочина_лево">
+      <Property Name="cutting" Value="Левый_откос" />
+      <Property Name="inner" Value="Базовый_контур_присыпной_обочины_лево" />
+      <Property Name="semanticCode0" Value="2563" />
+      <Property Name="semanticCode1" Value="0" />
+      <Semantic Index="0" Name="" Handle="3" Value="''" Code="2563" Category="Контур" />
+    </Component>
+    <Component TypeName="contour_sect_construction,ContourSectConsturction" Type="Python" Name="Присыпная_обочина_право">
+      <Property Name="cutting" Value="Правый_откос" />
+      <Property Name="inner" Value="Базовый_контур_присыпной_обочины_право" />
+      <Property Name="semanticCode0" Value="2563" />
+      <Property Name="semanticCode1" Value="0" />
+      <Semantic Index="0" Name="" Handle="3" Value="''" Code="2563" Category="Контур" />
+    </Component>
+    <Contour Name="Верх_обочины_лево">
+      <Property Name="Code" Value="2560" />
+      <Nodes>
+        <Node>Бровка_лево</Node>
+        <Node>Укрепление_обчины_лево1</Node>
+        <Node>Укрепление_обчины_лево0</Node>
+        <Node>Кромка_лево</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Верх_покрытия_лево">
+      <Property Name="Code" Value="400" />
+      <Nodes>
+        <Node>Кромка_лево_без_бордюра</Node>
+        <Node>Конец_кармана_лево</Node>
+        <Node>Начало_кармана_лево</Node>
+        <Node>Покрытие_лево5</Node>
+        <Node>Покрытие_лево4</Node>
+        <Node>Покрытие_лево3</Node>
+        <Node>Покрытие_лево2</Node>
+        <Node>Покрытие_лево1</Node>
+        <Node>Ось_трассы</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Низ_планировки_обочины_лево">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Property Name="Code" Value="2665" />
+      <Nodes>
+        <Node>Укрепление_обчины_лево2</Node>
+        <Node>Укрепление_обчины_лево3</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Низ_укрепленной_части_обочины_лево">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Property Name="Code" Value="2564" />
+      <Nodes>
+        <Node>Укрепление_обчины_лево4</Node>
+        <Node>Укрепление_обчины_лево5</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Верх_покрытия_право">
+      <Property Name="Code" Value="400" />
+      <Nodes>
+        <Node>Ось_трассы</Node>
+        <Node>Покрытие_право1</Node>
+        <Node>Покрытие_право2</Node>
+        <Node>Покрытие_право3</Node>
+        <Node>Покрытие_право4</Node>
+        <Node>Покрытие_право5</Node>
+        <Node>Начало_кармана_право</Node>
+        <Node>Конец_кармана_право</Node>
+        <Node>Кромка_право_без_бордюра</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Верх_обочины_право">
+      <Property Name="Code" Value="2560" />
+      <Nodes>
+        <Node>Кромка_право</Node>
+        <Node>Укрепление_обочины_право0</Node>
+        <Node>Укрепление_обочины_право1</Node>
+        <Node>Бровка_право</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Низ_укрепленной_части_обочины_право">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Property Name="Code" Value="2564" />
+      <Nodes>
+        <Node>Укрепление_обочины_право5</Node>
+        <Node>Укрепление_обочины_право4</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Низ_планировки_обочины_право">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Property Name="Code" Value="2665" />
+      <Nodes>
+        <Node>Укрепление_обочины_право3</Node>
+        <Node>Укрепление_обочины_право2</Node>
+      </Nodes>
+    </Contour>
+    <Node Name="Средняя_линия_основания_лево9">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_лево7.X + Основание_лево8.X) / 2" />
+        <Arg Name="y" Value="(Основание_лево7.Y + Основание_лево8.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_лево8">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_лево6.X + Основание_лево9.X) / 2" />
+        <Arg Name="y" Value="(Основание_лево6.Y + Основание_лево9.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_лево7">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_лево_карман2.X + Основание_лево_карман3.X) / 2" />
+        <Arg Name="y" Value="(Основание_лево_карман2.Y + Основание_лево_карман3.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_лево6">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_лево_карман1.X + Основание_лево_карман4.X) / 2" />
+        <Arg Name="y" Value="(Основание_лево_карман1.Y + Основание_лево_карман4.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_лево5">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_лево5.X + Основание_лево10.X) / 2" />
+        <Arg Name="y" Value="(Основание_лево5.Y + Основание_лево10.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_лево4">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_лево4.X + Основание_лево11.X) / 2" />
+        <Arg Name="y" Value="(Основание_лево4.Y + Основание_лево11.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_лево3">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_лево3.X + Основание_лево12.X) / 2" />
+        <Arg Name="y" Value="(Основание_лево3.Y + Основание_лево12.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_лево2">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_лево2.X + Основание_лево13.X) / 2" />
+        <Arg Name="y" Value="(Основание_лево2.Y + Основание_лево13.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_лево1">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_лево1.X + Основание_лево14.X) / 2" />
+        <Arg Name="y" Value="(Основание_лево1.Y + Основание_лево14.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_ось">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_ось.X + Основание_ось2.X) / 2" />
+        <Arg Name="y" Value="(Основание_ось.Y + Основание_ось2.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_право1">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_право1.X + Основание_право14.X) / 2" />
+        <Arg Name="y" Value="(Основание_право1.Y + Основание_право14.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_право2">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_право2.X + Основание_право13.X) / 2" />
+        <Arg Name="y" Value="(Основание_право2.Y + Основание_право13.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_право3">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_право3.X + Основание_право12.X) / 2" />
+        <Arg Name="y" Value="(Основание_право3.Y + Основание_право12.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_право4">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_право4.X + Основание_право11.X) / 2" />
+        <Arg Name="y" Value="(Основание_право4.Y + Основание_право11.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_право5">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_право5.X + Основание_право10.X) / 2" />
+        <Arg Name="y" Value="(Основание_право5.Y + Основание_право10.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_право6">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_право_карман1.X + Основание_право_карман3.X) / 2" />
+        <Arg Name="y" Value="(Основание_право_карман1.Y + Основание_право_карман3.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_право7">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_право_карман2.X + Основание_право_карман4.X) / 2" />
+        <Arg Name="y" Value="(Основание_право_карман2.Y + Основание_право_карман4.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_право8">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_право6.X + Основание_право9.X) / 2" />
+        <Arg Name="y" Value="(Основание_право6.Y + Основание_право9.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Node Name="Средняя_линия_основания_право">
+      <Initializator>
+        <Arg Name="x" Value="(Основание_право7.X + Основание_право8.X) / 2" />
+        <Arg Name="y" Value="(Основание_право7.Y + Основание_право8.Y) / 2" />
+      </Initializator>
+    </Node>
+    <Contour Name="Средняя_линия_лево">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Property Name="Code" Value="2521" />
+      <Nodes>
+        <Node>Средняя_линия_основания_ось</Node>
+        <Node>Средняя_линия_основания_лево1</Node>
+        <Node>Средняя_линия_основания_лево2</Node>
+        <Node>Средняя_линия_основания_лево3</Node>
+        <Node>Средняя_линия_основания_лево4</Node>
+        <Node>Средняя_линия_основания_лево5</Node>
+        <Node>Средняя_линия_основания_лево6</Node>
+        <Node>Средняя_линия_основания_лево7</Node>
+        <Node>Средняя_линия_основания_лево8</Node>
+        <Node>Средняя_линия_основания_лево9</Node>
+      </Nodes>
+    </Contour>
+    <Contour Name="Средняя_линия_право">
+      <Property Name="IsRedLinePart" Value="False" />
+      <Property Name="Code" Value="2521" />
+      <Nodes>
+        <Node>Средняя_линия_основания_ось</Node>
+        <Node>Средняя_линия_основания_право1</Node>
+        <Node>Средняя_линия_основания_право2</Node>
+        <Node>Средняя_линия_основания_право3</Node>
+        <Node>Средняя_линия_основания_право4</Node>
+        <Node>Средняя_линия_основания_право5</Node>
+        <Node>Средняя_линия_основания_право6</Node>
+        <Node>Средняя_линия_основания_право7</Node>
+        <Node>Средняя_линия_основания_право8</Node>
+        <Node>Средняя_линия_основания_право</Node>
+      </Nodes>
+    </Contour>
+    <Component TypeName="broadening_construction,BroadeningConstruction" Type="Python" Name="Реконструкция">
+      <Property Name="center" Value="Ось_трассы" />
+      <Property Name="end" Value="Правый_откос['RightSlopeCatchPoint']" />
+      <Property Name="leftEdge" Value="Кромка_лево_без_бордюра" />
+      <Property Name="rightEdge" Value="Кромка_право_без_бордюра" />
+      <Property Name="start" Value="Левый_откос['LeftSlopeCatchPoint']" />
+    </Component>
+    <Component TypeName="cut_construction,CutConstruction" Type="Python" Name="Разрывы_верха_земполотна" />
+    <Component TypeName="renew_construction,RenewConstruction" Type="Python" Name="Выравнивание_по_типам">
+      <Property Name="node1" Value="Кромка_лево_без_бордюра" />
+      <Property Name="node2" Value="Кромка_право_без_бордюра" />
+    </Component>
+    <Volume Name="Ширина_обочины_лево">
+      <Initializator>
+        <Arg Name="contour" Value="Верх_обочины_лево" />
+      </Initializator>
+      <Property Name="Code" Value="2560" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+    </Volume>
+    <Volume Name="Ширина_покрытия_лево">
+      <Initializator>
+        <Arg Name="contour" Value="Верх_покрытия_лево" />
+      </Initializator>
+      <Property Name="Code" Value="2501" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+    </Volume>
+    <Volume Name="Ширина_основания_лево">
+      <Initializator>
+        <Arg Name="contour" Value="Средняя_линия_лево" />
+      </Initializator>
+      <Property Name="Code" Value="2521" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+    </Volume>
+    <Volume Name="Планировка_обочины_лево">
+      <Initializator>
+        <Arg Name="contour" Value="Низ_планировки_обочины_лево" />
+      </Initializator>
+      <Property Name="Code" Value="2665" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+    </Volume>
+    <Volume Name="Ширина_неукрепленной_части_обочины_лево">
+      <Initializator>
+        <Arg Name="contour" Value="Планировка_откосов_на_неукрепленной_обочине_лево" />
+      </Initializator>
+      <Property Name="Code" Value="2580" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+      <Semantic Index="0" Name="TYPE_1" Handle="3" Value="''" />
+      <Semantic Index="0" Name="REQUIREMENT_MATERIAL" Handle="4" Value="''" />
+    </Volume>
+    <Volume Name="Ширина_укрепления_обочины_лево">
+      <Initializator>
+        <Arg Name="contour" Value="Низ_укрепленной_части_обочины_лево" />
+      </Initializator>
+      <Property Name="Code" Value="2564" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+    </Volume>
+    <Volume Name="Ширина_покрытия_право">
+      <Initializator>
+        <Arg Name="contour" Value="Верх_покрытия_право" />
+      </Initializator>
+      <Property Name="Code" Value="2501" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+    </Volume>
+    <Volume Name="Ширина_обочины_право">
+      <Initializator>
+        <Arg Name="contour" Value="Верх_обочины_право" />
+      </Initializator>
+      <Property Name="Code" Value="2560" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+    </Volume>
+    <Volume Name="Ширина_основания_право">
+      <Initializator>
+        <Arg Name="contour" Value="Средняя_линия_право" />
+      </Initializator>
+      <Property Name="Code" Value="2521" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+    </Volume>
+    <Volume Name="Ширина_укрепления_обочины_право">
+      <Initializator>
+        <Arg Name="contour" Value="Низ_укрепленной_части_обочины_право" />
+      </Initializator>
+      <Property Name="Code" Value="2564" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+    </Volume>
+    <Volume Name="Ширина_неукрепленной_части_обочины_право">
+      <Initializator>
+        <Arg Name="contour" Value="Планировка_откосов_на_неукрепленной_обочине_право" />
+      </Initializator>
+      <Property Name="Code" Value="2580" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+      <Semantic Index="0" Name="TYPE_1" Handle="3" Value="''" />
+      <Semantic Index="0" Name="REQUIREMENT_MATERIAL" Handle="4" Value="''" />
+    </Volume>
+    <Volume Name="Планировка_обочины_право">
+      <Initializator>
+        <Arg Name="contour" Value="Низ_планировки_обочины_право" />
+      </Initializator>
+      <Property Name="Code" Value="2665" />
+      <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+    </Volume>
+    <Volume Name="Объем_покрытия_лево">
+      <Initializator>
+        <Arg Name="contour" Value="Покрытие_лево" />
+      </Initializator>
+      <Property Name="Code" Value="2500" />
+      <Semantic Index="0" Name="" Handle="3" Value="''" />
+      <Semantic Index="0" Name="&lt;class&gt;SmdxTemplate&lt;/class&gt;" Handle="7" Value="'SmdxPavementLayerVolume3d'" />
+      <Semantic Index="0" Name="THEIGHT" Handle="6" Value="0.0000000" />
+      <Semantic Index="0" Name="WORKING_TYPE" Handle="8" Value="'Покрытие'" />
+      <Semantic Index="0" Name="MATERIAL" Handle="9" Value="''" />
+    </Volume>
+    <Volume Name="Объем_основания_лево">
+      <Initializator>
+        <Arg Name="contour" Value="Основание_лево" />
+      </Initializator>
+      <Property Name="Code" Value="2520" />
+      <Semantic Index="0" Name="" Handle="3" Value="''" />
+      <Semantic Index="0" Name="&lt;class&gt;SmdxTemplate&lt;/class&gt;" Handle="7" Value="'SmdxBaseLayerVolume3d'" />
+      <Semantic Index="0" Name="THEIGHT" Handle="6" Value="0.0000000" />
+      <Semantic Index="0" Name="WORKING_TYPE" Handle="8" Value="'Основание'" />
+      <Semantic Index="0" Name="MATERIAL" Handle="9" Value="''" />
+    </Volume>
+    <Volume Name="Объем_неукрепленной_части_обочины_лево">
+      <Initializator>
+        <Arg Name="contour" Value="Неукрепленная_часть_обочины_лево" />
+      </Initializator>
+      <Property Name="Code" Value="2562" />
+      <Semantic Index="0" Name="" Handle="4" Value="''" />
+    </Volume>
+    <Volume Name="Объем_укрепленной_части_обочины_лево">
+      <Initializator>
+        <Arg Name="contour" Value="Укрепленная_часть_обочины_лево" />
+      </Initializator>
+      <Property Name="Code" Value="2561" />
+      <Semantic Index="0" Name="" Handle="4" Value="''" />
+    </Volume>
+    <Volume Name="Объем_укрепленной_части_обочины_право">
+      <Initializator>
+        <Arg Name="contour" Value="Укрепленная_часть_обочины_право" />
+      </Initializator>
+      <Property Name="Code" Value="2561" />
+      <Semantic Index="0" Name="" Handle="4" Value="''" />
+    </Volume>
+    <Volume Name="Объем_неукрепленной_части_обочины_право">
+      <Initializator>
+        <Arg Name="contour" Value="Неукрепленная_часть_обочины_право" />
+      </Initializator>
+      <Property Name="Code" Value="2562" />
+      <Semantic Index="0" Name="" Handle="4" Value="''" />
+    </Volume>
+    <Volume Name="Объем_покрытия_право">
+      <Initializator>
+        <Arg Name="contour" Value="Покрытие_право" />
+      </Initializator>
+      <Property Name="Code" Value="2500" />
+      <Semantic Index="0" Name="" Handle="3" Value="''" />
+      <Semantic Index="0" Name="&lt;class&gt;SmdxTemplate&lt;/class&gt;" Handle="7" Value="'SmdxPavementLayerVolume3d'" />
+      <Semantic Index="0" Name="THEIGHT" Handle="6" Value="0.0000000" />
+      <Semantic Index="0" Name="WORKING_TYPE" Handle="8" Value="'Покрытие'" />
+      <Semantic Index="0" Name="MATERIAL" Handle="9" Value="''" />
+    </Volume>
+    <Volume Name="Объем_основания_право">
+      <Initializator>
+        <Arg Name="contour" Value="Основание_право" />
+      </Initializator>
+      <Property Name="Code" Value="2520" />
+      <Semantic Index="0" Name="" Handle="3" Value="''" />
+      <Semantic Index="0" Name="&lt;class&gt;SmdxTemplate&lt;/class&gt;" Handle="7" Value="'SmdxBaseLayerVolume3d'" />
+      <Semantic Index="0" Name="THEIGHT" Handle="6" Value="0.0000000" />
+      <Semantic Index="0" Name="WORKING_TYPE" Handle="8" Value="'Основание'" />
+      <Semantic Index="0" Name="MATERIAL" Handle="9" Value="''" />
+    </Volume>
+    <Component TypeName="road_fill_cut_volume,FillCutConstruction" Type="Python" Name="Объемы_насыпи_выемки">
+      <Property Name="LeftLayerGrade" Value="LS3 * 1000" />
+      <Property Name="RightLayerGrade" Value="RS3 * 1000" />
+    </Component>
+    <Component TypeName="road_psp,PspConstruction" Type="Python" Name="Объем_ПСП" />
+  </Components>
+</ActConstruction>

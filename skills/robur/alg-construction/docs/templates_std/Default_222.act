@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ActConstruction>
+  <ExistingGround ClElevation="0" EgElevation="0" Inclination="0" AgElevation="0" AgLeftOffset="0" AgRightOffset="0" AgGrade="0" />
+  <AlignmentCrossing />
+  <Variables />
+  <Properties />
+  <Semantics />
+  <Components>
+    <Node Name="Ось_трассы">
+      <Initializator>
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="0.0000000" />
+      </Initializator>
+    </Node>
+    <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegmentList" Type="DotNet" Name="Верх_слева" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment">
+      <Property Name="Node" Value="Ось_трассы" />
+      <Components>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса">
+          <Property Name="Mode" Value="0" />
+          <Property Name="Value1" Value="-LOFFSX1" />
+          <Property Name="Value2" Value="LOFFSY1 - CLY" />
+          <Property Name="Code" Value="400" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Возвышение_кромки">
+          <Property Name="Mode" Value="0" />
+          <Property Name="Value1" Value="0.0000000" />
+          <Property Name="Value2" Value="0.1500000" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Тротуар">
+          <Property Name="Code" Value="553" />
+        </Component>
+      </Components>
+    </Component>
+    <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegmentList" Type="DotNet" Name="Верх_справа" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment">
+      <Property Name="Node" Value="Ось_трассы" />
+      <Property Name="Side" Value="1" />
+      <Components>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса">
+          <Property Name="Mode" Value="0" />
+          <Property Name="Value1" Value="ROFFSX1" />
+          <Property Name="Value2" Value="ROFFSY1 - CLY" />
+          <Property Name="Code" Value="400" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Возвышение_кромки">
+          <Property Name="Mode" Value="0" />
+          <Property Name="Value1" Value="0.0000000" />
+          <Property Name="Value2" Value="0.1500000" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Тротуар">
+          <Property Name="Code" Value="553" />
+        </Component>
+      </Components>
+    </Component>
+    <Sequence Name="Объемы">
+      <Component TypeName="renew_construction,RenewConstruction" Type="Python" Name="Выравнивание_покрытия_по_типам">
+        <Property Name="node1" Value="Верх_слева['Полоса']['SegmentNode']" />
+        <Property Name="node2" Value="Верх_справа['Полоса']['SegmentNode']" />
+      </Component>
+      <Component TypeName="road_fill_cut_volume,FillCutConstruction" Type="Python" Name="Объем_насыпи_и_выемки" />
+      <Component TypeName="road_psp,PspConstruction" Type="Python" Name="Объем_ПСП" />
+    </Sequence>
+  </Components>
+</ActConstruction>

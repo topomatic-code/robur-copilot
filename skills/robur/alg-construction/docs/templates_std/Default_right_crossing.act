@@ -1,0 +1,437 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ActConstruction>
+  <ExistingGround ClElevation="0" EgElevation="0" Inclination="0" AgElevation="0" AgLeftOffset="0" AgRightOffset="0" AgGrade="0" />
+  <AlignmentCrossing />
+  <Variables />
+  <Properties>
+    <Property Name="HRW1" Type="Double" DefaultValue="0.07" DisplayName="1-й слой" Description="Толщина 1-ого слоя покрытия" Category="Конструкция основной проезжей части|Толщина, м|Покрытия" />
+    <Property Name="HRW2" Type="Double" DefaultValue="0.08" DisplayName="2-й слой" Description="Толщина 2-ого слоя покрытия" Category="Конструкция основной проезжей части|Толщина, м|Покрытия" />
+    <Property Name="HRW3" Type="Double" DefaultValue="0.00" DisplayName="3-й слой" Description="Толщина 3-ого слоя покрытия" Category="Конструкция основной проезжей части|Толщина, м|Покрытия" />
+    <Property Name="HF1" Type="Double" DefaultValue="0.35" DisplayName="1-й слой" Description="Толщина 1-ого слоя основания" Category="Конструкция основной проезжей части|Толщина, м|Основания" />
+    <Property Name="HF2" Type="Double" DefaultValue="0" DisplayName="2-й слой" Description="Толщина 2-ого слоя основания" Category="Конструкция основной проезжей части|Толщина, м|Основания" />
+    <Property Name="HUL" Type="Double" DefaultValue="0.5" DisplayName="Подстилающего&#xD;&#xA;слоя" Description="Толщина подстилающего слоя" Category="Конструкция основной проезжей части|Толщина, м" />
+    <Property Name="HWL" Type="Double" DefaultValue="0" DisplayName="Рабочего&#xD;&#xA;слоя" Description="Толщина рабочего слоя" Category="Конструкция основной проезжей части|Толщина, м" />
+    <Property Name="DESC_H" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Конструкция основной проезжей части|" />
+    <Property Name="HRSS1L" Type="Double" DefaultValue="0.2" DisplayName="1-й слой" Description="Толщина 1-ого слоя 2-й зоны обочины слева" Category="Конструкция обочины слева|Толщины, м|2-я зона" />
+    <Property Name="HRSS2L" Type="Double" DefaultValue="0" DisplayName="2-й слой" Description="Толщина 2-ого слоя 2-й зоны обочины слева" Category="Конструкция обочины слева|Толщины, м|2-я зона" />
+    <Property Name="HRSS3L" Type="Double" DefaultValue="0" DisplayName="3-й слой" Description="Толщина 3-ого слоя 2-й зоны обочины слева" Category="Конструкция обочины слева|Толщины, м|2-я зона" />
+    <Property Name="HRSTL" Type="Double" DefaultValue="0.15" DisplayName="3-я зона" Description="Толщина слоя 3-й зоны обочины слева" Category="Конструкция обочины слева|Толщины, м" />
+    <Property Name="DESC_HRSL" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Конструкция обочины слева|" />
+    <Property Name="HRSS1R" Type="Double" DefaultValue="0.2" DisplayName="1-й слой" Description="Толщина 1-ого слоя 2-й зоны обочины справа" Category="Конструкция обочины справа|Толщины, м|2-я зона" />
+    <Property Name="HRSS2R" Type="Double" DefaultValue="0" DisplayName="2-й слой" Description="Толщина 2-ого слоя 2-й зоны обочины справа" Category="Конструкция обочины справа|Толщины, м|2-я зона" />
+    <Property Name="HRSS3R" Type="Double" DefaultValue="0" DisplayName="3-й слой" Description="Толщина 3-ого слоя 2-й зоны обочины справа" Category="Конструкция обочины справа|Толщины, м|2-я зона" />
+    <Property Name="HRSTR" Type="Double" DefaultValue="0.15" DisplayName="3-я зона" Description="Толщина слоя 3-й зоны обочины справа" Category="Конструкция обочины справа|Толщины, м" />
+    <Property Name="DESC_HRSR" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Конструкция обочины справа|" />
+    <Property Name="WRW" Type="Double" DefaultValue="0" DisplayName="2-й слой" Description="Уширение 2-ого слоя покрытия" Category="Уширение и заложение слоев|Уширение слоев, м|Покрытие" />
+    <Property Name="WRW1" Type="Double" DefaultValue="0" DisplayName="3-й слой" Description="Уширение 3-его слоя покрытия" Category="Уширение и заложение слоев|Уширение слоев, м|Покрытие" />
+    <Property Name="WF1L" Type="Double" DefaultValue="0.3" DisplayName="1-й слой" Description="Уширение 1-ого слоя основания слева" Category="Уширение и заложение слоев|Уширение слоев, м|Основания|Слева" />
+    <Property Name="WF2L" Type="Double" DefaultValue="0.3" DisplayName="2-й слой" Description="Уширение 2-ого слоя основания слева" Category="Уширение и заложение слоев|Уширение слоев, м|Основания|Слева" />
+    <Property Name="WF1R" Type="Double" DefaultValue="0.3" DisplayName="1-й слой" Description="Уширение 1-ого слоя основания справа" Category="Уширение и заложение слоев|Уширение слоев, м|Основания|Справа" />
+    <Property Name="WF2R" Type="Double" DefaultValue="0.3" DisplayName="2-й слой" Description="Уширение 2-ого слоя основания справа" Category="Уширение и заложение слоев|Уширение слоев, м|Основания|Справа" />
+    <Property Name="SF1" Type="Double" DefaultValue="1" DisplayName="1-й слой" Description="Заложение 1-ого слоя основания" Category="Уширение и заложение слоев|Заложение слоев, 1:|Основания" />
+    <Property Name="SF2" Type="Double" DefaultValue="1" DisplayName="2-й слой" Description="Заложение 2-ого слоя основания" Category="Уширение и заложение слоев|Заложение слоев, 1:|Основания" />
+    <Property Name="SRS3" Type="Double" DefaultValue="1" DisplayName="Обочины&#xD;&#xA;2-й зоны&#xD;&#xA;3-й слой" Description="Заложение слоев обочины" Category="Уширение и заложение слоев|Заложение слоев, 1:|" />
+    <Property Name="DESC_ADD" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Уширение и заложение слоев|" />
+    <Property Name="MRW1" Type="String" DefaultValue="" DisplayName="1-й слой" Description="Материал 1-ого слоя покрытия" Category="Материалы конструкции основной проезжей части|Материалы|Покрытия" />
+    <Property Name="MRW2" Type="String" DefaultValue="" DisplayName="2-й слой" Description="Материал 2-ого слоя покрытия" Category="Материалы конструкции основной проезжей части|Материалы|Покрытия" />
+    <Property Name="MRW3" Type="String" DefaultValue="" DisplayName="3-й слой" Description="Материал 3-ого слоя покрытия" Category="Материалы конструкции основной проезжей части|Материалы|Покрытия" />
+    <Property Name="MF1" Type="String" DefaultValue="" DisplayName="1-й слой" Description="Материал 1-ого слоя основания" Category="Материалы конструкции основной проезжей части|Материалы|Основания" />
+    <Property Name="MF2" Type="String" DefaultValue="" DisplayName="2-й слой" Description="Материал 2-ого слоя основания" Category="Материалы конструкции основной проезжей части|Материалы|Основания" />
+    <Property Name="MUL" Type="String" DefaultValue="" DisplayName="Подстилающего&#xD;&#xA;слоя" Description="Материал подстилающего слоя" Category="Материалы конструкции основной проезжей части|Материалы|" />
+    <Property Name="MWL" Type="String" DefaultValue="" DisplayName="Рабочего&#xD;&#xA;слоя" Description="Материал рабочего слоя" Category="Материалы конструкции основной проезжей части|Материалы|" />
+    <Property Name="MPRS" Type="String" DefaultValue="" DisplayName="Присыпной&#xD;&#xA;обочины" Description="Материал присыпной обочины" Category="Материалы конструкции основной проезжей части|Материалы|" />
+    <Property Name="DESC_M1" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Материалы конструкции основной проезжей части|" />
+    <Property Name="MRSS1R" Type="String" DefaultValue="" DisplayName="1-й слой" Description="Материал 1-ого слоя 2-й зоны обочины справа" Category="Материалы конструкции обочины справа|Материалы|2-я зона" />
+    <Property Name="MRSS2R" Type="String" DefaultValue="" DisplayName="2-й слой" Description="Материал 2-ого слоя 2-й зоны обочины справа" Category="Материалы конструкции обочины справа|Материалы|2-я зона" />
+    <Property Name="MRSS3R" Type="String" DefaultValue="" DisplayName="3-й слой" Description="Материал 3-ого слоя 2-й зоны обочины справа" Category="Материалы конструкции обочины справа|Материалы|2-я зона" />
+    <Property Name="MRSTR" Type="String" DefaultValue="" DisplayName="3-я зона" Description="Материал слоя 3-й зоны обочины справа" Category="Материалы конструкции обочины справа|Материалы" />
+    <Property Name="DESC_M3" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Материалы конструкции обочины справа|" />
+  </Properties>
+  <Semantics />
+  <Components>
+    <Node Name="Ось_трассы">
+      <Initializator>
+        <Arg Name="x" Value="X0" />
+        <Arg Name="y" Value="Y0" />
+      </Initializator>
+      <Property Name="Code" Value="257" />
+    </Node>
+    <Node Name="Кромка_лево">
+      <Initializator>
+        <Arg Name="x" Value="LOFFSX1" />
+        <Arg Name="y" Value="LOFFSY1 - CLY" />
+      </Initializator>
+    </Node>
+    <Node Name="Подстилающий_слой_ось">
+      <Initializator>
+        <Arg Name="node" Value="Кромка_лево" />
+        <Arg Name="x" Value="0.0000000" />
+        <Arg Name="y" Value="-HRW1 - HRW2 - HRW3 - HF1 - HF2 - HUL" />
+      </Initializator>
+      <Property Name="Code" Value="255" />
+    </Node>
+    <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegmentList" Type="DotNet" Name="Верх_справа" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment">
+      <Property Name="Node" Value="Кромка_лево" />
+      <Property Name="Side" Value="1" />
+      <Components>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса_движения">
+          <Property Name="Code" Value="400" />
+          <Property Name="Node" Value="Ось_трассы" />
+          <Property Name="Mode" Value="0" />
+          <Property Name="Value1" Value="0.0000000" />
+          <Property Name="Value2" Value="0.0000000" />
+          <Property Name="NodeCode" Value="311" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Краевая_полоса">
+          <Property Name="Code" Value="400" />
+          <Property Name="Node" Value="Ось_трассы" />
+          <Property Name="Mode" Value="0" />
+          <Property Name="Value1" Value="RX7" />
+          <Property Name="Value2" Value="RY7 if fabs(LOFFSX1) &lt; 0.0010000 else RX7 * (LOFFSY1 - CLY) / LOFFSX1" />
+          <Property Name="NodeCode" Value="321" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Возвышение_кромки">
+          <Property Name="Mode" Value="0" />
+          <Property Name="Value1" Value="0.0000000" />
+          <Property Name="Value2" Value="P3" />
+          <Property Name="NodeCode" Value="261" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Укреплённая_обочина">
+          <Property Name="Mode" Value="0" />
+          <Property Name="Value1" Value="RIGHT_SIDE2_WIDTH" />
+          <Property Name="Value2" Value="RIGHT_SIDE2_ELEVATION" />
+          <Property Name="Code" Value="2560" />
+          <Property Name="NodeCode" Value="327" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Возвышение_обочины">
+          <Property Name="Mode" Value="0" />
+          <Property Name="Value1" Value="0.0000000" />
+          <Property Name="Value2" Value="P8" />
+          <Property Name="Code" Value="2560" />
+          <Property Name="NodeCode" Value="323" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Неукреплённая_обочина">
+          <Property Name="Code" Value="2560" />
+          <Property Name="Node" Value="Ось_трассы" />
+          <Property Name="Mode" Value="0" />
+          <Property Name="Value1" Value="RX8" />
+          <Property Name="Value2" Value="(RY8 if fabs(LOFFSX1) &lt; 0.0010000 else RX7 * (LOFFSY1 - CLY) / LOFFSX1 + (RY8 - RY7)) + P3 + P8" />
+          <Property Name="NodeCode" Value="259" />
+        </Component>
+      </Components>
+    </Component>
+    <Component TypeName="road_right_slope,RightSlope" Type="Python" Name="Откос_справа">
+      <Property Name="Earth" Value="design_context['Eg']['EgContour']" />
+      <Property Name="Edge" Value="Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+      <SemanticEx Index="0" Handle="7" Value="BANK_RIGHT_SLOPE_FILL_HEIGHT_TOP" Code="2680" Category="Досыпка растительного грунта на откосы" />
+      <SemanticEx Index="1" Handle="7" Value="BANK_RIGHT_SLOPE_FILL_HEIGHT_BOTTOM" Code="2681" Category="Дополнительная досыпка растительного грунта на откосы" />
+      <SemanticEx Index="2" Handle="8" Value="BANK_RIGHT_SLOPE_DITCH_HEIGHT_SLOPE" Code="2583" Category="Укрепление откоса кювета" />
+      <SemanticEx Index="3" Handle="8" Value="BANK_RIGHT_SLOPE_DITCH_HEIGHT_BOTTOM" Code="2584" Category="Укрепление дна кювета" />
+    </Component>
+    <Sequence Name="Верх_земполотна_справа">
+      <Ray Name="Луч_откос_право">
+        <Initializator>
+          <Arg Name="node" Value="Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+          <Arg Name="x" Value="RIGHT_M1" />
+          <Arg Name="y" Value="-1.0000000" />
+        </Initializator>
+      </Ray>
+      <Ray Name="Луч_низ_подстилающего_слоя_право">
+        <Initializator>
+          <Arg Name="node" Value="Подстилающий_слой_ось" />
+          <Arg Name="x" Value="1.0000000" />
+          <Arg Name="y" Value="-RS3" />
+        </Initializator>
+      </Ray>
+      <Node Name="Подстилающий_слой_право">
+        <Initializator>
+          <Arg Name="ray1" Value="Луч_низ_подстилающего_слоя_право" />
+          <Arg Name="ray2" Value="Луч_откос_право" />
+        </Initializator>
+        <Property Name="Code" Value="269" />
+      </Node>
+      <Contour Name="Контур_верх_земполотна_право">
+        <Property Name="IsRedLinePart" Value="False" />
+        <Property Name="Code" Value="480" />
+        <Nodes>
+          <Node>Подстилающий_слой_ось</Node>
+          <Node>Подстилающий_слой_право</Node>
+        </Nodes>
+      </Contour>
+    </Sequence>
+    <Sequence Name="Рабочий_слой">
+      <Node Name="Рабочий_слой_ось">
+        <Initializator>
+          <Arg Name="node" Value="Кромка_лево" />
+          <Arg Name="x" Value="0.0000000" />
+          <Arg Name="y" Value="-HRW1 - HRW2 - HRW3 - HF1 - HF2 - HUL - HWL" />
+        </Initializator>
+      </Node>
+      <Ray Name="Луч_низ_рабочего_слоя_лево">
+        <Initializator>
+          <Arg Name="node" Value="Рабочий_слой_ось" />
+          <Arg Name="x" Value="-1.0000000" />
+          <Arg Name="y" Value="-LS3" />
+        </Initializator>
+      </Ray>
+      <Ray Name="Луч_низ_рабочего_слоя_право">
+        <Initializator>
+          <Arg Name="node" Value="Рабочий_слой_ось" />
+          <Arg Name="x" Value="1.0000000" />
+          <Arg Name="y" Value="-RS3" />
+        </Initializator>
+      </Ray>
+      <Node Name="Рабочий_слой_право1">
+        <Initializator>
+          <Arg Name="ray1" Value="Луч_низ_рабочего_слоя_право" />
+          <Arg Name="ray2" Value="Луч_откос_право" />
+        </Initializator>
+        <Property Name="Code" Value="271" />
+      </Node>
+      <Contour Name="Контур_рабочего_слоя_право">
+        <Property Name="IsRedLinePart" Value="False" />
+        <Property Name="Code" Value="470" />
+        <Nodes>
+          <Node>Рабочий_слой_ось</Node>
+          <Node>Рабочий_слой_право1</Node>
+        </Nodes>
+      </Contour>
+      <Contour Name="Базовый_контур_рабочего_слоя_право">
+        <Property Name="IsRedLinePart" Value="False" />
+        <Nodes>
+          <Node>Рабочий_слой_ось</Node>
+          <Node>Рабочий_слой_право1</Node>
+          <Node>Подстилающий_слой_право</Node>
+          <Node>Подстилающий_слой_ось</Node>
+          <Node>Рабочий_слой_ось</Node>
+        </Nodes>
+      </Contour>
+      <Component TypeName="contour_sect_construction,ContourSectConsturction" Type="Python" Name="Рабочий_слой_право">
+        <Property Name="cutting" Value="Откос_справа" />
+        <Property Name="inner" Value="Базовый_контур_рабочего_слоя_право" />
+        <Property Name="semanticCode0" Value="2550" />
+        <Property Name="buildBottom" Value="False" />
+        <Property Name="cutByEarth" Value="True" />
+        <SemanticEx Index="0" Handle="9" Value="HWL" Code="2550" Category="Контур" />
+        <SemanticEx Index="0" Handle="8" Value="MWL" Code="2550" Category="Контур" />
+      </Component>
+    </Sequence>
+    <Sequence Name="Дорожные_конструкции">
+      <Condition Name="Устраивать_бордюр_у_кромки_справа">
+        <Expression>RIGHT_BORDER_SIDE1</Expression>
+        <True Name="Да">
+          <Component TypeName="road_border" Type="Act" Name="Бордюр_у_кромки_справа">
+            <Property Name="node" Value="Верх_справа['Возвышение_кромки']['SegmentNode']" />
+            <Property Name="side" Value="ActSide.Right" />
+            <Property Name="w" Value="0.1800000" />
+            <Semantic Index="0" Name="" Handle="1" Value="3" Code="2900" Category="Камень" />
+          </Component>
+        </True>
+        <False Name="Нет" />
+      </Condition>
+      <Condition Name="Устраивать_бордюр_у_обочины_справа">
+        <Expression>RIGHT_BORDER_SIDE2</Expression>
+        <True Name="Да">
+          <Component TypeName="road_border" Type="Act" Name="Бордюр_у_обочины_справа">
+            <Property Name="node" Value="Верх_справа['Возвышение_обочины']['SegmentNode']" />
+            <Property Name="side" Value="ActSide.Right" />
+            <Property Name="w" Value="0.1800000" />
+            <Semantic Index="0" Name="" Handle="1" Value="3" Code="2900" Category="Камень" />
+          </Component>
+        </True>
+        <False Name="Нет" />
+      </Condition>
+    </Sequence>
+    <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Проезжая_часть_справа" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+      <Property Name="Contour" Value="Верх_справа['Contour']" />
+      <Property Name="Node1" Value="Кромка_лево" />
+      <Property Name="Node2" Value="Верх_справа['Краевая_полоса']['SegmentNode']" />
+      <Components>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Покрытие_слой_1">
+          <Property Name="Depth" Value="HRW1" />
+          <Property Name="semanticCode0" Value="2500" />
+          <Property Name="BuildTop" Value="True" />
+          <Property Name="semanticCode1" Value="2502" />
+          <SemanticEx Index="0" Handle="6" Value="HRW1" Code="2500" Category="Контур" />
+          <SemanticEx Index="0" Handle="9" Value="MRW1" Code="2500" Category="Контур" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Покрытие_слой_2">
+          <Property Name="Depth" Value="HRW2" />
+          <Property Name="Width2" Value="WRW" />
+          <Property Name="Grade2" Value="RS2 * 1000" />
+          <Property Name="semanticCode0" Value="2503" />
+          <Property Name="BuildTop" Value="True" />
+          <Property Name="semanticCode1" Value="2504" />
+          <SemanticEx Index="0" Handle="7" Value="HRW2" Code="2503" Category="Контур" />
+          <SemanticEx Index="0" Handle="9" Value="MRW2" Code="2503" Category="Контур" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Покрытие_слой_3">
+          <Property Name="Depth" Value="HRW3" />
+          <Property Name="Width2" Value="WRW1" />
+          <Property Name="Grade2" Value="RS2 * 1000" />
+          <Property Name="semanticCode0" Value="2505" />
+          <Property Name="BuildTop" Value="True" />
+          <Property Name="semanticCode1" Value="2506" />
+          <SemanticEx Index="0" Handle="7" Value="HRW3" Code="2505" Category="Контур" />
+          <SemanticEx Index="0" Handle="9" Value="MRW3" Code="2505" Category="Контур" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Основание_слой_1">
+          <Property Name="Depth" Value="HF1" />
+          <Property Name="Width2" Value="WF1R" />
+          <Property Name="Grade2" Value="(RS2 if fabs(LOFFSX1) &lt; 0.0010000 else -(LOFFSY1 - CLY) / LOFFSX1) * 1000" />
+          <Property Name="Slope2" Value="SF1" />
+          <Property Name="semanticCode0" Value="2520" />
+          <Property Name="BuildMiddle" Value="True" />
+          <Property Name="semanticCode2" Value="2521" />
+          <SemanticEx Index="0" Handle="6" Value="HF1" Code="2520" Category="Контур" />
+          <SemanticEx Index="0" Handle="9" Value="MF1" Code="2520" Category="Контур" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Основание_слой_2">
+          <Property Name="Depth" Value="HF2" />
+          <Property Name="Width2" Value="WF2R" />
+          <Property Name="Grade2" Value="(RS2 if fabs(LOFFSX1) &lt; 0.0010000 else -(LOFFSY1 - CLY) / LOFFSX1) * 1000" />
+          <Property Name="Slope2" Value="SF2" />
+          <Property Name="semanticCode0" Value="2523" />
+          <Property Name="BuildMiddle" Value="True" />
+          <Property Name="semanticCode2" Value="2522" />
+          <SemanticEx Index="0" Handle="7" Value="HF2" Code="2523" Category="Контур" />
+          <SemanticEx Index="0" Handle="9" Value="MF2" Code="2523" Category="Контур" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Подстилающий_слой">
+          <Property Name="Depth" Value="Контур_верх_земполотна_право" />
+          <Property Name="Grade2" Value="(RS2 if fabs(LOFFSX1) &lt; 0.0010000 else -(LOFFSY1 - CLY) / LOFFSX1) * 1000" />
+          <Property Name="Width2" Value="Откос_справа['RightSlopeFillAndDitchFillContour'] if Откос_справа['RightSlopeFillAndDitchFillContour'] != None else Откос_справа['RightSlopeEmptyContour']" />
+          <Property Name="semanticCode0" Value="2540" />
+          <Property Name="BuildTop" Value="True" />
+          <Property Name="semanticCode1" Value="401" />
+          <Property Name="BuildBottom" Value="True" />
+          <Property Name="semanticCode3" Value="403" />
+          <SemanticEx Index="0" Handle="6" Value="HUL" Code="2540" Category="Контур" />
+          <SemanticEx Index="0" Handle="9" Value="MUL" Code="2540" Category="Контур" />
+        </Component>
+      </Components>
+    </Component>
+    <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Укреплённая_обочина_справа" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+      <Property Name="Contour" Value="Верх_справа['Contour']" />
+      <Property Name="Node1" Value="Верх_справа['Возвышение_кромки']['SegmentNode']" />
+      <Property Name="Node2" Value="Верх_справа['Укреплённая_обочина']['SegmentNode']" />
+      <Components>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Укрепленная_слой_1">
+          <Property Name="Depth" Value="HRSS1R" />
+          <Property Name="semanticCode0" Value="2566" />
+          <Property Name="BuildTop" Value="True" />
+          <Property Name="semanticCode1" Value="2565" />
+          <SemanticEx Index="0" Handle="6" Value="HRSS1R" Code="2566" Category="Контур" />
+          <SemanticEx Index="0" Handle="7" Value="MRSS1R" Code="2566" Category="Контур" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Укрепленная_слой_2">
+          <Property Name="Depth" Value="HRSS2R" />
+          <Property Name="semanticCode0" Value="2568" />
+          <Property Name="BuildTop" Value="True" />
+          <Property Name="semanticCode1" Value="2567" />
+          <SemanticEx Index="0" Handle="6" Value="HRSS2R" Code="2568" Category="Контур" />
+          <SemanticEx Index="0" Handle="7" Value="MRSS2R" Code="2568" Category="Контур" />
+        </Component>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Укрепленная_слой_3">
+          <Property Name="Depth" Value="HRSS3R" />
+          <Property Name="Grade2" Value="-RIGHT_SIDE2_ELEVATION / RIGHT_SIDE2_WIDTH * 1000 if fabs(RIGHT_SIDE2_WIDTH) &gt; 0.0010000 else 0" />
+          <Property Name="Slope2" Value="SRS3" />
+          <Property Name="semanticCode0" Value="2559" />
+          <Property Name="BuildMiddle" Value="True" />
+          <Property Name="semanticCode2" Value="2569" />
+          <SemanticEx Index="0" Handle="6" Value="HRSS3R" Code="2559" Category="Контур" />
+          <SemanticEx Index="0" Handle="7" Value="MRSS3R" Code="2559" Category="Контур" />
+        </Component>
+      </Components>
+    </Component>
+    <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Неукреплённая_обочина_справа" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+      <Property Name="Contour" Value="Верх_справа['Contour']" />
+      <Property Name="Node1" Value="Верх_справа['Возвышение_обочины']['SegmentNode']" />
+      <Property Name="Node2" Value="Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+      <Components>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Неукрепленная_слой">
+          <Property Name="Depth" Value="HRSTR" />
+          <Property Name="semanticCode0" Value="2562" />
+          <Property Name="BuildTop" Value="True" />
+          <Property Name="semanticCode1" Value="2665" />
+          <SemanticEx Index="0" Handle="6" Value="HRSTR" Code="2562" Category="Контур" />
+          <SemanticEx Index="0" Handle="8" Value="MRSTR" Code="2562" Category="Контур" />
+        </Component>
+      </Components>
+    </Component>
+    <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Присыпная_обочина_справа" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+      <Property Name="Contour" Value="Верх_справа['Contour']" />
+      <Property Name="Node1" Value="Верх_справа['Возвышение_кромки']['SegmentNode']" />
+      <Property Name="Node2" Value="Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+      <Components>
+        <Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Присыпная_обочина_слой">
+          <Property Name="Depth" Value="Контур_верх_земполотна_право" />
+          <Property Name="Width2" Value="Откос_справа['RightSlopeFillAndDitchFillContour'] if Откос_справа['RightSlopeFillAndDitchFillContour'] != None else Откос_справа['RightSlopeEmptyContour']" />
+          <Property Name="semanticCode0" Value="2563" />
+          <SemanticEx Index="0" Handle="8" Value="MPRS" Code="2563" Category="Контур" />
+        </Component>
+      </Components>
+    </Component>
+    <Sequence Name="Разное">
+      <Component TypeName="cut_construction,CutConstruction" Type="Python" Name="Разрывы_верха_земполотна" />
+      <Component TypeName="broadening_construction,BroadeningConstruction" Type="Python" Name="Реконструкция_существующего_покрытия">
+        <Property Name="center" Value="Ось_трассы" />
+        <Property Name="leftEdge" Value="Кромка_лево" />
+        <Property Name="rightEdge" Value="Верх_справа['Краевая_полоса']['SegmentNode']" />
+      </Component>
+      <Component TypeName="renew_construction,RenewConstruction" Type="Python" Name="Выравнивание_покрытия_по_типам">
+        <Property Name="node1" Value="Кромка_лево" />
+        <Property Name="node2" Value="Верх_справа['Краевая_полоса']['SegmentNode']" />
+      </Component>
+    </Sequence>
+    <Sequence Name="Объемы">
+      <Sequence Name="Справа">
+        <Volume Name="Ширина_покрытия_право">
+          <Initializator>
+            <Arg Name="contour" Value="Верх_справа['Contour']" />
+            <Arg2 Name="beg" Value="Кромка_лево" />
+            <Arg2 Name="end" Value="Верх_справа['Краевая_полоса']['SegmentNode']" />
+          </Initializator>
+          <Property Name="Code" Value="2501" />
+          <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+        </Volume>
+        <Volume Name="Ширина_обочины_право">
+          <Initializator>
+            <Arg Name="contour" Value="Верх_справа['Укреплённая_обочина']['SegmentContour']" />
+          </Initializator>
+          <Property Name="Code" Value="2560" />
+          <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+        </Volume>
+        <Volume Name="Ширина_обочины_право2">
+          <Initializator>
+            <Arg Name="contour" Value="Верх_справа['Неукреплённая_обочина']['SegmentContour']" />
+          </Initializator>
+          <Property Name="Code" Value="2560" />
+          <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+        </Volume>
+        <Volume Name="Ширина_неукрепленной_части_обочины_право">
+          <Initializator>
+            <Arg Name="contour" Value="Верх_справа['Неукреплённая_обочина']['SegmentContour']" />
+          </Initializator>
+          <Property Name="Code" Value="2580" />
+          <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+        </Volume>
+        <Volume Name="Ширина_укрепления_обочины_право">
+          <Initializator>
+            <Arg Name="contour" Value="Верх_справа['Укреплённая_обочина']['SegmentContour']" />
+          </Initializator>
+          <Property Name="Code" Value="2564" />
+          <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+        </Volume>
+        <Volume Name="Планировка_верх_земполотна_право">
+          <Initializator>
+            <Arg Name="contour" Value="Проезжая_часть_справа['Подстилающий_слой']['LayerBottomContour']" />
+          </Initializator>
+          <Property Name="Code" Value="2660" />
+          <Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+        </Volume>
+      </Sequence>
+      <Component TypeName="road_fill_cut_volume,FillCutConstruction" Type="Python" Name="Объем_насыпи_и_выемки" />
+    </Sequence>
+  </Components>
+</ActConstruction>
