@@ -1,0 +1,2937 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ActConstruction>
+	<Properties>
+		<Property Name="HRW1" Type="Double" DefaultValue="0.07" DisplayName="1-й слой" Description="Толщина 1-ого слоя покрытия" Category="Конструкция основной проезжей части|Толщина, м|Покрытия" />
+		<Property Name="HRW2" Type="Double" DefaultValue="0.08" DisplayName="2-й слой" Description="Толщина 2-ого слоя покрытия" Category="Конструкция основной проезжей части|Толщина, м|Покрытия" />
+		<Property Name="HRW3" Type="Double" DefaultValue="0" DisplayName="3-й слой" Description="Толщина 3-ого слоя покрытия" Category="Конструкция основной проезжей части|Толщина, м|Покрытия" />
+		<Property Name="HF1" Type="Double" DefaultValue="0.15" DisplayName="1-й слой" Description="Толщина 1-ого слоя основания" Category="Конструкция основной проезжей части|Толщина, м|Основания" />
+		<Property Name="HF2" Type="Double" DefaultValue="0.3" DisplayName="2-й слой" Description="Толщина 2-ого слоя основания" Category="Конструкция основной проезжей части|Толщина, м|Основания" />
+		<Property Name="HUL" Type="Double" DefaultValue="0.5" DisplayName="Подстилающего&#xD;&#xA;слоя" Description="Толщина подстилающего слоя" Category="Конструкция основной проезжей части|Толщина, м" />
+		<Property Name="HWL" Type="Double" DefaultValue="0" DisplayName="Рабочего&#xD;&#xA;слоя" Description="Толщина рабочего слоя" Category="Конструкция основной проезжей части|Толщина, м" />
+		<Property Name="DESC_H" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Конструкция основной проезжей части|" />
+		<Property Name="HRSS1L" Type="Double" DefaultValue="0.15" DisplayName="1-й слой" Description="Толщина 1-ого слоя 2-й зоны обочины слева" Category="Конструкция обочины слева|Толщины, м|2-я зона" />
+		<Property Name="HRSS2L" Type="Double" DefaultValue="0" DisplayName="2-й слой" Description="Толщина 2-ого слоя 2-й зоны обочины слева" Category="Конструкция обочины слева|Толщины, м|2-я зона" />
+		<Property Name="HRSS3L" Type="Double" DefaultValue="0" DisplayName="3-й слой" Description="Толщина 3-ого слоя 2-й зоны обочины слева" Category="Конструкция обочины слева|Толщины, м|2-я зона" />
+		<Property Name="HRSTL" Type="Double" DefaultValue="0.2" DisplayName="3-я зона" Description="Толщина слоя 3-й зоны обочины слева" Category="Конструкция обочины слева|Толщины, м" />
+		<Property Name="DESC_HRSL" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Конструкция обочины слева|" />
+		<Property Name="HRSS1R" Type="Double" DefaultValue="0.15" DisplayName="1-й слой" Description="Толщина 1-ого слоя 2-й зоны обочины справа" Category="Конструкция обочины справа|Толщины, м|2-я зона" />
+		<Property Name="HRSS2R" Type="Double" DefaultValue="0" DisplayName="2-й слой" Description="Толщина 2-ого слоя 2-й зоны обочины справа" Category="Конструкция обочины справа|Толщины, м|2-я зона" />
+		<Property Name="HRSS3R" Type="Double" DefaultValue="0" DisplayName="3-й слой" Description="Толщина 3-ого слоя 2-й зоны обочины справа" Category="Конструкция обочины справа|Толщины, м|2-я зона" />
+		<Property Name="HRSTR" Type="Double" DefaultValue="0.2" DisplayName="3-я зона" Description="Толщина слоя 3-й зоны обочины справа" Category="Конструкция обочины справа|Толщины, м" />
+		<Property Name="DESC_HRSR" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Конструкция обочины справа|" />
+		<Property Name="WRW" Type="Double" DefaultValue="0" DisplayName="2-го слоя" Description="Уширение 2-ого слоя покрытия" Category="Уширение и заложение слоев|Уширение слоев, м|Покрытия" />
+		<Property Name="WRW1" Type="Double" DefaultValue="0" DisplayName="3-го слоя" Description="Уширение 3-ого слоя покрытия" Category="Уширение и заложение слоев|Уширение слоев, м|Покрытия" />
+		<Property Name="WF1L" Type="Double" DefaultValue="0.3" DisplayName="1-й слой" Description="Уширение 1-ого слоя основания слева" Category="Уширение и заложение слоев|Уширение слоев, м|Основания|Слева" />
+		<Property Name="WF2L" Type="Double" DefaultValue="0" DisplayName="2-й слой" Description="Уширение 2-ого слоя основания слева" Category="Уширение и заложение слоев|Уширение слоев, м|Основания|Слева" />
+		<Property Name="WF1R" Type="Double" DefaultValue="0.3" DisplayName="1-й слой" Description="Уширение 1-ого слоя основания справа" Category="Уширение и заложение слоев|Уширение слоев, м|Основания|Справа" />
+		<Property Name="WF2R" Type="Double" DefaultValue="0" DisplayName="2-й слой" Description="Уширение 2-ого слоя основания справа" Category="Уширение и заложение слоев|Уширение слоев, м|Основания|Справа" />
+		<Property Name="SF1" Type="Double" DefaultValue="1" DisplayName="1-й слой" Description="Заложение 1-ого слоя основания" Category="Уширение и заложение слоев|Заложение слоев, 1:|Основания" />
+		<Property Name="SF2" Type="Double" DefaultValue="1" DisplayName="2-й слой" Description="Заложение 2-ого слоя основания" Category="Уширение и заложение слоев|Заложение слоев, 1:|Основания" />
+		<Property Name="SRS3" Type="Double" DefaultValue="1" DisplayName="Обочины&#xD;&#xA;2-й зоны&#xD;&#xA;3-й слой" Description="Заложение слоев обочины" Category="Уширение и заложение слоев|Заложение слоев, 1:|" />
+		<Property Name="DESC_ADD" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Уширение и заложение слоев|" />
+		<Property Name="TUL" Type="Boolean" DefaultValue="False" DisplayName="Подстилающий &#xD;&#xA;слой на всю&#xD;&#xA;ширину корыта" Description="Подстилающий слой прямой или перевернутой трапецией" Category="Конструкция земляного полотна корытного типа|Лево" />
+		<Property Name="ALLTRL" Type="Boolean" DefaultValue="False" DisplayName="Исключить &#xD;&#xA;автоматический &#xD;&#xA;переход в насыпь" Description="Исключение автоматического перехода на тип насыпи слева" Category="Конструкция земляного полотна корытного типа|Лево" />
+		<Property Name="WF3L" Type="Double" DefaultValue="0.5" DisplayName="Уширение &#xD;&#xA;подстилающего &#xD;&#xA;слоя" Description="Уширение подстилающего слоя" Category="Конструкция земляного полотна корытного типа|Лево" />
+		<Property Name="SF3L" Type="Double" DefaultValue="1" DisplayName="Заложение &#xD;&#xA;откоса &#xD;&#xA;подстилающего &#xD;&#xA;слоя" Description="Заложение откоса подстилающего слоя" Category="Конструкция земляного полотна корытного типа|Лево" />
+		<Property Name="SF4L" Type="Double" DefaultValue="0.5" DisplayName="Заложение&#xD;&#xA;обратного&#xD;&#xA;откоса&#xD;&#xA;корыта" Description="Заложение обратного откоса корыта земляного полотна" Category="Конструкция земляного полотна корытного типа|Лево" />
+		<Property Name="DRENL" Type="Boolean" DefaultValue="False" DisplayName="Наличие дренажа&#xD;&#xA;мелкого заложения" Description="Наличие или отсуствие денажа мелкого заложения" Category="Дренаж мелкого заложения слева" />
+		<Property Name="DRENLX1" Type="Boolean" DefaultValue="False" DisplayName="По линии &#xD;&#xA;смещения 8" Description="Плановое положение дренажного ровика по линии смещения" Category="Дренаж мелкого заложения слева|Положение по горизонтали" />
+		<Property Name="DRENLX2" Type="Double" DefaultValue="0.2" DisplayName="По числовому&#xD;&#xA;смещению от кромки&#xD;&#xA;покрытия, м" Description="Положение дренажного ровика в горизонтальной плоскости относительно кромки покрытия" Category="Дренаж мелкого заложения слева|Положение по горизонтали" />
+		<Property Name="DRENLY1" Type="Boolean" DefaultValue="False" DisplayName="По профилю&#xD;&#xA;смещения 8" Description="Определение глубины по профилю смещения" Category="Дренаж мелкого заложения слева|Глубина" />
+		<Property Name="DRENLY2" Type="Double" DefaultValue="0.5" DisplayName="От низа &#xD;&#xA;подстилающего &#xD;&#xA;слоя, м" Description="Определение глубины от низа подстилающего слоя" Category="Дренаж мелкого заложения слева|Глубина" />
+		<Property Name="DRENLB" Type="Double" DefaultValue="0.2" DisplayName="Ширина дна&#xD;&#xA;дренажного&#xD;&#xA;ровика, м" Description="Ширина дна дренажного ровика" Category="Дренаж мелкого заложения слева" />
+		<Property Name="DRENLL" Type="Double" DefaultValue="0.5" DisplayName="Заложение&#xD;&#xA;откосов&#xD;&#xA;дренажного&#xD;&#xA;ровика, 1:" Description="Заложение откосов дренажного ровика" Category="Дренаж мелкого заложения слева" />
+		<Property Name="DRENLI" Type="Double" DefaultValue="40" DisplayName="Обратный уклон &#xD;&#xA;низа подстилающего&#xD;&#xA;слоя" Description="Залодение низа подстилающего слоя с наружней стороны от дренажного ровика" Category="Дренаж мелкого заложения слева" />
+		<Property Name="TUR" Type="Boolean" DefaultValue="False" DisplayName="Подстилающий &#xD;&#xA;слой на всю&#xD;&#xA;ширину корыта" Description="Подстилающий слой прямой или перевернутой трапецией" Category="Конструкция земляного полотна корытного типа|Право" />
+		<Property Name="ALLTRR" Type="Boolean" DefaultValue="False" DisplayName="Исключить &#xD;&#xA;автоматический &#xD;&#xA;переход в насыпь" Description="Исключение автоматического перехода на тип насыпи справа" Category="Конструкция земляного полотна корытного типа|Право" />
+		<Property Name="WF3R" Type="Double" DefaultValue="0.5" DisplayName="Уширение &#xD;&#xA;подстилающего &#xD;&#xA;слоя" Description="Уширение подстилающего слоя" Category="Конструкция земляного полотна корытного типа|Право" />
+		<Property Name="SF3R" Type="Double" DefaultValue="1" DisplayName="Заложение &#xD;&#xA;откоса &#xD;&#xA;подстилающего &#xD;&#xA;слоя" Description="Заложение откоса подстилающего слоя" Category="Конструкция земляного полотна корытного типа|Право" />
+		<Property Name="SF4R" Type="Double" DefaultValue="0.5" DisplayName="Заложение&#xD;&#xA;обратного&#xD;&#xA;откоса&#xD;&#xA;корыта" Description="Заложение обратного откоса корыта земляного полотна" Category="Конструкция земляного полотна корытного типа|Право" />
+		<Property Name="DRENR" Type="Boolean" DefaultValue="False" DisplayName="Наличие дренажа&#xD;&#xA;мелкого заложения" Description="Наличие или отсуствие денажа мелкого заложения" Category="Дренаж мелкого заложения справа" />
+		<Property Name="DRENRX1" Type="Boolean" DefaultValue="False" DisplayName="По линии &#xD;&#xA;смещения 8" Description="Плановое положение дренажного ровика по линии смещения" Category="Дренаж мелкого заложения справа|Положение по горизонтали" />
+		<Property Name="DRENRX2" Type="Double" DefaultValue="0.2" DisplayName="По числовому&#xD;&#xA;смещению от кромки&#xD;&#xA;покрытия, м" Description="Положение дренажного ровика в горизонтальной плоскости относительно кромки покрытия" Category="Дренаж мелкого заложения справа|Положение по горизонтали" />
+		<Property Name="DRENRY1" Type="Boolean" DefaultValue="False" DisplayName="По профилю&#xD;&#xA;смещения 8" Description="Определение глубины по профилю смещения" Category="Дренаж мелкого заложения справа|Глубина" />
+		<Property Name="DRENRY2" Type="Double" DefaultValue="0.5" DisplayName="От низа &#xD;&#xA;подстилающего &#xD;&#xA;слоя, м" Description="Определение глубины от низа подстилающего слоя" Category="Дренаж мелкого заложения справа|Глубина" />
+		<Property Name="DRENRB" Type="Double" DefaultValue="0.2" DisplayName="Ширина дна&#xD;&#xA;дренажного&#xD;&#xA;ровика, м" Description="Ширина дна дренажного ровика" Category="Дренаж мелкого заложения справа" />
+		<Property Name="DRENRL" Type="Double" DefaultValue="0.5" DisplayName="Заложение&#xD;&#xA;откосов&#xD;&#xA;дренажного&#xD;&#xA;ровика, 1:" Description="Заложение откосов дренажного ровика" Category="Дренаж мелкого заложения справа" />
+		<Property Name="DRENRI" Type="Double" DefaultValue="40" DisplayName="Обратный уклон &#xD;&#xA;низа подстилающего&#xD;&#xA;слоя" Description="Залодение низа подстилающего слоя с наружней стороны от дренажного ровика" Category="Дренаж мелкого заложения справа" />
+		<Property Name="MRW1" Type="String" DefaultValue="" DisplayName="1-й слой" Description="Материал 1-ого слоя покрытия" Category="Материалы конструкции основной проезжей части|Материалы|Покрытия" />
+		<Property Name="MRW2" Type="String" DefaultValue="" DisplayName="2-й слой" Description="Материал 2-ого слоя покрытия" Category="Материалы конструкции основной проезжей части|Материалы|Покрытия" />
+		<Property Name="MRW3" Type="String" DefaultValue="" DisplayName="3-й слой" Description="Материал 3-ого слоя покрытия" Category="Материалы конструкции основной проезжей части|Материалы|Покрытия" />
+		<Property Name="MF1" Type="String" DefaultValue="" DisplayName="1-й слой" Description="Материал 1-ого слоя основания" Category="Материалы конструкции основной проезжей части|Материалы|Основания" />
+		<Property Name="MF2" Type="String" DefaultValue="" DisplayName="2-й слой" Description="Материал 2-ого слоя основания" Category="Материалы конструкции основной проезжей части|Материалы|Основания" />
+		<Property Name="MUL" Type="String" DefaultValue="" DisplayName="Подстилающего&#xD;&#xA;слоя" Description="Материал подстилающего слоя" Category="Материалы конструкции основной проезжей части|Материалы|" />
+		<Property Name="MWL" Type="String" DefaultValue="" DisplayName="Рабочего&#xD;&#xA;слоя" Description="Материал рабочего слоя" Category="Материалы конструкции основной проезжей части|Материалы|" />
+		<Property Name="MPRS" Type="String" DefaultValue="" DisplayName="Присыпной&#xD;&#xA;обочины" Description="Материал присыпной обочины" Category="Материалы конструкции основной проезжей части|Материалы|" />
+		<Property Name="DESC_M1" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Материалы конструкции основной проезжей части|" />
+		<Property Name="MRSS1L" Type="String" DefaultValue="" DisplayName="1-й слой" Description="Материал 1-ого слоя 2-й зоны обочины слева" Category="Материалы конструкции обочины слева|Материалы|2-я зона" />
+		<Property Name="MRSS2L" Type="String" DefaultValue="" DisplayName="2-й слой" Description="Материал 2-ого слоя 2-й зоны обочины слева" Category="Материалы конструкции обочины слева|Материалы|2-я зона" />
+		<Property Name="MRSS3L" Type="String" DefaultValue="" DisplayName="3-й слой" Description="Материал 3-ого слоя 2-й зоны обочины слева" Category="Материалы конструкции обочины слева|Материалы|2-я зона" />
+		<Property Name="MRSTL" Type="String" DefaultValue="" DisplayName="3-я зона" Description="Материал слоя 3-й зоны обочины слева" Category="Материалы конструкции обочины слева|Материалы" />
+		<Property Name="DESC_M2" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Материалы конструкции обочины слева|" />
+		<Property Name="MRSS1R" Type="String" DefaultValue="" DisplayName="1-й слой" Description="Материал 1-ого слоя 2-й зоны обочины справа" Category="Материалы конструкции обочины справа|Материалы|2-я зона" />
+		<Property Name="MRSS2R" Type="String" DefaultValue="" DisplayName="2-й слой" Description="Материал 2-ого слоя 2-й зоны обочины справа" Category="Материалы конструкции обочины справа|Материалы|2-я зона" />
+		<Property Name="MRSS3R" Type="String" DefaultValue="" DisplayName="3-й слой" Description="Материал 3-ого слоя 2-й зоны обочины справа" Category="Материалы конструкции обочины справа|Материалы|2-я зона" />
+		<Property Name="MRSTR" Type="String" DefaultValue="" DisplayName="3-я зона" Description="Материал слоя 3-й зоны обочины справа" Category="Материалы конструкции обочины справа|Материалы" />
+		<Property Name="DESC_M3" Type="String" DefaultValue="" DisplayName="Примечание" Description="Примечание" Category="Материалы конструкции обочины справа|" />
+	</Properties>
+	<Components>
+		<Node Name="Ось_трассы">
+			<Initializator>
+				<Arg Name="x" Value="X0" />
+				<Arg Name="y" Value="Y0" />
+			</Initializator>
+			<Property Name="Code" Value="257" />
+		</Node>
+		<Node Name="Подстилающий_слой_ось">
+			<Initializator>
+				<Arg Name="node" Value="Ось_трассы" />
+				<Arg Name="x" Value="0.0000000" />
+				<Arg Name="y" Value="-HRW1 - HRW2 - HRW3 - HF1 - HF2 - HUL" />
+			</Initializator>
+			<Property Name="Code" Value="255" />
+		</Node>
+		<Node Name="Рабочий_слой_ось">
+			<Initializator>
+				<Arg Name="x" Value="0.0000000" />
+				<Arg Name="y" Value="-HRW1 - HRW2 - HRW3 - HF1 - HF2 - HUL - HWL" />
+			</Initializator>
+		</Node>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegmentList" Type="DotNet" Name="Верх_слева" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment">
+			<Property Name="Node" Value="Ось_трассы" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса_движения_1">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="-LX2" />
+					<Property Name="Value2" Value="LY2" />
+					<Property Name="NodeCode" Value="310" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса_движения_2">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="-LX3" />
+					<Property Name="Value2" Value="LY3" />
+					<Property Name="NodeCode" Value="312" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса_движения_3">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="-LX4" />
+					<Property Name="Value2" Value="LY4" />
+					<Property Name="NodeCode" Value="314" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса_движения_4">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="-LX5" />
+					<Property Name="Value2" Value="LY5" />
+					<Property Name="NodeCode" Value="316" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса_движения_5">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="-LX6" />
+					<Property Name="Value2" Value="LY6" />
+					<Property Name="NodeCode" Value="318" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Переходно_скоростная_полоса">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="-(LX7 + LEFT_SIDE1_WIDTH + LEFT_BUS_POCKET_WIDTH)" />
+					<Property Name="Value2" Value="LY7 - LEFT_SIDE1_ELEVATION - LEFT_BUS_POCKET_ELEVATION" />
+					<Property Name="NodeCode" Value="332" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Остановочная_полоса">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="-(LX7 + LEFT_SIDE1_WIDTH)" />
+					<Property Name="Value2" Value="LY7 - LEFT_SIDE1_ELEVATION" />
+					<Property Name="NodeCode" Value="330" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Краевая_полоса">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="-LX7" />
+					<Property Name="Value2" Value="LY7" />
+					<Property Name="NodeCode" Value="320" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Возвышение_кромки">
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="0.0000000" />
+					<Property Name="Value2" Value="P2" />
+					<Property Name="NodeCode" Value="260" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Укреплённая_обочина">
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="LEFT_SIDE2_WIDTH" />
+					<Property Name="Value2" Value="LEFT_SIDE2_ELEVATION" />
+					<Property Name="Code" Value="2560" />
+					<Property Name="NodeCode" Value="326" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Возвышение_обочины">
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="0.0000000" />
+					<Property Name="Value2" Value="P7" />
+					<Property Name="Code" Value="2560" />
+					<Property Name="NodeCode" Value="322" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Неукреплённая_обочина">
+					<Property Name="Code" Value="2560" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="-LX8" />
+					<Property Name="Value2" Value="LY8 + P2 + P7" />
+					<Property Name="NodeCode" Value="258" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="road_left_slope,LeftSlope" Type="Python" Name="Откос_слева">
+			<Property Name="Earth" Value="design_context['Eg']['EgContour']" />
+			<Property Name="Edge" Value="Верх_слева['Неукреплённая_обочина']['SegmentNode']" />
+			<SemanticEx Index="0" Handle="7" Value="BANK_LEFT_SLOPE_FILL_HEIGHT_TOP" Code="2680" Category="Досыпка растительного грунта на откосы" />
+			<SemanticEx Index="1" Handle="7" Value="BANK_LEFT_SLOPE_FILL_HEIGHT_BOTTOM" Code="2681" Category="Дополнительная досыпка растительного грунта на откосы" />
+			<SemanticEx Index="2" Handle="8" Value="BANK_LEFT_SLOPE_DITCH_HEIGHT_SLOPE" Code="2583" Category="Укрепление откоса кювета" />
+			<SemanticEx Index="3" Handle="8" Value="BANK_LEFT_SLOPE_DITCH_HEIGHT_BOTTOM" Code="2584" Category="Укрепление дна кювета" />
+		</Component>
+		<Sequence Name="Верх_земполотна_слева">
+			<Sequence Name="Доп_построения_лево">
+				<Node Name="Узел1_доп_построение_лево">
+					<Initializator>
+						<Arg Name="node" Value="Верх_слева['Краевая_полоса']['SegmentNode']" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="-HRW1 - HRW2 - HRW3 - HF1 - HF2" />
+					</Initializator>
+				</Node>
+				<Node Name="Узел2_доп_построение_лево">
+					<Initializator>
+						<Arg Name="node" Value="Верх_слева['Краевая_полоса']['SegmentNode']" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="-HRW1 - HRW2 - HRW3 - HF1" />
+					</Initializator>
+				</Node>
+				<Node Name="Узел3_доп_построение_лево">
+					<Initializator>
+						<Arg Name="x" Value="LX7 - WF1L - WRW - WRW1" />
+						<Arg Name="y" Value="LY7 - HRW1 - HRW2 - HRW3 - LS2 * (WF1L + WRW + WRW1)" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч1_доп_построение_лево">
+					<Initializator>
+						<Arg Name="node" Value="Узел3_доп_построение_лево" />
+						<Arg Name="x" Value="-SF1" />
+						<Arg Name="y" Value="-1.0000000" />
+					</Initializator>
+				</Ray>
+				<Ray Name="Луч2_доп_построение_лево">
+					<Initializator>
+						<Arg Name="node" Value="Узел2_доп_построение_лево" />
+						<Arg Name="x" Value="-1.0000000" />
+						<Arg Name="y" Value="-LS2" />
+					</Initializator>
+				</Ray>
+				<Node Name="Узел4_доп_построение_лево">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч1_доп_построение_лево" />
+						<Arg Name="ray2" Value="Луч2_доп_построение_лево" />
+					</Initializator>
+				</Node>
+				<Node Name="Узел5_доп_построение_лево">
+					<Initializator>
+						<Arg Name="node" Value="Узел4_доп_построение_лево" />
+						<Arg Name="x" Value="-WF2L" />
+						<Arg Name="y" Value="-WF2L * LS2" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч3_доп_построение_лево">
+					<Initializator>
+						<Arg Name="node" Value="Узел5_доп_построение_лево" />
+						<Arg Name="x" Value="-SF2" />
+						<Arg Name="y" Value="-1.0000000" />
+					</Initializator>
+				</Ray>
+				<Ray Name="Луч_контр1_1_полка_ППС_лево">
+					<Initializator>
+						<Arg Name="node" Value="Узел1_доп_построение_лево" />
+						<Arg Name="x" Value="-1.0000000" />
+						<Arg Name="y" Value="-LS2" />
+					</Initializator>
+				</Ray>
+				<Node Name="Низ_второго_слоя_основания_лево">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч3_доп_построение_лево if HF2 &gt; 0 else Луч1_доп_построение_лево" />
+						<Arg Name="ray2" Value="Луч_контр1_1_полка_ППС_лево" />
+					</Initializator>
+				</Node>
+			</Sequence>
+			<Sequence Name="Контроль_условие_1_лево">
+				<Ray Name="Луч_контр1_2_вертикаль_от_осн_лево">
+					<Initializator>
+						<Arg Name="node" Value="Низ_второго_слоя_основания_лево" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="-1.0000000" />
+					</Initializator>
+				</Ray>
+				<Ray Name="Луч_контр1_3_v2ППС_лево">
+					<Initializator>
+						<Arg Name="node" Value="Подстилающий_слой_ось" />
+						<Arg Name="x" Value="-1.0000000" />
+						<Arg Name="y" Value="-LS3" />
+					</Initializator>
+				</Ray>
+				<Ray Name="Луч_контр1_4_v2раб_слой_лево">
+					<Initializator>
+						<Arg Name="node" Value="Рабочий_слой_ось" />
+						<Arg Name="x" Value="-1.0000000" />
+						<Arg Name="y" Value="-LS3" />
+					</Initializator>
+				</Ray>
+				<Node Name="Узел_полож_дренажа_горизонт_лево">
+					<Initializator>
+						<Arg Name="x" Value="LOFFSX8 if DRENLX1 else LX7 - DRENLX2" />
+						<Arg Name="y" Value="0.0000000" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_полож_дренажа_горизонт_лево">
+					<Initializator>
+						<Arg Name="node" Value="Узел_полож_дренажа_горизонт_лево" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="1.0000000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Node Name="Узел_дренаж_горизонталь_лево">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_полож_дренажа_горизонт_лево if DRENL else Луч_контр1_2_вертикаль_от_осн_лево" />
+						<Arg Name="ray2" Value="Луч_контр1_3_v2ППС_лево" />
+					</Initializator>
+				</Node>
+				<Node Name="Вспомогательный_на_раб_слой_лево">
+					<Initializator>
+						<Arg Name="node" Value="Узел_дренаж_горизонталь_лево" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="-HWL" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_контр1_5_обр_уклон_низа_ППС_лево">
+					<Initializator>
+						<Arg Name="node" Value="Узел_дренаж_горизонталь_лево" />
+						<Arg Name="x" Value="-1.0000000" />
+						<Arg Name="y" Value="DRENLI / 1000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Ray Name="Луч_контр1_5_обр_уклон_низа_раб_слоя_лево">
+					<Initializator>
+						<Arg Name="node" Value="Вспомогательный_на_раб_слой_лево" />
+						<Arg Name="x" Value="-1.0000000" />
+						<Arg Name="y" Value="DRENLI / 1000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Node Name="Контроль1_1_гр_корыта_не_фикс_лево">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_контр1_2_вертикаль_от_осн_лево" />
+						<Arg Name="ray2" Value="Луч_контр1_5_обр_уклон_низа_раб_слоя_лево if DRENL else Луч_контр1_4_v2раб_слой_лево" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_контр1_6_откос_корыта_не_фикс_лево">
+					<Initializator>
+						<Arg Name="node" Value="Контроль1_1_гр_корыта_не_фикс_лево" />
+						<Arg Name="x" Value="-SF4L" />
+						<Arg Name="y" Value="1.0000000" />
+					</Initializator>
+				</Ray>
+				<Node Name="Контроль1_1_полка_не_фикс_ППС_лево">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_контр1_6_откос_корыта_не_фикс_лево" />
+						<Arg Name="ray2" Value="Луч_контр1_1_полка_ППС_лево" />
+					</Initializator>
+				</Node>
+				<Node Name="Контроль1_2_полка_фикс_ППС_лево">
+					<Initializator>
+						<Arg Name="node" Value="Низ_второго_слоя_основания_лево" />
+						<Arg Name="x" Value="-WF3L" />
+						<Arg Name="y" Value="-LS2 * WF3L" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_контр1_7_Откос_ППС_лево">
+					<Initializator>
+						<Arg Name="node" Value="Контроль1_1_полка_не_фикс_ППС_лево if TUL else Контроль1_2_полка_фикс_ППС_лево" />
+						<Arg Name="x" Value="-SF3L" />
+						<Arg Name="y" Value="-1.0000000" />
+					</Initializator>
+				</Ray>
+				<Ray Name="Луч_контроль1_8_лево">
+					<Initializator>
+						<Arg Name="node" Value="Контроль1_1_полка_не_фикс_ППС_лево" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="-1.0000000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Node Name="Контроль1_3_лево">
+					<Initializator>
+						<Arg Name="ray" Value="Луч_контроль1_8_лево" />
+						<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+						<Arg Name="index" Value="0" />
+					</Initializator>
+				</Node>
+				<Node Name="Контроль2_1_лево">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_контр1_7_Откос_ППС_лево" />
+						<Arg Name="ray2" Value="Луч_контр1_3_v2ППС_лево" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_контроль_2_3_лево">
+					<Initializator>
+						<Arg Name="node" Value="Контроль2_1_лево" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="-1.0000000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Node Name="Контроль2_2_лево">
+					<Initializator>
+						<Arg Name="ray" Value="Луч_контроль_2_3_лево" />
+						<Arg Name="container" Value="design_context['Eg']" />
+						<Arg Name="index" Value="0" />
+					</Initializator>
+				</Node>
+			</Sequence>
+			<Condition Name="Луч_ППС_динамика_статика_лево">
+				<Expression>ALLTRL</Expression>
+				<True Name="Да">
+					<Condition Name="Луч_ППС_дренаж_лево">
+						<Expression>DRENL</Expression>
+						<True Name="Да">
+							<Ray Name="Луч_низа_ППС_лево">
+								<Initializator>
+									<Arg Name="node" Value="Узел_дренаж_горизонталь_лево" />
+									<Arg Name="x" Value="-1.0000000" />
+									<Arg Name="y" Value="DRENLI / 1000" />
+								</Initializator>
+							</Ray>
+							<Ray Name="Луч_низа_рабочего_слоя_лево">
+								<Initializator>
+									<Arg Name="node" Value="Вспомогательный_на_раб_слой_лево" />
+									<Arg Name="x" Value="-1.0000000" />
+									<Arg Name="y" Value="DRENLI / 1000" />
+								</Initializator>
+							</Ray>
+						</True>
+						<False Name="Нет">
+							<Ray Name="Луч_низа_ППС_лево">
+								<Initializator>
+									<Arg Name="node" Value="Подстилающий_слой_ось" />
+									<Arg Name="x" Value="-1.0000000" />
+									<Arg Name="y" Value="-LS3" />
+								</Initializator>
+							</Ray>
+							<Ray Name="Луч_низа_рабочего_слоя_лево">
+								<Initializator>
+									<Arg Name="node" Value="Рабочий_слой_ось" />
+									<Arg Name="x" Value="-1.0000000" />
+									<Arg Name="y" Value="-LS3" />
+								</Initializator>
+							</Ray>
+						</False>
+					</Condition>
+				</True>
+				<False Name="Нет">
+					<Condition Name="Луч_ППС_дренаж_лево">
+						<Expression>DRENL and Контроль2_1_лево.Y &lt; Контроль2_2_лево.Y</Expression>
+						<True Name="Да">
+							<Ray Name="Луч_низа_ППС_лево">
+								<Initializator>
+									<Arg Name="node" Value="Узел_дренаж_горизонталь_лево" />
+									<Arg Name="x" Value="-1.0000000" />
+									<Arg Name="y" Value="DRENLI / 1000" />
+								</Initializator>
+							</Ray>
+							<Ray Name="Луч_низа_рабочего_слоя_лево">
+								<Initializator>
+									<Arg Name="node" Value="Вспомогательный_на_раб_слой_лево" />
+									<Arg Name="x" Value="-1.0000000" />
+									<Arg Name="y" Value="DRENLI / 1000" />
+								</Initializator>
+							</Ray>
+						</True>
+						<False Name="Нет">
+							<Ray Name="Луч_низа_ППС_лево">
+								<Initializator>
+									<Arg Name="node" Value="Подстилающий_слой_ось" />
+									<Arg Name="x" Value="-1.0000000" />
+									<Arg Name="y" Value="-LS3" />
+								</Initializator>
+							</Ray>
+							<Ray Name="Луч_низа_рабочего_слоя_лево">
+								<Initializator>
+									<Arg Name="node" Value="Рабочий_слой_ось" />
+									<Arg Name="x" Value="-1.0000000" />
+									<Arg Name="y" Value="-LS3" />
+								</Initializator>
+							</Ray>
+						</False>
+					</Condition>
+				</False>
+			</Condition>
+			<Ray Name="Луч_откос_лево">
+				<Initializator>
+					<Arg Name="node" Value="Верх_слева['Неукреплённая_обочина']['SegmentNode']" />
+					<Arg Name="x" Value="-LEFT_M1" />
+					<Arg Name="y" Value="-1.0000000" />
+				</Initializator>
+			</Ray>
+			<Sequence Name="Контроль_условие_2_лево">
+				<Node Name="Контроль2_3_лево">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_контр1_3_v2ППС_лево" />
+						<Arg Name="ray2" Value="Луч_откос_лево" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_граница_откоса_лево">
+					<Initializator>
+						<Arg Name="node" Value="Откос_слева['LeftSlopeEndPoint'] if Откос_слева['LeftSlopeFillAndDitchFillContour'] != None else Верх_слева['Неукреплённая_обочина']['SegmentNode']" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="1.0000000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Node Name="Контроль2_4_лево">
+					<Initializator>
+						<Arg Name="ray" Value="Луч_контроль_2_3_лево" />
+						<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+						<Arg Name="index" Value="0" />
+					</Initializator>
+				</Node>
+				<Node Name="Контроль2_5_лево">
+					<Initializator>
+						<Arg Name="ray" Value="Луч_граница_откоса_лево" />
+						<Arg Name="container" Value="design_context['Eg']" />
+						<Arg Name="index" Value="0" />
+					</Initializator>
+				</Node>
+				<Node Name="Контроль2_6_лево">
+					<Initializator>
+						<Arg Name="ray" Value="Луч_граница_откоса_лево" />
+						<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+						<Arg Name="index" Value="0" />
+					</Initializator>
+				</Node>
+				<Node Name="Контроль2_7_лево">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_низа_ППС_лево" />
+						<Arg Name="ray2" Value="Луч_контр1_7_Откос_ППС_лево" />
+					</Initializator>
+				</Node>
+			</Sequence>
+			<Condition Name="Статическое_или_динамическое_лево">
+				<Expression>ALLTRL</Expression>
+				<True Name="Да">
+					<Ray Name="Вспомогательный_луч1_лево">
+						<Initializator>
+							<Arg Name="node" Value="Верх_слева['Неукреплённая_обочина']['SegmentNode']" />
+							<Arg Name="x" Value="1.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+						<Property Name="Bidirectional" Value="True" />
+					</Ray>
+					<Node Name="Рабочий_слой_лево">
+						<Initializator>
+							<Arg Name="ray1" Value="Луч_низа_рабочего_слоя_лево" />
+							<Arg Name="ray2" Value="Луч_контр1_2_вертикаль_от_осн_лево if TUL else Луч_контр1_7_Откос_ППС_лево" />
+						</Initializator>
+						<Property Name="Code" Value="270" />
+					</Node>
+					<Ray Name="Вспомогательный_луч2_лево">
+						<Initializator>
+							<Arg Name="node" Value="Рабочий_слой_лево" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="1.0000000" />
+						</Initializator>
+						<Property Name="Bidirectional" Value="True" />
+					</Ray>
+					<Ray Name="Луч_откос_корыта_лево">
+						<Initializator>
+							<Arg Name="node" Value="Контроль1_1_гр_корыта_не_фикс_лево if TUL else Рабочий_слой_лево" />
+							<Arg Name="x" Value="-SF4L" />
+							<Arg Name="y" Value="1.0000000" />
+						</Initializator>
+					</Ray>
+					<Node Name="Вспомогательный_узел4_лево">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_граница_откоса_лево" />
+							<Arg Name="container" Value="Откос_слева" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Подстилающий_слой_лево">
+						<Initializator>
+							<Arg Name="ray1" Value="Луч_низа_ППС_лево" />
+							<Arg Name="ray2" Value="Луч_откос_корыта_лево if TUL else Луч_контр1_7_Откос_ППС_лево" />
+						</Initializator>
+						<Property Name="Code" Value="268" />
+					</Node>
+					<Node Name="Вспомогательный_узел1_лево">
+						<Initializator>
+							<Arg Name="ray1" Value="Вспомогательный_луч1_лево" />
+							<Arg Name="ray2" Value="Луч_откос_корыта_лево" />
+						</Initializator>
+					</Node>
+					<Node Name="Вспомогательный_узел2_лево">
+						<Initializator>
+							<Arg Name="ray" Value="Вспомогательный_луч2_лево" />
+							<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Вспомогательный_узел3_лево">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_откос_корыта_лево if Вспомогательный_узел2_лево.Y &gt; Рабочий_слой_лево.Y else Луч_контр1_7_Откос_ППС_лево" />
+							<Arg Name="container" Value="design_context['Eg']" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_корыта1_лево">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_откос_корыта_лево if Вспомогательный_узел2_лево.Y &gt; Рабочий_слой_лево.Y else Луч_контр1_7_Откос_ППС_лево" />
+							<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_корыта_лево">
+						<Initializator>
+							<Arg Name="node" Value="Рабочий_слой_лево" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Node Name="Узел_границы_корыта_поперечника_лево">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_откос_корыта_лево" />
+							<Arg Name="container" Value="Верх_слева if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X else Откос_слева if Контроль2_5_лево.X &lt; Вспомогательный_узел3_лево.X else design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Промежуточный_узел1_земполотна_лево">
+						<Initializator>
+							<Arg Name="node" Value="Граница_корыта_лево if Контроль2_5_лево.Y &lt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Верх_слева['Неукреплённая_обочина']['SegmentNode'] if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X else Узел_границы_корыта_поперечника_лево" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Node Name="Промежуточный_узел2_земполотна_лево">
+						<Initializator>
+							<Arg Name="node" Value="Верх_слева['Возвышение_обочины']['SegmentNode'] if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Промежуточный_узел1_земполотна_лево" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_линии_земполотна_лево">
+						<Initializator>
+							<Arg Name="node" Value="Контроль2_5_лево if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Вспомогательный_узел4_лево if Граница_корыта1_лево.X &gt; Контроль2_5_лево.X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Узел_границы_корыта_поперечника_лево" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_рабочего_слоя_лево">
+						<Initializator>
+							<Arg Name="node" Value="Узел_границы_корыта_поперечника_лево" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Ray Name="Луч_на_снятие_ПРГ_лево">
+						<Initializator>
+							<Arg Name="node" Value="Узел_границы_корыта_поперечника_лево if Узел_границы_корыта_поперечника_лево.X &lt; Контроль2_5_лево.X else Контроль2_5_лево" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="1.0000000" />
+						</Initializator>
+						<Property Name="Bidirectional" Value="True" />
+					</Ray>
+					<Node Name="Узел_на_снятие_ПРГ_лево">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_на_снятие_ПРГ_лево" />
+							<Arg Name="container" Value="design_context['Eg']" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+				</True>
+				<False Name="Нет">
+					<Condition Name="Тип_насыпь_выемка_лево">
+						<Expression>Контроль2_1_лево.Y &gt; Контроль2_2_лево.Y</Expression>
+						<True Name="Да">
+							<Node Name="Подстилающий_слой_лево">
+								<Initializator>
+									<Arg Name="ray1" Value="Луч_низа_ППС_лево" />
+									<Arg Name="ray2" Value="Луч_откос_лево" />
+								</Initializator>
+								<Property Name="Code" Value="268" />
+							</Node>
+							<Node Name="Рабочий_слой_лево">
+								<Initializator>
+									<Arg Name="ray1" Value="Луч_низа_рабочего_слоя_лево" />
+									<Arg Name="ray2" Value="Луч_откос_лево" />
+								</Initializator>
+								<Property Name="Code" Value="270" />
+							</Node>
+							<Node Name="Узел_на_снятие_ПРГ_лево">
+								<Initializator>
+									<Arg Name="node" Value="Откос_слева['LeftSlopeCatchPoint'] if Откос_слева['LeftSlopeFillAndDitchFillContour'] != None else Контроль2_5_лево" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Граница_корыта_лево">
+								<Initializator>
+									<Arg Name="node" Value="Подстилающий_слой_лево" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Узел_границы_корыта_поперечника_лево">
+								<Initializator>
+									<Arg Name="node" Value="Граница_корыта_лево" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Промежуточный_узел1_земполотна_лево">
+								<Initializator>
+									<Arg Name="node" Value="Узел_границы_корыта_поперечника_лево" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Промежуточный_узел2_земполотна_лево">
+								<Initializator>
+									<Arg Name="node" Value="Промежуточный_узел1_земполотна_лево" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Граница_линии_земполотна_лево">
+								<Initializator>
+									<Arg Name="node" Value="Рабочий_слой_лево" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Граница_рабочего_слоя_лево">
+								<Initializator>
+									<Arg Name="node" Value="Рабочий_слой_лево" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Вспомогательный_узел1_лево">
+								<Initializator>
+									<Arg Name="node" Value="Узел2_доп_построение_лево" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+						</True>
+						<False Name="Нет">
+							<Condition Name="Тип_корыта_1_лево">
+								<Expression>TUL</Expression>
+								<True Name="Да">
+									<Condition Name="Тип_корыта_2_лево">
+										<Expression>Контроль1_1_полка_не_фикс_ППС_лево.Y &lt; Контроль1_3_лево.Y</Expression>
+										<True Name="Да">
+											<Ray Name="Луч_граница_зем_полотна_лево1">
+												<Initializator>
+													<Arg Name="node" Value="Низ_второго_слоя_основания_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="-1.0000000" />
+												</Initializator>
+											</Ray>
+											<Node Name="Рабочий_слой_v2_лево">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низа_рабочего_слоя_лево" />
+													<Arg Name="ray2" Value="Луч_граница_зем_полотна_лево1" />
+												</Initializator>
+											</Node>
+											<Ray Name="Луч_откос_корыта_лево1">
+												<Initializator>
+													<Arg Name="node" Value="Рабочий_слой_v2_лево" />
+													<Arg Name="x" Value="-SF4L" />
+													<Arg Name="y" Value="1.0000000" />
+												</Initializator>
+											</Ray>
+											<Node Name="Граница_корыта1_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_откос_корыта_лево1" />
+													<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Рабочий_слой_лево">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низа_рабочего_слоя_лево" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_лево1" />
+												</Initializator>
+												<Property Name="Code" Value="270" />
+											</Node>
+											<Node Name="Подстилающий_слой_лево">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низа_ППС_лево" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_лево1" />
+												</Initializator>
+												<Property Name="Code" Value="268" />
+											</Node>
+											<Node Name="Граница_корыта_лево">
+												<Initializator>
+													<Arg Name="node" Value="Подстилающий_слой_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Ray Name="Луч_на_снятие_ПРГ_лево">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта1_лево if Граница_корыта1_лево.X &lt; Контроль2_5_лево.X else Контроль2_5_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="1.0000000" />
+												</Initializator>
+											</Ray>
+											<Node Name="Узел_на_снятие_ПРГ_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_на_снятие_ПРГ_лево if Граница_корыта1_лево.X &lt; Откос_слева['LeftSlopeEndPoint'].X else Луч_граница_откоса_лево" />
+													<Arg Name="container" Value="design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Ray Name="Вспомогательный_луч1_лево">
+												<Initializator>
+													<Arg Name="node" Value="Верх_слева['Неукреплённая_обочина']['SegmentNode']" />
+													<Arg Name="x" Value="1.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+												<Property Name="Bidirectional" Value="True" />
+											</Ray>
+											<Ray Name="Вспомогательный_луч2_лево">
+												<Initializator>
+													<Arg Name="node" Value="Рабочий_слой_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="-1.0000000" />
+												</Initializator>
+												<Property Name="Bidirectional" Value="True" />
+											</Ray>
+											<Node Name="Вспомогательный_узел1_лево">
+												<Initializator>
+													<Arg Name="ray1" Value="Вспомогательный_луч1_лево" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_лево1" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел2_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Вспомогательный_луч2_лево" />
+													<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел3_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_откос_корыта_лево1 if Вспомогательный_узел2_лево.Y &gt; Рабочий_слой_лево.Y else Луч_контр1_7_Откос_ППС_лево" />
+													<Arg Name="container" Value="design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел4_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_граница_откоса_лево" />
+													<Arg Name="container" Value="Откос_слева" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Узел_границы_корыта_поперечника_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_откос_корыта_лево1" />
+													<Arg Name="container" Value="Верх_слева if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X else Откос_слева if Контроль2_5_лево.X &lt; Вспомогательный_узел3_лево.X else design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Промежуточный_узел1_земполотна_лево">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта1_лево if Контроль2_5_лево.Y &lt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Верх_слева['Неукреплённая_обочина']['SegmentNode'] if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X else Узел_границы_корыта_поперечника_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Промежуточный_узел2_земполотна_лево">
+												<Initializator>
+													<Arg Name="node" Value="Верх_слева['Возвышение_обочины']['SegmentNode'] if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Промежуточный_узел1_земполотна_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Граница_линии_земполотна_лево">
+												<Initializator>
+													<Arg Name="node" Value="Контроль2_5_лево if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Вспомогательный_узел4_лево if Граница_корыта1_лево.X &gt; Контроль2_5_лево.X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Узел_границы_корыта_поперечника_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Граница_рабочего_слоя_лево">
+												<Initializator>
+													<Arg Name="node" Value="Узел_границы_корыта_поперечника_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+										</True>
+										<False Name="Нет">
+											<Node Name="Граница_корыта_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_контр1_7_Откос_ППС_лево" />
+													<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Ray Name="Луч_откос_корыта_лево1">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта_лево" />
+													<Arg Name="x" Value="SF4L" />
+													<Arg Name="y" Value="-1.0000000" />
+												</Initializator>
+												<Property Name="Bidirectional" Value="True" />
+											</Ray>
+											<Node Name="Контрль_рабочего_слоя_лево">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низа_рабочего_слоя_лево" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_лево1" />
+												</Initializator>
+											</Node>
+											<Node Name="Рабочий_слой_лево">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низа_рабочего_слоя_лево" />
+													<Arg Name="ray2" Value="Луч_контр1_7_Откос_ППС_лево if Контрль_рабочего_слоя_лево.Y &gt; Граница_корыта_лево.Y else Луч_откос_корыта_лево1" />
+												</Initializator>
+												<Property Name="Code" Value="270" />
+											</Node>
+											<Node Name="Подстилающий_слой_лево">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низа_ППС_лево" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_лево1 if Контроль2_7_лево.Y &lt; Граница_корыта_лево.Y else Луч_контр1_7_Откос_ППС_лево" />
+												</Initializator>
+												<Property Name="Code" Value="268" />
+											</Node>
+											<Ray Name="Луч_на_снятие_ПРГ_лево">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта_лево if Граница_корыта_лево.X &lt; Контроль2_5_лево.X else Контроль2_5_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="1.0000000" />
+												</Initializator>
+											</Ray>
+											<Node Name="Узел_на_снятие_ПРГ_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_на_снятие_ПРГ_лево if Луч_откос_корыта_лево1.X &lt; Откос_слева['LeftSlopeEndPoint'].X else Луч_граница_откоса_лево" />
+													<Arg Name="container" Value="design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Ray Name="Вспомогательный_луч1_лево">
+												<Initializator>
+													<Arg Name="node" Value="Верх_слева['Неукреплённая_обочина']['SegmentNode']" />
+													<Arg Name="x" Value="1.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+												<Property Name="Bidirectional" Value="True" />
+											</Ray>
+											<Ray Name="Вспомогательный_луч2_лево">
+												<Initializator>
+													<Arg Name="node" Value="Рабочий_слой_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="-1.0000000" />
+												</Initializator>
+												<Property Name="Bidirectional" Value="True" />
+											</Ray>
+											<Node Name="Вспомогательный_узел1_лево">
+												<Initializator>
+													<Arg Name="ray1" Value="Вспомогательный_луч1_лево" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_лево1" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел2_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Вспомогательный_луч2_лево" />
+													<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел3_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_откос_корыта_лево1 if Вспомогательный_узел2_лево.Y &gt; Рабочий_слой_лево.Y else Луч_контр1_7_Откос_ППС_лево" />
+													<Arg Name="container" Value="design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел4_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_граница_откоса_лево" />
+													<Arg Name="container" Value="Откос_слева" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Узел_границы_корыта_поперечника_лево">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_откос_корыта_лево1" />
+													<Arg Name="container" Value="Верх_слева if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X else Откос_слева if Контроль2_5_лево.X &lt; Вспомогательный_узел3_лево.X else design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Промежуточный_узел1_земполотна_лево">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта_лево if Контроль2_5_лево.Y &lt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Верх_слева['Неукреплённая_обочина']['SegmentNode'] if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X else Узел_границы_корыта_поперечника_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Промежуточный_узел2_земполотна_лево">
+												<Initializator>
+													<Arg Name="node" Value="Верх_слева['Возвышение_обочины']['SegmentNode'] if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Промежуточный_узел1_земполотна_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Граница_линии_земполотна_лево">
+												<Initializator>
+													<Arg Name="node" Value="Контроль2_5_лево if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Вспомогательный_узел4_лево if Граница_корыта_лево.X &gt; Контроль2_5_лево.X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Узел_границы_корыта_поперечника_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Граница_рабочего_слоя_лево">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта_лево" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+										</False>
+									</Condition>
+								</True>
+								<False Name="Нет">
+									<Node Name="Подстилающий_слой_лево">
+										<Initializator>
+											<Arg Name="ray1" Value="Луч_низа_ППС_лево" />
+											<Arg Name="ray2" Value="Луч_контр1_7_Откос_ППС_лево" />
+										</Initializator>
+										<Property Name="Code" Value="268" />
+									</Node>
+									<Node Name="Рабочий_слой_лево">
+										<Initializator>
+											<Arg Name="ray1" Value="Луч_низа_рабочего_слоя_лево" />
+											<Arg Name="ray2" Value="Луч_контр1_7_Откос_ППС_лево" />
+										</Initializator>
+										<Property Name="Code" Value="270" />
+									</Node>
+									<Node Name="Граница_корыта_лево">
+										<Initializator>
+											<Arg Name="node" Value="Рабочий_слой_лево" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+									</Node>
+									<Ray Name="Луч_откос_корыта_лево1">
+										<Initializator>
+											<Arg Name="node" Value="Рабочий_слой_лево" />
+											<Arg Name="x" Value="-SF4L" />
+											<Arg Name="y" Value="1.0000000" />
+										</Initializator>
+										<Property Name="Bidirectional" Value="True" />
+									</Ray>
+									<Node Name="Контроль_граница_корыта_лево1">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_откос_корыта_лево1" />
+											<Arg Name="container" Value="design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Node Name="Граница_корыта_лево1">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_контр1_7_Откос_ППС_лево if Контроль_граница_корыта_лево1.Y &lt; Рабочий_слой_лево.Y else Луч_откос_корыта_лево1" />
+											<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Ray Name="Луч_на_снятие_ПРГ_лево">
+										<Initializator>
+											<Arg Name="node" Value="Граница_корыта_лево1 if Граница_корыта_лево1.X &lt; Контроль2_5_лево.X else Контроль2_5_лево" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="1.0000000" />
+										</Initializator>
+									</Ray>
+									<Node Name="Узел_на_снятие_ПРГ_лево">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_на_снятие_ПРГ_лево if Граница_корыта_лево1.X &lt; Откос_слева['LeftSlopeEndPoint'].X else Луч_граница_откоса_лево" />
+											<Arg Name="container" Value="design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Ray Name="Вспомогательный_луч1_лево">
+										<Initializator>
+											<Arg Name="node" Value="Верх_слева['Неукреплённая_обочина']['SegmentNode']" />
+											<Arg Name="x" Value="1.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+										<Property Name="Bidirectional" Value="True" />
+									</Ray>
+									<Ray Name="Вспомогательный_луч2_лево">
+										<Initializator>
+											<Arg Name="node" Value="Рабочий_слой_лево" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="-1.0000000" />
+										</Initializator>
+										<Property Name="Bidirectional" Value="True" />
+									</Ray>
+									<Node Name="Вспомогательный_узел1_лево">
+										<Initializator>
+											<Arg Name="ray1" Value="Вспомогательный_луч1_лево" />
+											<Arg Name="ray2" Value="Луч_откос_корыта_лево1" />
+										</Initializator>
+									</Node>
+									<Node Name="Вспомогательный_узел2_лево">
+										<Initializator>
+											<Arg Name="ray" Value="Вспомогательный_луч2_лево" />
+											<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Node Name="Вспомогательный_узел3_лево">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_откос_корыта_лево1 if Вспомогательный_узел2_лево.Y &gt; Рабочий_слой_лево.Y else Луч_контр1_7_Откос_ППС_лево" />
+											<Arg Name="container" Value="design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Node Name="Вспомогательный_узел4_лево">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_граница_откоса_лево" />
+											<Arg Name="container" Value="Откос_слева" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Node Name="Узел_границы_корыта_поперечника_лево">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_откос_корыта_лево1" />
+											<Arg Name="container" Value="Верх_слева if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X else Откос_слева if Контроль2_5_лево.X &lt; Вспомогательный_узел3_лево.X else design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Node Name="Промежуточный_узел1_земполотна_лево">
+										<Initializator>
+											<Arg Name="node" Value="Граница_корыта_лево if Контроль2_5_лево.Y &lt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Верх_слева['Неукреплённая_обочина']['SegmentNode'] if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X else Узел_границы_корыта_поперечника_лево" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+									</Node>
+									<Node Name="Промежуточный_узел2_земполотна_лево">
+										<Initializator>
+											<Arg Name="node" Value="Верх_слева['Возвышение_обочины']['SegmentNode'] if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Промежуточный_узел1_земполотна_лево" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+									</Node>
+									<Node Name="Граница_линии_земполотна_лево">
+										<Initializator>
+											<Arg Name="node" Value="Контроль2_5_лево if Вспомогательный_узел1_лево.X &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Вспомогательный_узел4_лево if Граница_корыта_лево1.X &gt; Контроль2_5_лево.X and Контроль2_5_лево.Y &gt; Верх_слева['Неукреплённая_обочина']['SegmentNode'].Y else Узел_границы_корыта_поперечника_лево" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+									</Node>
+									<Node Name="Граница_рабочего_слоя_лево">
+										<Initializator>
+											<Arg Name="node" Value="Рабочий_слой_лево" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+									</Node>
+								</False>
+							</Condition>
+						</False>
+					</Condition>
+				</False>
+			</Condition>
+			<Contour Name="Контур_верха_земполотна_лево">
+				<Property Name="IsRedLinePart" Value="False" />
+				<Nodes>
+					<Node>Подстилающий_слой_ось</Node>
+					<Node>Узел_дренаж_горизонталь_лево</Node>
+					<Node>Подстилающий_слой_лево</Node>
+					<Node>Граница_корыта_лево</Node>
+					<Node>Узел_границы_корыта_поперечника_лево</Node>
+					<Node>Промежуточный_узел2_земполотна_лево</Node>
+					<Node>Промежуточный_узел1_земполотна_лево</Node>
+					<Node>Граница_линии_земполотна_лево</Node>
+				</Nodes>
+			</Contour>
+			<Contour Name="Контур_низ_рабочий_слой_лево">
+				<Property Name="IsRedLinePart" Value="False" />
+				<Nodes>
+					<Node>Рабочий_слой_ось</Node>
+					<Node>Вспомогательный_на_раб_слой_лево</Node>
+					<Node>Рабочий_слой_лево</Node>
+					<Node>Граница_рабочего_слоя_лево</Node>
+				</Nodes>
+			</Contour>
+			<Contour Name="Контур_рекультивации_лево">
+				<Nodes>
+					<Node>Узел_на_снятие_ПРГ_лево</Node>
+					<Node>Контроль2_5_лево</Node>
+				</Nodes>
+			</Contour>
+		</Sequence>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegmentList" Type="DotNet" Name="Верх_справа" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment">
+			<Property Name="Node" Value="Ось_трассы" />
+			<Property Name="Side" Value="1" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса_движения_1">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="RX2" />
+					<Property Name="Value2" Value="RY2" />
+					<Property Name="NodeCode" Value="311" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса_движения_2">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="RX3" />
+					<Property Name="Value2" Value="RY3" />
+					<Property Name="NodeCode" Value="313" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса_движения_3">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="RX4" />
+					<Property Name="Value2" Value="RY4" />
+					<Property Name="NodeCode" Value="315" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса_движения_4">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="RX5" />
+					<Property Name="Value2" Value="RY5" />
+					<Property Name="NodeCode" Value="317" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Полоса_движения_5">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="RX6" />
+					<Property Name="Value2" Value="RY6" />
+					<Property Name="NodeCode" Value="319" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Переходно_скоростная_полоса">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="RX7 - RIGHT_SIDE1_WIDTH - RIGHT_BUS_POCKET_WIDTH" />
+					<Property Name="Value2" Value="RY7 - RIGHT_SIDE1_ELEVATION - RIGHT_BUS_POCKET_ELEVATION" />
+					<Property Name="NodeCode" Value="333" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Остановочная_полоса">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="RX7 - RIGHT_SIDE1_WIDTH" />
+					<Property Name="Value2" Value="RY7 - RIGHT_SIDE1_ELEVATION" />
+					<Property Name="NodeCode" Value="331" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Краевая_полоса">
+					<Property Name="Code" Value="400" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="RX7" />
+					<Property Name="Value2" Value="RY7" />
+					<Property Name="NodeCode" Value="321" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Возвышение_кромки">
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="0.0000000" />
+					<Property Name="Value2" Value="P3" />
+					<Property Name="NodeCode" Value="261" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Укреплённая_обочина">
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="RIGHT_SIDE2_WIDTH" />
+					<Property Name="Value2" Value="RIGHT_SIDE2_ELEVATION" />
+					<Property Name="Code" Value="2560" />
+					<Property Name="NodeCode" Value="327" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Возвышение_обочины">
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="0.0000000" />
+					<Property Name="Value2" Value="P8" />
+					<Property Name="Code" Value="2560" />
+					<Property Name="NodeCode" Value="323" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsSegment" Type="DotNet" Name="Неукреплённая_обочина">
+					<Property Name="Code" Value="2560" />
+					<Property Name="Node" Value="Ось_трассы" />
+					<Property Name="Mode" Value="0" />
+					<Property Name="Value1" Value="RX8" />
+					<Property Name="Value2" Value="RY8 + P3 + P8" />
+					<Property Name="NodeCode" Value="259" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="road_right_slope,RightSlope" Type="Python" Name="Откос_справа">
+			<Property Name="Earth" Value="design_context['Eg']['EgContour']" />
+			<Property Name="Edge" Value="Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+			<SemanticEx Index="0" Handle="7" Value="BANK_RIGHT_SLOPE_FILL_HEIGHT_TOP" Code="2680" Category="Досыпка растительного грунта на откосы" />
+			<SemanticEx Index="1" Handle="7" Value="BANK_RIGHT_SLOPE_FILL_HEIGHT_BOTTOM" Code="2681" Category="Дополнительная досыпка растительного грунта на откосы" />
+			<SemanticEx Index="2" Handle="8" Value="BANK_RIGHT_SLOPE_DITCH_HEIGHT_SLOPE" Code="2583" Category="Укрепление откоса кювета" />
+			<SemanticEx Index="3" Handle="8" Value="BANK_RIGHT_SLOPE_DITCH_HEIGHT_BOTTOM" Code="2584" Category="Укрепление дна кювета" />
+		</Component>
+		<Sequence Name="Верх_земполотна_справа">
+			<Sequence Name="Доп_построения_право">
+				<Node Name="Узел1_доп_построение_право">
+					<Initializator>
+						<Arg Name="node" Value="Верх_справа['Краевая_полоса']['SegmentNode']" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="-HRW1 - HRW2 - HRW3 - HF1 - HF2" />
+					</Initializator>
+				</Node>
+				<Node Name="Узел2_доп_построение_право">
+					<Initializator>
+						<Arg Name="node" Value="Верх_справа['Краевая_полоса']['SegmentNode']" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="-HRW1 - HRW2 - HRW3 - HF1" />
+					</Initializator>
+				</Node>
+				<Node Name="Узел3_доп_построение_право">
+					<Initializator>
+						<Arg Name="x" Value="RX7 + WF1R + WRW + WRW1" />
+						<Arg Name="y" Value="RY7 - HRW1 - HRW2 - HRW3 - RS2 * (WF1R + WRW + WRW1)" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч1_доп_построение_право">
+					<Initializator>
+						<Arg Name="node" Value="Узел3_доп_построение_право" />
+						<Arg Name="x" Value="SF1" />
+						<Arg Name="y" Value="-1.0000000" />
+					</Initializator>
+				</Ray>
+				<Ray Name="Луч2_доп_построение_право">
+					<Initializator>
+						<Arg Name="node" Value="Узел2_доп_построение_право" />
+						<Arg Name="x" Value="1.0000000" />
+						<Arg Name="y" Value="-RS2" />
+					</Initializator>
+				</Ray>
+				<Node Name="Узел4_доп_построение_право">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч1_доп_построение_право" />
+						<Arg Name="ray2" Value="Луч2_доп_построение_право" />
+					</Initializator>
+				</Node>
+				<Node Name="Узел5_доп_построение_право">
+					<Initializator>
+						<Arg Name="node" Value="Узел4_доп_построение_право" />
+						<Arg Name="x" Value="WF2R" />
+						<Arg Name="y" Value="-WF2R * RS2" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч3_доп_построение_право">
+					<Initializator>
+						<Arg Name="node" Value="Узел5_доп_построение_право" />
+						<Arg Name="x" Value="SF2" />
+						<Arg Name="y" Value="-1.0000000" />
+					</Initializator>
+				</Ray>
+				<Ray Name="Луч_контр1_1_полка_ППС_право">
+					<Initializator>
+						<Arg Name="node" Value="Узел1_доп_построение_право" />
+						<Arg Name="x" Value="1.0000000" />
+						<Arg Name="y" Value="-RS2" />
+					</Initializator>
+				</Ray>
+				<Node Name="Низ_второго_слоя_основания_право">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_контр1_1_полка_ППС_право" />
+						<Arg Name="ray2" Value="Луч3_доп_построение_право if HF2 &gt; 0 else Луч1_доп_построение_право" />
+					</Initializator>
+				</Node>
+			</Sequence>
+			<Sequence Name="Контроль_условие_1_право">
+				<Ray Name="Луч_контр1_2_вертикаль_от_осн_право">
+					<Initializator>
+						<Arg Name="node" Value="Низ_второго_слоя_основания_право" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="-1.0000000" />
+					</Initializator>
+				</Ray>
+				<Ray Name="Луч_контр1_3_v2ППС_право">
+					<Initializator>
+						<Arg Name="node" Value="Подстилающий_слой_ось" />
+						<Arg Name="x" Value="1.0000000" />
+						<Arg Name="y" Value="-RS3" />
+					</Initializator>
+				</Ray>
+				<Ray Name="Луч_контр1_4_v2раб_слой_право">
+					<Initializator>
+						<Arg Name="node" Value="Рабочий_слой_ось" />
+						<Arg Name="x" Value="1.0000000" />
+						<Arg Name="y" Value="-RS3" />
+					</Initializator>
+				</Ray>
+				<Node Name="Узел_полож_дренажа_горизонт_право">
+					<Initializator>
+						<Arg Name="x" Value="ROFFSX8 if DRENRX1 else RX7 + DRENRX2" />
+						<Arg Name="y" Value="0.0000000" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_полож_дренажа_горизонт_право">
+					<Initializator>
+						<Arg Name="node" Value="Узел_полож_дренажа_горизонт_право" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="-1.0000000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Node Name="Узел_дренаж_горизонталь_право">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_полож_дренажа_горизонт_право if DRENR else Луч_контр1_2_вертикаль_от_осн_право" />
+						<Arg Name="ray2" Value="Луч_контр1_3_v2ППС_право" />
+					</Initializator>
+				</Node>
+				<Node Name="Вспомогательный_на_раб_слой_право">
+					<Initializator>
+						<Arg Name="node" Value="Узел_дренаж_горизонталь_право" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="-HWL" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_контр1_5_обр_уклон_низа_ППС_право">
+					<Initializator>
+						<Arg Name="node" Value="Узел_дренаж_горизонталь_право" />
+						<Arg Name="x" Value="1.0000000" />
+						<Arg Name="y" Value="DRENRI / 1000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Ray Name="Луч_контр1_5_обр_уклон_низа_раб_слоя_право">
+					<Initializator>
+						<Arg Name="node" Value="Вспомогательный_на_раб_слой_право" />
+						<Arg Name="x" Value="1.0000000" />
+						<Arg Name="y" Value="DRENLI / 1000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Node Name="Контроль1_1_гр_корыта_не_фикс_право">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_контр1_2_вертикаль_от_осн_право" />
+						<Arg Name="ray2" Value="Луч_контр1_5_обр_уклон_низа_раб_слоя_право if DRENR else Луч_контр1_4_v2раб_слой_право" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_контр1_6_откос_корыта_не_фикс_право">
+					<Initializator>
+						<Arg Name="node" Value="Контроль1_1_гр_корыта_не_фикс_право" />
+						<Arg Name="x" Value="SF4R" />
+						<Arg Name="y" Value="1.0000000" />
+					</Initializator>
+				</Ray>
+				<Node Name="Контроль1_1_полка_не_фикс_ППС_право">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_контр1_6_откос_корыта_не_фикс_право" />
+						<Arg Name="ray2" Value="Луч_контр1_1_полка_ППС_право" />
+					</Initializator>
+				</Node>
+				<Node Name="Контроль1_2_полка_фикс_ППС_право">
+					<Initializator>
+						<Arg Name="node" Value="Низ_второго_слоя_основания_право" />
+						<Arg Name="x" Value="WF3R" />
+						<Arg Name="y" Value="-RS2 * WF3R" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_контр1_7_Откос_ППС_право">
+					<Initializator>
+						<Arg Name="node" Value="Контроль1_1_полка_не_фикс_ППС_право if TUR else Контроль1_2_полка_фикс_ППС_право" />
+						<Arg Name="x" Value="SF3R" />
+						<Arg Name="y" Value="-1.0000000" />
+					</Initializator>
+				</Ray>
+				<Ray Name="Луч_контроль1_8_право">
+					<Initializator>
+						<Arg Name="node" Value="Контроль1_1_полка_не_фикс_ППС_право" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="1.0000000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Node Name="Контроль1_3_право">
+					<Initializator>
+						<Arg Name="ray" Value="Луч_контроль1_8_право" />
+						<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+						<Arg Name="index" Value="0" />
+					</Initializator>
+				</Node>
+				<Node Name="Контроль2_1_право">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_контр1_7_Откос_ППС_право" />
+						<Arg Name="ray2" Value="Луч_контр1_3_v2ППС_право" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_контроль_2_3_право">
+					<Initializator>
+						<Arg Name="node" Value="Контроль2_1_право" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="1.0000000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Node Name="Контроль2_2_право">
+					<Initializator>
+						<Arg Name="ray" Value="Луч_контроль_2_3_право" />
+						<Arg Name="container" Value="design_context['Eg']" />
+						<Arg Name="index" Value="0" />
+					</Initializator>
+				</Node>
+			</Sequence>
+			<Condition Name="Луч_ППС_динамика_статика_право">
+				<Expression>ALLTRR</Expression>
+				<True Name="Да">
+					<Condition Name="Луч_ППС_дренаж_право">
+						<Expression>DRENR</Expression>
+						<True Name="Да">
+							<Ray Name="Луч_низа_ППС_право">
+								<Initializator>
+									<Arg Name="node" Value="Узел_дренаж_горизонталь_право" />
+									<Arg Name="x" Value="1.0000000" />
+									<Arg Name="y" Value="DRENRI / 1000" />
+								</Initializator>
+							</Ray>
+							<Ray Name="Луч_низ_рабочего_слоя_право">
+								<Initializator>
+									<Arg Name="node" Value="Вспомогательный_на_раб_слой_право" />
+									<Arg Name="x" Value="1.0000000" />
+									<Arg Name="y" Value="DRENRI / 1000" />
+								</Initializator>
+							</Ray>
+						</True>
+						<False Name="Нет">
+							<Ray Name="Луч_низа_ППС_право">
+								<Initializator>
+									<Arg Name="node" Value="Подстилающий_слой_ось" />
+									<Arg Name="x" Value="1.0000000" />
+									<Arg Name="y" Value="-RS3" />
+								</Initializator>
+							</Ray>
+							<Ray Name="Луч_низ_рабочего_слоя_право">
+								<Initializator>
+									<Arg Name="node" Value="Рабочий_слой_ось" />
+									<Arg Name="x" Value="1.0000000" />
+									<Arg Name="y" Value="-RS3" />
+								</Initializator>
+							</Ray>
+						</False>
+					</Condition>
+				</True>
+				<False Name="Нет">
+					<Condition Name="Луч_ППС_дренаж_право">
+						<Expression>DRENR and Контроль2_1_право.Y &lt; Контроль2_2_право.Y</Expression>
+						<True Name="Да">
+							<Ray Name="Луч_низа_ППС_право">
+								<Initializator>
+									<Arg Name="node" Value="Узел_дренаж_горизонталь_право" />
+									<Arg Name="x" Value="1.0000000" />
+									<Arg Name="y" Value="DRENRI / 1000" />
+								</Initializator>
+							</Ray>
+							<Ray Name="Луч_низ_рабочего_слоя_право">
+								<Initializator>
+									<Arg Name="node" Value="Вспомогательный_на_раб_слой_право" />
+									<Arg Name="x" Value="1.0000000" />
+									<Arg Name="y" Value="DRENRI / 1000" />
+								</Initializator>
+							</Ray>
+						</True>
+						<False Name="Нет">
+							<Ray Name="Луч_низа_ППС_право">
+								<Initializator>
+									<Arg Name="node" Value="Подстилающий_слой_ось" />
+									<Arg Name="x" Value="1.0000000" />
+									<Arg Name="y" Value="-RS3" />
+								</Initializator>
+							</Ray>
+							<Ray Name="Луч_низ_рабочего_слоя_право">
+								<Initializator>
+									<Arg Name="node" Value="Рабочий_слой_ось" />
+									<Arg Name="x" Value="1.0000000" />
+									<Arg Name="y" Value="-RS3" />
+								</Initializator>
+							</Ray>
+						</False>
+					</Condition>
+				</False>
+			</Condition>
+			<Ray Name="Луч_откос_право">
+				<Initializator>
+					<Arg Name="node" Value="Откос_справа['RightSlopeStartPoint']" />
+					<Arg Name="x" Value="RIGHT_M1" />
+					<Arg Name="y" Value="-1.0000000" />
+				</Initializator>
+			</Ray>
+			<Sequence Name="Контроль_условие_2_право">
+				<Node Name="Контроль2_4_право">
+					<Initializator>
+						<Arg Name="ray" Value="Луч_контроль_2_3_право" />
+						<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+						<Arg Name="index" Value="0" />
+					</Initializator>
+				</Node>
+				<Ray Name="Луч_граница_откоса_право">
+					<Initializator>
+						<Arg Name="node" Value="Откос_справа['RightSlopeEndPoint'] if Откос_справа['RightSlopeFillAndDitchFillContour'] != None else Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+						<Arg Name="x" Value="0.0000000" />
+						<Arg Name="y" Value="1.0000000" />
+					</Initializator>
+					<Property Name="Bidirectional" Value="True" />
+				</Ray>
+				<Node Name="Контроль2_5_право">
+					<Initializator>
+						<Arg Name="ray" Value="Луч_граница_откоса_право" />
+						<Arg Name="container" Value="design_context['Eg']" />
+						<Arg Name="index" Value="0" />
+					</Initializator>
+				</Node>
+				<Node Name="Контроль2_6_право">
+					<Initializator>
+						<Arg Name="ray" Value="Луч_граница_откоса_право" />
+						<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+						<Arg Name="index" Value="0" />
+					</Initializator>
+				</Node>
+				<Node Name="Контроль2_7_право">
+					<Initializator>
+						<Arg Name="ray1" Value="Луч_низа_ППС_право" />
+						<Arg Name="ray2" Value="Луч_контр1_7_Откос_ППС_право" />
+					</Initializator>
+				</Node>
+			</Sequence>
+			<Condition Name="Статическое_или_динамическое_право">
+				<Expression>ALLTRR</Expression>
+				<True Name="Да">
+					<Ray Name="Вспомогательный_луч1_право">
+						<Initializator>
+							<Arg Name="node" Value="Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+							<Arg Name="x" Value="1.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+						<Property Name="Bidirectional" Value="True" />
+					</Ray>
+					<Node Name="Рабочий_слой_право">
+						<Initializator>
+							<Arg Name="ray1" Value="Луч_низ_рабочего_слоя_право" />
+							<Arg Name="ray2" Value="Луч_контр1_2_вертикаль_от_осн_право if TUR else Луч_контр1_7_Откос_ППС_право" />
+						</Initializator>
+						<Property Name="Code" Value="270" />
+					</Node>
+					<Ray Name="Вспомогательный_луч2_право">
+						<Initializator>
+							<Arg Name="node" Value="Рабочий_слой_право" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="1.0000000" />
+						</Initializator>
+						<Property Name="Bidirectional" Value="True" />
+					</Ray>
+					<Ray Name="Луч_откос_корыта_право">
+						<Initializator>
+							<Arg Name="node" Value="Контроль1_1_гр_корыта_не_фикс_право if TUR else Рабочий_слой_право" />
+							<Arg Name="x" Value="SF4R" />
+							<Arg Name="y" Value="1.0000000" />
+						</Initializator>
+					</Ray>
+					<Node Name="Вспомогательный_узел4_право">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_граница_откоса_право" />
+							<Arg Name="container" Value="Откос_справа" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Подстилающий_слой_право">
+						<Initializator>
+							<Arg Name="ray1" Value="Луч_низа_ППС_право" />
+							<Arg Name="ray2" Value="Луч_откос_корыта_право if TUR else Луч_контр1_7_Откос_ППС_право" />
+						</Initializator>
+						<Property Name="Code" Value="268" />
+					</Node>
+					<Node Name="Вспомогательный_узел1_право">
+						<Initializator>
+							<Arg Name="ray1" Value="Вспомогательный_луч1_право" />
+							<Arg Name="ray2" Value="Луч_откос_корыта_право" />
+						</Initializator>
+					</Node>
+					<Node Name="Вспомогательный_узел2_право">
+						<Initializator>
+							<Arg Name="ray" Value="Вспомогательный_луч2_право" />
+							<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Вспомогательный_узел3_право">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_откос_корыта_право if Вспомогательный_узел2_право.Y &gt; Рабочий_слой_право.Y else Луч_контр1_7_Откос_ППС_право" />
+							<Arg Name="container" Value="design_context['Eg']" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_корыта1_право">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_откос_корыта_право if Вспомогательный_узел2_право.Y &gt; Рабочий_слой_право.Y else Луч_контр1_7_Откос_ППС_право" />
+							<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_корыта_право">
+						<Initializator>
+							<Arg Name="node" Value="Рабочий_слой_право" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Node Name="Узел_границы_корыта_поперечника_право">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_откос_корыта_право" />
+							<Arg Name="container" Value="Верх_справа if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X else Откос_справа if Контроль2_5_право.X &gt; Вспомогательный_узел3_право.X else design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Промежуточный_узел1_земполотна_право">
+						<Initializator>
+							<Arg Name="node" Value="Граница_корыта_право if Контроль2_5_право.Y &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Верх_справа['Неукреплённая_обочина']['SegmentNode'] if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X else Узел_границы_корыта_поперечника_право" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Node Name="Промежуточный_узел2_земполотна_право">
+						<Initializator>
+							<Arg Name="node" Value="Верх_справа['Возвышение_обочины']['SegmentNode'] if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Промежуточный_узел1_земполотна_право" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_линии_земполотна_право">
+						<Initializator>
+							<Arg Name="node" Value="Контроль2_5_право if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Вспомогательный_узел4_право if Граница_корыта1_право.X &lt; Контроль2_5_право.X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Узел_границы_корыта_поперечника_право" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_рабочего_слоя_право">
+						<Initializator>
+							<Arg Name="node" Value="Узел_границы_корыта_поперечника_право" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Ray Name="Луч_на_снятие_ПРГ_право">
+						<Initializator>
+							<Arg Name="node" Value="Узел_границы_корыта_поперечника_право if Узел_границы_корыта_поперечника_право.X &gt; Контроль2_5_право.X else Контроль2_5_право" />
+							<Arg Name="x" Value="0.0000000" />
+							<Arg Name="y" Value="1.0000000" />
+						</Initializator>
+						<Property Name="Bidirectional" Value="True" />
+					</Ray>
+					<Node Name="Узел_на_снятие_ПРГ_право">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_на_снятие_ПРГ_право" />
+							<Arg Name="container" Value="design_context['Eg']" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+				</True>
+				<False Name="Нет">
+					<Condition Name="Тип_насыпь_выемка_право">
+						<Expression>Контроль2_1_право.Y &gt; Контроль2_2_право.Y</Expression>
+						<True Name="Да">
+							<Node Name="Подстилающий_слой_право">
+								<Initializator>
+									<Arg Name="ray1" Value="Луч_низа_ППС_право" />
+									<Arg Name="ray2" Value="Луч_откос_право" />
+								</Initializator>
+								<Property Name="Code" Value="269" />
+							</Node>
+							<Node Name="Рабочий_слой_право">
+								<Initializator>
+									<Arg Name="ray1" Value="Луч_низ_рабочего_слоя_право" />
+									<Arg Name="ray2" Value="Луч_откос_право" />
+								</Initializator>
+								<Property Name="Code" Value="271" />
+							</Node>
+							<Node Name="Узел_на_снятие_ПРГ_право">
+								<Initializator>
+									<Arg Name="node" Value="Откос_справа['RightSlopeCatchPoint'] if Откос_справа['RightSlopeFillAndDitchFillContour'] != None else Контроль2_5_право" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Граница_корыта_право">
+								<Initializator>
+									<Arg Name="node" Value="Подстилающий_слой_право" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Узел_границы_корыта_поперечника_право">
+								<Initializator>
+									<Arg Name="node" Value="Граница_корыта_право" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Промежуточный_узел1_земполотна_право">
+								<Initializator>
+									<Arg Name="node" Value="Узел_границы_корыта_поперечника_право" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Промежуточный_узел2_земполотна_право">
+								<Initializator>
+									<Arg Name="node" Value="Промежуточный_узел1_земполотна_право" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Граница_линии_земполотна_право">
+								<Initializator>
+									<Arg Name="node" Value="Рабочий_слой_право" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Граница_рабочего_слоя_право">
+								<Initializator>
+									<Arg Name="node" Value="Рабочий_слой_право" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+							<Node Name="Вспомогательный_узел1_право">
+								<Initializator>
+									<Arg Name="node" Value="Узел2_доп_построение_право" />
+									<Arg Name="x" Value="0.0000000" />
+									<Arg Name="y" Value="0.0000000" />
+								</Initializator>
+							</Node>
+						</True>
+						<False Name="Нет">
+							<Condition Name="Тип_корыта_1_право">
+								<Expression>TUR</Expression>
+								<True Name="Да">
+									<Condition Name="Тип_корыта_2_право">
+										<Expression>Контроль1_1_полка_не_фикс_ППС_право.Y &lt; Контроль1_3_право.Y</Expression>
+										<True Name="Да">
+											<Ray Name="Луч_граница_зем_полотна_право1">
+												<Initializator>
+													<Arg Name="node" Value="Низ_второго_слоя_основания_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="-1.0000000" />
+												</Initializator>
+											</Ray>
+											<Node Name="Рабочий_слой_v2_право">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низ_рабочего_слоя_право" />
+													<Arg Name="ray2" Value="Луч_граница_зем_полотна_право1" />
+												</Initializator>
+											</Node>
+											<Ray Name="Луч_откос_корыта_право1">
+												<Initializator>
+													<Arg Name="node" Value="Рабочий_слой_v2_право" />
+													<Arg Name="x" Value="SF4R" />
+													<Arg Name="y" Value="1.0000000" />
+												</Initializator>
+											</Ray>
+											<Node Name="Граница_корыта1_право">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_откос_корыта_право1" />
+													<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Рабочий_слой_право">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низ_рабочего_слоя_право" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_право1" />
+												</Initializator>
+												<Property Name="Code" Value="271" />
+											</Node>
+											<Node Name="Подстилающий_слой_право">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низа_ППС_право" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_право1" />
+												</Initializator>
+												<Property Name="Code" Value="269" />
+											</Node>
+											<Node Name="Граница_корыта_право">
+												<Initializator>
+													<Arg Name="node" Value="Подстилающий_слой_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Ray Name="Луч_на_снятие_ПРГ_право">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта1_право if Граница_корыта1_право.X &gt; Контроль2_5_право.X else Контроль2_5_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="1.0000000" />
+												</Initializator>
+											</Ray>
+											<Node Name="Узел_на_снятие_ПРГ_право">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_на_снятие_ПРГ_право if Граница_корыта1_право.X &gt; Откос_справа['RightSlopeEndPoint'].X else Луч_граница_откоса_право" />
+													<Arg Name="container" Value="design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Ray Name="Вспомогательный_луч1_право">
+												<Initializator>
+													<Arg Name="node" Value="Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+													<Arg Name="x" Value="1.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+												<Property Name="Bidirectional" Value="True" />
+											</Ray>
+											<Ray Name="Вспомогательный_луч2_право">
+												<Initializator>
+													<Arg Name="node" Value="Рабочий_слой_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="-1.0000000" />
+												</Initializator>
+												<Property Name="Bidirectional" Value="True" />
+											</Ray>
+											<Node Name="Вспомогательный_узел1_право">
+												<Initializator>
+													<Arg Name="ray1" Value="Вспомогательный_луч1_право" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_право1" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел2_право">
+												<Initializator>
+													<Arg Name="ray" Value="Вспомогательный_луч2_право" />
+													<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел3_право">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_откос_корыта_право1 if Вспомогательный_узел2_право.Y &gt; Рабочий_слой_право.Y else Луч_контр1_7_Откос_ППС_право" />
+													<Arg Name="container" Value="design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел4_право">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_граница_откоса_право" />
+													<Arg Name="container" Value="Откос_справа" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Узел_границы_корыта_поперечника_право">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_откос_корыта_право1" />
+													<Arg Name="container" Value="Верх_справа if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X else Откос_справа if Контроль2_5_право.X &gt; Вспомогательный_узел3_право.X else design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Промежуточный_узел1_земполотна_право">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта1_право if Контроль2_5_право.Y &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Верх_справа['Неукреплённая_обочина']['SegmentNode'] if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X else Узел_границы_корыта_поперечника_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Промежуточный_узел2_земполотна_право">
+												<Initializator>
+													<Arg Name="node" Value="Верх_справа['Возвышение_обочины']['SegmentNode'] if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Промежуточный_узел1_земполотна_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Граница_линии_земполотна_право">
+												<Initializator>
+													<Arg Name="node" Value="Контроль2_5_право if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Вспомогательный_узел4_право if Граница_корыта1_право.X &lt; Контроль2_5_право.X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Узел_границы_корыта_поперечника_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Граница_рабочего_слоя_право">
+												<Initializator>
+													<Arg Name="node" Value="Узел_границы_корыта_поперечника_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+										</True>
+										<False Name="Нет">
+											<Node Name="Граница_корыта_право">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_контр1_7_Откос_ППС_право" />
+													<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Ray Name="Луч_откос_корыта_право1">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта_право" />
+													<Arg Name="x" Value="SF4R" />
+													<Arg Name="y" Value="1.0000000" />
+												</Initializator>
+												<Property Name="Bidirectional" Value="True" />
+											</Ray>
+											<Node Name="Контрль_рабочего_слоя_право">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низ_рабочего_слоя_право" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_право1" />
+												</Initializator>
+											</Node>
+											<Node Name="Рабочий_слой_право">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низ_рабочего_слоя_право" />
+													<Arg Name="ray2" Value="Луч_контр1_7_Откос_ППС_право if Контрль_рабочего_слоя_право.Y &gt; Граница_корыта_право.Y else Луч_откос_корыта_право1" />
+												</Initializator>
+												<Property Name="Code" Value="271" />
+											</Node>
+											<Node Name="Подстилающий_слой_право">
+												<Initializator>
+													<Arg Name="ray1" Value="Луч_низа_ППС_право" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_право1 if Контроль2_7_право.Y &lt; Граница_корыта_право.Y else Луч_контр1_7_Откос_ППС_право" />
+												</Initializator>
+												<Property Name="Code" Value="269" />
+											</Node>
+											<Ray Name="Луч_на_снятие_ПРГ_право">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта_право if Граница_корыта_право.X &gt; Контроль2_5_право.X else Контроль2_5_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="1.0000000" />
+												</Initializator>
+											</Ray>
+											<Node Name="Узел_на_снятие_ПРГ_право">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_на_снятие_ПРГ_право" />
+													<Arg Name="container" Value="design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Ray Name="Вспомогательный_луч1_право">
+												<Initializator>
+													<Arg Name="node" Value="Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+													<Arg Name="x" Value="1.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+												<Property Name="Bidirectional" Value="True" />
+											</Ray>
+											<Ray Name="Вспомогательный_луч2_право">
+												<Initializator>
+													<Arg Name="node" Value="Рабочий_слой_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="-1.0000000" />
+												</Initializator>
+												<Property Name="Bidirectional" Value="True" />
+											</Ray>
+											<Node Name="Вспомогательный_узел1_право">
+												<Initializator>
+													<Arg Name="ray1" Value="Вспомогательный_луч1_право" />
+													<Arg Name="ray2" Value="Луч_откос_корыта_право1" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел2_право">
+												<Initializator>
+													<Arg Name="ray" Value="Вспомогательный_луч2_право" />
+													<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел3_право">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_откос_корыта_право1 if Вспомогательный_узел2_право.Y &gt; Рабочий_слой_право.Y else Луч_контр1_7_Откос_ППС_право" />
+													<Arg Name="container" Value="design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Вспомогательный_узел4_право">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_граница_откоса_право" />
+													<Arg Name="container" Value="Откос_справа" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Узел_границы_корыта_поперечника_право">
+												<Initializator>
+													<Arg Name="ray" Value="Луч_откос_корыта_право1" />
+													<Arg Name="container" Value="Верх_справа if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X else Откос_справа if Контроль2_5_право.X &gt; Вспомогательный_узел3_право.X else design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+													<Arg Name="index" Value="0" />
+												</Initializator>
+											</Node>
+											<Node Name="Промежуточный_узел1_земполотна_право">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта_право if Контроль2_5_право.Y &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Верх_справа['Неукреплённая_обочина']['SegmentNode'] if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X else Узел_границы_корыта_поперечника_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Промежуточный_узел2_земполотна_право">
+												<Initializator>
+													<Arg Name="node" Value="Верх_справа['Возвышение_обочины']['SegmentNode'] if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Промежуточный_узел1_земполотна_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Граница_линии_земполотна_право">
+												<Initializator>
+													<Arg Name="node" Value="Контроль2_5_право if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Вспомогательный_узел4_право if Граница_корыта_право.X &lt; Контроль2_5_право.X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Узел_границы_корыта_поперечника_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+											<Node Name="Граница_рабочего_слоя_право">
+												<Initializator>
+													<Arg Name="node" Value="Граница_корыта_право" />
+													<Arg Name="x" Value="0.0000000" />
+													<Arg Name="y" Value="0.0000000" />
+												</Initializator>
+											</Node>
+										</False>
+									</Condition>
+								</True>
+								<False Name="Нет">
+									<Node Name="Подстилающий_слой_право">
+										<Initializator>
+											<Arg Name="ray1" Value="Луч_низа_ППС_право" />
+											<Arg Name="ray2" Value="Луч_контр1_7_Откос_ППС_право" />
+										</Initializator>
+									</Node>
+									<Node Name="Рабочий_слой_право">
+										<Initializator>
+											<Arg Name="ray1" Value="Луч_низ_рабочего_слоя_право" />
+											<Arg Name="ray2" Value="Луч_контр1_7_Откос_ППС_право" />
+										</Initializator>
+									</Node>
+									<Node Name="Граница_корыта_право">
+										<Initializator>
+											<Arg Name="node" Value="Рабочий_слой_право" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+									</Node>
+									<Ray Name="Луч_откос_корыта_право_1">
+										<Initializator>
+											<Arg Name="node" Value="Рабочий_слой_право" />
+											<Arg Name="x" Value="SF4R" />
+											<Arg Name="y" Value="1.0000000" />
+										</Initializator>
+										<Property Name="Bidirectional" Value="True" />
+									</Ray>
+									<Node Name="Контроль_граница_корыта_право">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_откос_корыта_право_1" />
+											<Arg Name="container" Value="design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Node Name="Граница_корыта_право1">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_контр1_7_Откос_ППС_право if Контроль_граница_корыта_право.Y &lt; Рабочий_слой_право.Y else Луч_откос_корыта_право_1" />
+											<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Ray Name="Луч_на_снятие_ПРГ_право">
+										<Initializator>
+											<Arg Name="node" Value="Граница_корыта_право1 if Граница_корыта_право1.X &gt; Контроль2_5_право.X else Контроль2_5_право" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="1.0000000" />
+										</Initializator>
+									</Ray>
+									<Node Name="Узел_на_снятие_ПРГ_право">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_на_снятие_ПРГ_право if Граница_корыта_право1.X &gt; Откос_справа['RightSlopeEndPoint'].X else Луч_граница_откоса_право" />
+											<Arg Name="container" Value="design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Ray Name="Вспомогательный_луч1_право">
+										<Initializator>
+											<Arg Name="node" Value="Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+											<Arg Name="x" Value="1.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+										<Property Name="Bidirectional" Value="True" />
+									</Ray>
+									<Ray Name="Вспомогательный_луч2_право">
+										<Initializator>
+											<Arg Name="node" Value="Рабочий_слой_право" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="-1.0000000" />
+										</Initializator>
+										<Property Name="Bidirectional" Value="True" />
+									</Ray>
+									<Node Name="Вспомогательный_узел1_право">
+										<Initializator>
+											<Arg Name="ray1" Value="Вспомогательный_луч1_право" />
+											<Arg Name="ray2" Value="Луч_откос_корыта_право_1" />
+										</Initializator>
+									</Node>
+									<Node Name="Вспомогательный_узел2_право">
+										<Initializator>
+											<Arg Name="ray" Value="Вспомогательный_луч2_право" />
+											<Arg Name="container" Value="design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Node Name="Вспомогательный_узел3_право">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_откос_корыта_право_1 if Вспомогательный_узел2_право.Y &gt; Рабочий_слой_право.Y else Луч_контр1_7_Откос_ППС_право" />
+											<Arg Name="container" Value="design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Node Name="Вспомогательный_узел4_право">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_граница_откоса_право" />
+											<Arg Name="container" Value="Откос_справа" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Node Name="Узел_границы_корыта_поперечника_право">
+										<Initializator>
+											<Arg Name="ray" Value="Луч_откос_корыта_право_1" />
+											<Arg Name="container" Value="Верх_справа if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X else Откос_справа if Контроль2_5_право.X &gt; Вспомогательный_узел3_право.X else design_context['GrassOrTorf'] if design_context['GrassOrTorf']['GrassOrTorfContour'] != None else design_context['Eg']" />
+											<Arg Name="index" Value="0" />
+										</Initializator>
+									</Node>
+									<Node Name="Промежуточный_узел1_земполотна_право">
+										<Initializator>
+											<Arg Name="node" Value="Граница_корыта_право if Контроль2_5_право.Y &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Верх_справа['Неукреплённая_обочина']['SegmentNode'] if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X else Узел_границы_корыта_поперечника_право" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+									</Node>
+									<Node Name="Промежуточный_узел2_земполотна_право">
+										<Initializator>
+											<Arg Name="node" Value="Верх_справа['Возвышение_обочины']['SegmentNode'] if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Промежуточный_узел1_земполотна_право" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+									</Node>
+									<Node Name="Граница_линии_земполотна_право">
+										<Initializator>
+											<Arg Name="node" Value="Контроль2_5_право if Вспомогательный_узел1_право.X &lt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Вспомогательный_узел4_право if Граница_корыта_право1.X &lt; Контроль2_5_право.X and Контроль2_5_право.Y &gt; Верх_справа['Неукреплённая_обочина']['SegmentNode'].Y else Узел_границы_корыта_поперечника_право" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+									</Node>
+									<Node Name="Граница_рабочего_слоя_право">
+										<Initializator>
+											<Arg Name="node" Value="Рабочий_слой_право" />
+											<Arg Name="x" Value="0.0000000" />
+											<Arg Name="y" Value="0.0000000" />
+										</Initializator>
+									</Node>
+								</False>
+							</Condition>
+						</False>
+					</Condition>
+				</False>
+			</Condition>
+			<Contour Name="Контур_верха_земполотна_право">
+				<Property Name="IsRedLinePart" Value="False" />
+				<Nodes>
+					<Node>Подстилающий_слой_ось</Node>
+					<Node>Узел_дренаж_горизонталь_право</Node>
+					<Node>Подстилающий_слой_право</Node>
+					<Node>Граница_корыта_право</Node>
+					<Node>Узел_границы_корыта_поперечника_право</Node>
+					<Node>Промежуточный_узел2_земполотна_право</Node>
+					<Node>Промежуточный_узел1_земполотна_право</Node>
+					<Node>Граница_линии_земполотна_право</Node>
+				</Nodes>
+			</Contour>
+			<Contour Name="Контур_низ_рабочий_слой_право">
+				<Property Name="IsRedLinePart" Value="False" />
+				<Nodes>
+					<Node>Рабочий_слой_ось</Node>
+					<Node>Вспомогательный_на_раб_слой_право</Node>
+					<Node>Рабочий_слой_право</Node>
+					<Node>Граница_рабочего_слоя_право</Node>
+				</Nodes>
+			</Contour>
+			<Contour Name="Контур_рекультивации_право">
+				<Nodes>
+					<Node>Узел_на_снятие_ПРГ_право</Node>
+					<Node>Контроль2_5_право</Node>
+				</Nodes>
+			</Contour>
+		</Sequence>
+		<Sequence Name="Дорожные_конструкции">
+			<Condition Name="Устраивать_бордюр_у_кромки_слева">
+				<Expression>LEFT_BORDER_SIDE1</Expression>
+				<True Name="Да">
+					<Component TypeName="road_border" Type="Act" Name="Бордюр_у_кромки_слева">
+						<Property Name="node" Value="Верх_слева['Возвышение_кромки']['SegmentNode']" />
+						<Property Name="side" Value="ActSide.Left" />
+						<Property Name="w" Value="0.1800000" />
+						<Semantic Index="0" Name="MARK" Handle="1" Value="3" Code="2900" Category="Камень" />
+					</Component>
+				</True>
+				<False Name="Нет" />
+			</Condition>
+			<Condition Name="Устраивать_бордюр_у_обочины_слева">
+				<Expression>LEFT_BORDER_SIDE2</Expression>
+				<True Name="Да">
+					<Component TypeName="road_border" Type="Act" Name="Бордюр_у_обочины_слева">
+						<Property Name="node" Value="Верх_слева['Возвышение_обочины']['SegmentNode']" />
+						<Property Name="side" Value="ActSide.Left" />
+						<Property Name="w" Value="0.1800000" />
+						<Semantic Index="0" Name="MARK" Handle="1" Value="3" Code="2900" Category="Камень" />
+					</Component>
+				</True>
+				<False Name="Нет" />
+			</Condition>
+			<Condition Name="Устраивать_бордюр_у_кромки_справа">
+				<Expression>RIGHT_BORDER_SIDE1</Expression>
+				<True Name="Да">
+					<Component TypeName="road_border" Type="Act" Name="Бордюр_у_кромки_справа">
+						<Property Name="node" Value="Верх_справа['Возвышение_кромки']['SegmentNode']" />
+						<Property Name="side" Value="ActSide.Right" />
+						<Property Name="w" Value="0.1800000" />
+						<Semantic Index="0" Name="MARK" Handle="1" Value="3" Code="2900" Category="Камень" />
+					</Component>
+				</True>
+				<False Name="Нет" />
+			</Condition>
+			<Condition Name="Устраивать_бордюр_у_обочины_справа">
+				<Expression>RIGHT_BORDER_SIDE2</Expression>
+				<True Name="Да">
+					<Component TypeName="road_border" Type="Act" Name="Бордюр_у_обочины_справа">
+						<Property Name="node" Value="Верх_справа['Возвышение_обочины']['SegmentNode']" />
+						<Property Name="side" Value="ActSide.Right" />
+						<Property Name="w" Value="0.1800000" />
+						<Semantic Index="0" Name="MARK" Handle="1" Value="3" Code="2900" Category="Камень" />
+					</Component>
+				</True>
+				<False Name="Нет" />
+			</Condition>
+			<Condition Name="Дренаж_лево">
+				<Expression>DRENL</Expression>
+				<True Name="Да">
+					<Node Name="Дно_дренажа_лево">
+						<Initializator>
+							<Arg Name="x" Value="Узел_дренаж_горизонталь_лево.X" />
+							<Arg Name="y" Value="LOFFSY8 - CLY if DRENLY1 else Узел_дренаж_горизонталь_лево.Y - DRENLY2" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_дна_ровика_1_лево">
+						<Initializator>
+							<Arg Name="node" Value="Дно_дренажа_лево" />
+							<Arg Name="x" Value="DRENLB * 0.5000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_дна_ровика_2_лево">
+						<Initializator>
+							<Arg Name="node" Value="Дно_дренажа_лево" />
+							<Arg Name="x" Value="-DRENLB * 0.5000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Ray Name="Луч_откос_ровика_1_лево">
+						<Initializator>
+							<Arg Name="node" Value="Граница_дна_ровика_2_лево" />
+							<Arg Name="x" Value="-DRENLL" />
+							<Arg Name="y" Value="1.0000000" />
+						</Initializator>
+					</Ray>
+					<Ray Name="Луч_откос_ровика_2_лево">
+						<Initializator>
+							<Arg Name="node" Value="Граница_дна_ровика_1_лево" />
+							<Arg Name="x" Value="DRENLL" />
+							<Arg Name="y" Value="1.0000000" />
+						</Initializator>
+					</Ray>
+					<Node Name="Граница_верха_ровика_1_лево">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_откос_ровика_1_лево" />
+							<Arg Name="contour" Value="Контур_верха_земполотна_лево" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_верха_ровика_2_лево">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_откос_ровика_2_лево" />
+							<Arg Name="contour" Value="Контур_верха_земполотна_лево" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Contour Name="Ровик_дренажа_лево">
+						<Property Name="IsRedLinePart" Value="False" />
+						<Property2 Name="IsFilling" Value="True" />
+						<Nodes>
+							<Node>Граница_верха_ровика_1_лево</Node>
+							<Node>Граница_дна_ровика_2_лево</Node>
+							<Node>Дно_дренажа_лево</Node>
+							<Node>Граница_дна_ровика_1_лево</Node>
+							<Node>Граница_верха_ровика_2_лево</Node>
+							<Node>Узел_дренаж_горизонталь_лево</Node>
+							<Node>Граница_верха_ровика_1_лево</Node>
+						</Nodes>
+					</Contour>
+					<Volume Name="Объем_ровика_дренажа_лево">
+						<Initializator>
+							<Arg Name="contour" Value="Ровик_дренажа_лево" />
+						</Initializator>
+						<Property Name="Code" Value="2028" />
+					</Volume>
+				</True>
+				<False Name="Нет" />
+			</Condition>
+			<Condition Name="Дренаж_право">
+				<Expression>DRENR</Expression>
+				<True Name="Да">
+					<Node Name="Дно_дренажа_право">
+						<Initializator>
+							<Arg Name="x" Value="Узел_дренаж_горизонталь_право.X" />
+							<Arg Name="y" Value="ROFFSY8 - CLY if DRENRY1 else Узел_дренаж_горизонталь_право.Y - DRENRY2" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_дна_ровика_1_право">
+						<Initializator>
+							<Arg Name="node" Value="Дно_дренажа_право" />
+							<Arg Name="x" Value="DRENRB * 0.5000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_дна_ровика_2_право">
+						<Initializator>
+							<Arg Name="node" Value="Дно_дренажа_право" />
+							<Arg Name="x" Value="-DRENRB * 0.5000000" />
+							<Arg Name="y" Value="0.0000000" />
+						</Initializator>
+					</Node>
+					<Ray Name="Луч_откос_ровика_2_право">
+						<Initializator>
+							<Arg Name="node" Value="Граница_дна_ровика_1_право" />
+							<Arg Name="x" Value="DRENRL" />
+							<Arg Name="y" Value="1.0000000" />
+						</Initializator>
+					</Ray>
+					<Ray Name="Луч_откос_ровика_1_право">
+						<Initializator>
+							<Arg Name="node" Value="Граница_дна_ровика_2_право" />
+							<Arg Name="x" Value="-DRENRL" />
+							<Arg Name="y" Value="1.0000000" />
+						</Initializator>
+					</Ray>
+					<Node Name="Граница_верха_ровика_1_право">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_откос_ровика_1_право" />
+							<Arg Name="contour" Value="Контур_верха_земполотна_право" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Node Name="Граница_верха_ровика_2_право">
+						<Initializator>
+							<Arg Name="ray" Value="Луч_откос_ровика_2_право" />
+							<Arg Name="contour" Value="Контур_верха_земполотна_право" />
+							<Arg Name="index" Value="0" />
+						</Initializator>
+					</Node>
+					<Contour Name="Ровик_дренажа_право">
+						<Property Name="IsRedLinePart" Value="False" />
+						<Property2 Name="IsFilling" Value="True" />
+						<Nodes>
+							<Node>Дно_дренажа_право</Node>
+							<Node>Граница_дна_ровика_1_право</Node>
+							<Node>Граница_верха_ровика_2_право</Node>
+							<Node>Узел_дренаж_горизонталь_право</Node>
+							<Node>Граница_верха_ровика_1_право</Node>
+							<Node>Граница_дна_ровика_2_право</Node>
+							<Node>Дно_дренажа_право</Node>
+						</Nodes>
+					</Contour>
+					<Volume Name="Объем_ровика_дренажа_право">
+						<Initializator>
+							<Arg Name="contour" Value="Ровик_дренажа_право" />
+						</Initializator>
+						<Property Name="Code" Value="2028" />
+					</Volume>
+				</True>
+				<False Name="Нет" />
+			</Condition>
+		</Sequence>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Проезжая_часть_слева" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Верх_слева['Contour']" />
+			<Property Name="Node1" Value="Верх_слева['Краевая_полоса']['SegmentNode']" />
+			<Property Name="Node2" Value="Ось_трассы" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Покрытие_слой_1" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRW1" />
+					<Property Name="semanticCode0" Value="2500" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2502" />
+					<SemanticEx Index="0" Handle="6" Value="HRW1" Code="2500" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MRW1" Code="2500" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Покрытие_слой_2" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRW2" />
+					<Property Name="Width1" Value="-WRW" />
+					<Property Name="Grade1" Value="LS1 * 1000" />
+					<Property Name="semanticCode0" Value="2503" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2504" />
+					<SemanticEx Index="0" Handle="7" Value="HRW2" Code="2503" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MRW2" Code="2503" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Покрытие_слой_3" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRW3" />
+					<Property Name="Width1" Value="-WRW1" />
+					<Property Name="Grade1" Value="LS1 * 1000" />
+					<Property Name="semanticCode0" Value="2505" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2506" />
+					<SemanticEx Index="0" Handle="7" Value="HRW3" Code="2505" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MRW3" Code="2505" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Основание_слой_1" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HF1" />
+					<Property Name="Width1" Value="-WF1L" />
+					<Property Name="Slope1" Value="-SF1" />
+					<Property Name="Grade1" Value="LS2 * 1000" />
+					<Property Name="semanticCode0" Value="2520" />
+					<Property Name="BuildMiddle" Value="True" />
+					<Property Name="semanticCode2" Value="2521" />
+					<SemanticEx Index="0" Handle="6" Value="HF1" Code="2520" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MF1" Code="2520" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Основание_слой_2" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HF2" />
+					<Property Name="Width1" Value="-WF2L" />
+					<Property Name="Grade1" Value="LS2 * 1000" />
+					<Property Name="Slope1" Value="-SF2" />
+					<Property Name="semanticCode0" Value="2523" />
+					<Property Name="BuildMiddle" Value="True" />
+					<Property Name="semanticCode2" Value="2522" />
+					<SemanticEx Index="0" Handle="7" Value="HF2" Code="2523" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MF2" Code="2523" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Подстилающий_слой" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="Контур_верха_земполотна_лево" />
+					<Property Name="Width1" Value="(Контроль1_1_полка_не_фикс_ППС_лево.X - Низ_второго_слоя_основания_лево.X if TUL else -WF3L) if ALLTRL else (Откос_слева['LeftSlopeFillAndDitchFillContour'] if Откос_слева['LeftSlopeFillAndDitchFillContour'] != None else Откос_слева['LeftSlopeEmptyContour']) if Контроль2_2_лево.Y &lt; Контроль2_1_лево.Y else (Контроль1_1_полка_не_фикс_ППС_лево.X - Низ_второго_слоя_основания_лево.X if TUL else -WF3L)" />
+					<Property Name="Grade1" Value="LS2 * 1000" />
+					<Property Name="semanticCode0" Value="2540" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="401" />
+					<Property Name="BuildBottom" Value="True" />
+					<Property Name="semanticCode3" Value="403" />
+					<Property Name="Slope1" Value="-SF3L if ALLTRL else 0 if Контроль2_2_лево.Y &lt; Контроль2_1_лево.Y else -SF3L" />
+					<SemanticEx Index="0" Handle="6" Value="HUL" Code="2540" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MUL" Code="2540" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Рабочий_слой_лево" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Контур_верха_земполотна_лево" />
+			<Property Name="Node1" Value="Подстилающий_слой_лево" />
+			<Property Name="Node2" Value="Подстилающий_слой_ось" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Рабочий_слой" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="Контур_низ_рабочий_слой_лево" />
+					<Property Name="semanticCode0" Value="2550" />
+					<Property Name="Slope1" Value="-SF3L" />
+					<Semantic Index="0" Name="MATERIAL" Handle="8" Value="'MWL'" Code="2550" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="HWL" Code="2550" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Укреплённая_обочина_слева" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Верх_слева['Contour']" />
+			<Property Name="Node1" Value="Верх_слева['Укреплённая_обочина']['SegmentNode']" />
+			<Property Name="Node2" Value="Верх_слева['Возвышение_кромки']['SegmentNode']" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Укрепленная_слой_1" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRSS1L" />
+					<Property Name="semanticCode0" Value="2566" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2565" />
+					<SemanticEx Index="0" Handle="6" Value="HRSS1L" Code="2566" Category="Контур" />
+					<SemanticEx Index="0" Handle="7" Value="MRSS1L" Code="2566" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Укрепленная_слой_2" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRSS2L" />
+					<Property Name="semanticCode0" Value="2568" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2567" />
+					<SemanticEx Index="0" Handle="6" Value="HRSS2L" Code="2568" Category="Контур" />
+					<SemanticEx Index="0" Handle="7" Value="MRSS2L" Code="2568" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Укрепленная_слой_3" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRSS3L" />
+					<Property Name="Grade1" Value="-LEFT_SIDE2_ELEVATION / LEFT_SIDE2_WIDTH * 1000 if fabs(LEFT_SIDE2_WIDTH) &gt; 0.0010000 else 0" />
+					<Property Name="Slope1" Value="-SRS3" />
+					<Property Name="semanticCode0" Value="2559" />
+					<Property Name="BuildMiddle" Value="True" />
+					<Property Name="semanticCode2" Value="2569" />
+					<SemanticEx Index="0" Handle="6" Value="HRSS3L" Code="2559" Category="Контур" />
+					<SemanticEx Index="0" Handle="7" Value="MRSS3L" Code="2559" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Неукреплённая_обочина_слева" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Верх_слева['Contour']" />
+			<Property Name="Node1" Value="Верх_слева['Неукреплённая_обочина']['SegmentNode']" />
+			<Property Name="Node2" Value="Верх_слева['Возвышение_обочины']['SegmentNode']" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Неукрепленная_слой" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRSTL" />
+					<Property Name="semanticCode0" Value="2562" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2665" />
+					<SemanticEx Index="0" Handle="6" Value="HRSTL" Code="2562" Category="Контур" />
+					<SemanticEx Index="0" Handle="8" Value="MRSTL" Code="2562" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Обратной_заыпки_КДО_лево" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Верх_слева['Contour']" />
+			<Property Name="Node1" Value="Верх_слева['Неукреплённая_обочина']['SegmentNode']" />
+			<Property Name="Node2" Value="Верх_слева['Краевая_полоса']['SegmentNode']" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Слой_обратной_засыпки1_КДО_лево" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="Контур_верха_земполотна_лево" />
+					<Property Name="Width1" Value="Откос_слева['LeftSlopeFillAndDitchFillContour'] if Откос_слева['LeftSlopeFillAndDitchFillContour'] != None else Откос_слева['LeftSlopeEmptyContour']" />
+					<Property Name="semanticCode0" Value="2563" />
+					<SemanticEx Index="0" Handle="8" Value="MPRS" Code="2563" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Доп_заыпка_КДО_откоса_в_выемке_лево" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Откос_слева['LeftSlopeContour']" />
+			<Property Name="Node1" Value="Откос_слева['LeftSlopeEndPoint']" />
+			<Property Name="Node2" Value="Откос_слева['LeftSlopeStartPoint']" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Слой_обратной_засыпки2_КДО_лево" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="Контур_верха_земполотна_лево" />
+					<Property Name="semanticCode0" Value="2563" />
+					<Semantic Index="0" Name="MATERIAL" Handle="8" Value="'MPRS'" Code="2563" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Рекультивация_обратной_засыпки_слева" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Контур_рекультивации_лево" />
+			<Property Name="Node1" Value="Узел_на_снятие_ПРГ_лево" />
+			<Property Name="Node2" Value="Контроль2_5_лево" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Укрепление_зоны_рекультивации" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="BANK_LEFT_SLOPE_FILL_HEIGHT_BOTTOM" />
+					<Property Name="semanticCode0" Value="2579" />
+					<Property Name="Width1" Value="0" />
+					<Property Name="BuildBottom" Value="False" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Присыпна_обочина_досыпка_лево" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="Контур_верха_земполотна_лево" />
+					<Property Name="semanticCode0" Value="2563" />
+					<Property Name="Width2" Value="0" />
+					<Semantic Index="0" Name="MATERIAL" Handle="8" Value="'MPRS'" Code="2563" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Проезжая_часть_справа" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Верх_справа['Contour']" />
+			<Property Name="Node1" Value="Ось_трассы" />
+			<Property Name="Node2" Value="Верх_справа['Краевая_полоса']['SegmentNode']" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Покрытие_слой_1" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRW1" />
+					<Property Name="semanticCode0" Value="2500" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2502" />
+					<SemanticEx Index="0" Handle="6" Value="HRW1" Code="2500" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MRW1" Code="2500" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Покрытие_слой_2" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRW2" />
+					<Property Name="Width2" Value="WRW" />
+					<Property Name="Grade2" Value="RS1 * 1000" />
+					<Property Name="semanticCode0" Value="2503" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2504" />
+					<SemanticEx Index="0" Handle="7" Value="HRW2" Code="2503" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MRW2" Code="2503" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Покрытие_слой_3" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRW3" />
+					<Property Name="Width2" Value="WRW1" />
+					<Property Name="Grade2" Value="RS2 * 1000" />
+					<Property Name="semanticCode0" Value="2505" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2506" />
+					<SemanticEx Index="0" Handle="7" Value="HRW3" Code="2505" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MRW3" Code="2505" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Основание_слой_1" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HF1" />
+					<Property Name="Width2" Value="WF1R" />
+					<Property Name="Grade2" Value="RS2 * 1000" />
+					<Property Name="Slope2" Value="SF1" />
+					<Property Name="semanticCode0" Value="2520" />
+					<Property Name="BuildMiddle" Value="True" />
+					<Property Name="semanticCode2" Value="2521" />
+					<SemanticEx Index="0" Handle="6" Value="HF1" Code="2520" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MF1" Code="2520" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Основание_слой_2" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HF2" />
+					<Property Name="Width2" Value="WF2R" />
+					<Property Name="Grade2" Value="RS2 * 1000" />
+					<Property Name="Slope2" Value="SF2" />
+					<Property Name="semanticCode0" Value="2523" />
+					<Property Name="BuildMiddle" Value="True" />
+					<Property Name="semanticCode2" Value="2522" />
+					<SemanticEx Index="0" Handle="7" Value="HF2" Code="2523" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MF2" Code="2523" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Подстилающий_слой" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="Контур_верха_земполотна_право" />
+					<Property Name="Width2" Value="(Контроль1_1_полка_не_фикс_ППС_право.X - Низ_второго_слоя_основания_право.X if TUR else WF3R) if ALLTRR else (Откос_справа['RightSlopeFillAndDitchFillContour'] if Откос_справа['RightSlopeFillAndDitchFillContour'] != None else Откос_справа['RightSlopeEmptyContour']) if Контроль2_1_право.Y &gt; Контроль2_2_право.Y else (Контроль1_1_полка_не_фикс_ППС_право.X - Низ_второго_слоя_основания_право.X if TUR else WF3R)" />
+					<Property Name="Grade2" Value="RS2 * 1000" />
+					<Property Name="semanticCode0" Value="2540" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="401" />
+					<Property Name="BuildBottom" Value="True" />
+					<Property Name="semanticCode3" Value="403" />
+					<Property Name="Slope2" Value="SF3R if ALLTRR else 0 if Контроль2_2_право.Y &lt; Контроль2_1_право.Y else SF3R" />
+					<SemanticEx Index="0" Handle="6" Value="HUL" Code="2540" Category="Контур" />
+					<SemanticEx Index="0" Handle="9" Value="MUL" Code="2540" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Рабочий_слой_право" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Контур_верха_земполотна_право" />
+			<Property Name="Node1" Value="Подстилающий_слой_ось" />
+			<Property Name="Node2" Value="Подстилающий_слой_право" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Рабочий_слой" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="Контур_низ_рабочий_слой_право" />
+					<Property Name="semanticCode0" Value="2550" />
+					<Property Name="Slope2" Value="SF3R" />
+					<SemanticEx Index="0" Handle="9" Value="HWL" Code="2550" Category="Контур" />
+					<SemanticEx Index="0" Handle="8" Value="MWL" Code="2550" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Укреплённая_обочина_справа" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Верх_справа['Contour']" />
+			<Property Name="Node1" Value="Верх_справа['Возвышение_кромки']['SegmentNode']" />
+			<Property Name="Node2" Value="Верх_справа['Укреплённая_обочина']['SegmentNode']" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Укрепленная_слой_1" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRSS1R" />
+					<Property Name="semanticCode0" Value="2566" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2565" />
+					<SemanticEx Index="0" Handle="6" Value="HRSS1R" Code="2566" Category="Контур" />
+					<SemanticEx Index="0" Handle="7" Value="MRSS1R" Code="2566" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Укрепленная_слой_2" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRSS2R" />
+					<Property Name="semanticCode0" Value="2568" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2567" />
+					<SemanticEx Index="0" Handle="6" Value="HRSS2R" Code="2568" Category="Контур" />
+					<SemanticEx Index="0" Handle="7" Value="MRSS2R" Code="2568" Category="Контур" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Укрепленная_слой_3" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRSS3R" />
+					<Property Name="Grade2" Value="-RIGHT_SIDE2_ELEVATION / RIGHT_SIDE2_WIDTH * 1000 if fabs(RIGHT_SIDE2_WIDTH) &gt; 0.0010000 else 0" />
+					<Property Name="Slope2" Value="SRS3" />
+					<Property Name="semanticCode0" Value="2559" />
+					<Property Name="BuildMiddle" Value="True" />
+					<Property Name="semanticCode2" Value="2569" />
+					<SemanticEx Index="0" Handle="6" Value="HRSS3R" Code="2559" Category="Контур" />
+					<SemanticEx Index="0" Handle="7" Value="MRSS3R" Code="2559" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Неукреплённая_обочина_справа" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Верх_справа['Contour']" />
+			<Property Name="Node1" Value="Верх_справа['Возвышение_обочины']['SegmentNode']" />
+			<Property Name="Node2" Value="Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Неукрепленная_слой" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="HRSTR" />
+					<Property Name="semanticCode0" Value="2562" />
+					<Property Name="BuildTop" Value="True" />
+					<Property Name="semanticCode1" Value="2665" />
+					<SemanticEx Index="0" Handle="6" Value="HRSTR" Code="2562" Category="Контур" />
+					<SemanticEx Index="0" Handle="8" Value="MRSTR" Code="2562" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Обратной_заыпки_КДО_право" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Верх_справа['Contour']" />
+			<Property Name="Node1" Value="Ось_трассы" />
+			<Property Name="Node2" Value="Верх_справа['Неукреплённая_обочина']['SegmentNode']" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Слой_насыпи_и_обратной_засыпки_КДО_право" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="Контур_верха_земполотна_право" />
+					<Property Name="Width2" Value="Откос_справа['RightSlopeFillAndDitchFillContour'] if Откос_справа['RightSlopeFillAndDitchFillContour'] != None else Откос_справа['RightSlopeEmptyContour']" />
+					<Property Name="semanticCode0" Value="2563" />
+					<SemanticEx Index="0" Handle="8" Value="MPRS" Code="2563" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Доп_заыпка_КДО_откоса_в_выемке_право" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Откос_справа['RightSlopeContour']" />
+			<Property Name="Node1" Value="Откос_справа['RightSlopeStartPoint']" />
+			<Property Name="Node2" Value="Откос_справа['RightSlopeEndPoint']" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Слой_обратной_засыпки2_КДО_право" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="Контур_верха_земполотна_право" />
+					<Property Name="semanticCode0" Value="2563" />
+					<Property Name="Width2" Value="0.0000000" />
+					<Property Name="Slope2" Value="0.0000000" />
+					<Semantic Index="0" Name="MATERIAL" Handle="8" Value="'MPRS'" Code="2563" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayerList" Type="DotNet" Name="Рекультивация_обратной_засыпки_справа" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer">
+			<Property Name="Contour" Value="Контур_рекультивации_право" />
+			<Property Name="Node1" Value="Контроль2_5_право" />
+			<Property Name="Node2" Value="Узел_на_снятие_ПРГ_право" />
+			<Components>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Укрепление_зоны_рекультивации_право" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="BANK_RIGHT_SLOPE_FILL_HEIGHT_BOTTOM" />
+					<Property Name="semanticCode0" Value="2579" />
+				</Component>
+				<Component TypeName="Topomatic.Crs,Topomatic.Crs.Templates.CrsLayer" Type="DotNet" Name="Обратная_засыпка_КДО_в_зоне_рекультивации_право" AllowedComponentTypes="Topomatic.Crs,Topomatic.Crs.Templates.CrsGeosyntheticLayer">
+					<Property Name="Depth" Value="Контур_верха_земполотна_право" />
+					<Property Name="semanticCode0" Value="2563" />
+					<Semantic Index="0" Name="MATERIAL" Handle="8" Value="'MPRS'" Code="2563" Category="Контур" />
+				</Component>
+			</Components>
+		</Component>
+		<Sequence Name="Разное">
+			<Component TypeName="cut_construction,CutConstruction" Type="Python" Name="Разрывы_верха_земполотна" />
+			<Component TypeName="broadening_construction,BroadeningConstruction" Type="Python" Name="Реконструкция_существующего_покрытия">
+				<Property Name="center" Value="Ось_трассы" />
+				<Property Name="leftEdge" Value="Верх_слева['Краевая_полоса']['SegmentNode']" />
+				<Property Name="rightEdge" Value="Верх_справа['Краевая_полоса']['SegmentNode']" />
+			</Component>
+			<Component TypeName="renew_construction,RenewConstruction" Type="Python" Name="Выравнивание_покрытия_по_типам">
+				<Property Name="node1" Value="Верх_слева['Краевая_полоса']['SegmentNode']" />
+				<Property Name="node2" Value="Верх_справа['Краевая_полоса']['SegmentNode']" />
+			</Component>
+		</Sequence>
+		<Sequence Name="Объемы">
+			<Sequence Name="Слева">
+				<Volume Name="Ширина_покрытия_лево">
+					<Initializator>
+						<Arg Name="contour" Value="Верх_слева['Contour']" />
+						<Arg2 Name="beg" Value="Верх_слева['Краевая_полоса']['SegmentNode']" />
+						<Arg2 Name="end" Value="Ось_трассы" />
+					</Initializator>
+					<Property Name="Code" Value="2501" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+				<Volume Name="Ширина_обочины_лево">
+					<Initializator>
+						<Arg Name="contour" Value="Верх_слева['Укреплённая_обочина']['SegmentContour']" />
+					</Initializator>
+					<Property Name="Code" Value="2560" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+				<Volume Name="Ширина_обочины_лево2">
+					<Initializator>
+						<Arg Name="contour" Value="Верх_слева['Неукреплённая_обочина']['SegmentContour']" />
+					</Initializator>
+					<Property Name="Code" Value="2560" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+				<Volume Name="Ширина_неукрепленной_части_обочины_лево">
+					<Initializator>
+						<Arg Name="contour" Value="Верх_слева['Неукреплённая_обочина']['SegmentContour']" />
+					</Initializator>
+					<Property Name="Code" Value="2580" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+				<Volume Name="Ширина_укрепления_обочины_лево">
+					<Initializator>
+						<Arg Name="contour" Value="Верх_слева['Укреплённая_обочина']['SegmentContour']" />
+					</Initializator>
+					<Property Name="Code" Value="2564" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+				<Volume Name="Планировка_верх_земполотна_лево">
+					<Initializator>
+						<Arg Name="contour" Value="Проезжая_часть_слева['Подстилающий_слой']['LayerBottomContour']" />
+					</Initializator>
+					<Property Name="Code" Value="2660" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+			</Sequence>
+			<Sequence Name="Справа">
+				<Volume Name="Ширина_покрытия_право">
+					<Initializator>
+						<Arg Name="contour" Value="Верх_справа['Contour']" />
+						<Arg2 Name="beg" Value="Ось_трассы" />
+						<Arg2 Name="end" Value="Верх_справа['Краевая_полоса']['SegmentNode']" />
+					</Initializator>
+					<Property Name="Code" Value="2501" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+				<Volume Name="Ширина_обочины_право">
+					<Initializator>
+						<Arg Name="contour" Value="Верх_справа['Укреплённая_обочина']['SegmentContour']" />
+					</Initializator>
+					<Property Name="Code" Value="2560" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+				<Volume Name="Ширина_обочины_право2">
+					<Initializator>
+						<Arg Name="contour" Value="Верх_справа['Неукреплённая_обочина']['SegmentContour']" />
+					</Initializator>
+					<Property Name="Code" Value="2560" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+				<Volume Name="Ширина_неукрепленной_части_обочины_право">
+					<Initializator>
+						<Arg Name="contour" Value="Верх_справа['Неукреплённая_обочина']['SegmentContour']" />
+					</Initializator>
+					<Property Name="Code" Value="2580" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+				<Volume Name="Ширина_укрепления_обочины_право">
+					<Initializator>
+						<Arg Name="contour" Value="Верх_справа['Укреплённая_обочина']['SegmentContour']" />
+					</Initializator>
+					<Property Name="Code" Value="2564" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+				<Volume Name="Планировка_верх_земполотна_право">
+					<Initializator>
+						<Arg Name="contour" Value="Проезжая_часть_справа['Подстилающий_слой']['LayerBottomContour']" />
+					</Initializator>
+					<Property Name="Code" Value="2660" />
+					<Property Name="Mode" Value="Topomatic.Crs.Templates.CrsVolumeMode.Length" />
+				</Volume>
+			</Sequence>
+			<Component TypeName="road_fill_cut_volume,FillCutConstruction" Type="Python" Name="Объем_насыпи_и_выемки" />
+			<Component TypeName="road_psp,PspConstruction" Type="Python" Name="Объем_ПСП" />
+		</Sequence>
+	</Components>
+</ActConstruction>
