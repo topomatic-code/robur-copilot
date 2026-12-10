@@ -19,15 +19,21 @@
 """
 
 import ast
-import math
 import re
 import sys
 import xml.etree.ElementTree as ET
 
 ELEMENT_TAGS = {"Node", "Ray", "Contour", "Volume", "Sequence", "Condition", "Switch", "Report", "Component"}
-# abs/min/max встречаются в шаблонах, вшитых в Robur; str — нет («Имя не найдено 'str'»).
-BUILTINS = {"True", "False", "None", "design_context", "ActSide", "iff", "Topomatic", "abs", "min", "max"} | {
-    n for n in dir(math) if not n.startswith("_")}
+# Встроенные функции и переменные Robur (ActBuiltinFunctions, formulas.md, «Функции»): не весь math —
+# tau, inf, comb, isqrt… и функции Python вроде str, round, int дают «Имя не найдено».
+FUNCTIONS = {
+    "abs", "acos", "acosh", "asin", "asinh", "atan", "atan2", "atanh", "ceil", "copysign", "cos", "cosh",
+    "degrees", "erf", "erfc", "exp", "expm1", "fabs", "factorial", "floor", "fmod", "frexp", "fsum", "gamma",
+    "gcd", "hypot", "iff", "isclose", "isfinite", "isinf", "isnan", "ldexp", "lgamma", "log", "log10", "log1p",
+    "log2", "max", "min", "modf", "pow", "radians", "sin", "sinh", "sqrt", "tan", "tanh", "trunc",
+    "DrainX", "DrainY", "GetVar",
+}
+BUILTINS = FUNCTIONS | {"True", "False", "None", "pi", "e", "design_context", "ActSide", "Topomatic"}
 BRANCH_TAGS = {"True", "False", "Case"}
 INT_PROPS = {"Mode", "Code", "NodeCode", "semanticCode0", "semanticCode1", "semanticCode2", "semanticCode3"}
 
